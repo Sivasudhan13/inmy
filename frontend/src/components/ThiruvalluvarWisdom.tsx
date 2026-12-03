@@ -247,7 +247,7 @@ export const ThiruvalluvarWisdom: React.FC = () => {
         </div>
 
         {/* Plain Centered Sitting Thiruvalluvar Holding Book (Zero Card Border, Zero Shaking) */}
-        <div className="relative w-64 sm:w-72 mt-6">
+        <div data-thiruvalluvar="true" className="relative w-64 sm:w-72 mt-6">
           <svg
             viewBox="0 0 280 260"
             className="w-full h-auto"

@@ -111,18 +111,34 @@ export const Navbar: React.FC = () => {
           scrolled ? 'max-w-5xl px-4 sm:px-5' : 'max-w-6xl px-4 sm:px-6'
         }`}
       >
-        {/* Left: INMY Logo */}
-        <a
-          href="/"
-          onClick={(e) => {
-            e.preventDefault();
-            handleNavClick('home');
-          }}
-          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9C2FF1] rounded-lg shrink-0"
-          aria-label="INMY Home"
-        >
-          <InmyLogo variant="light" size="md" />
-        </a>
+        {/* Left: INMY Logo + INMY CITY Entry */}
+        <div className="flex flex-col items-start justify-center shrink-0">
+          <a
+            href="/"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick('home');
+            }}
+            className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9C2FF1] rounded-lg"
+            aria-label="INMY Home"
+          >
+            <InmyLogo variant="light" size="md" />
+          </a>
+          <button
+            type="button"
+            onClick={() => {
+              setMobileOpen(false);
+              navigate('/city');
+            }}
+            className={`-mt-0.5 ml-0.5 inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[9px] font-extrabold uppercase tracking-[0.16em] transition-colors ${
+              location.pathname === '/city'
+                ? 'bg-[#9C2FF1] text-white'
+                : 'bg-[#F5EEFF] text-[#9C2FF1] hover:bg-[#9C2FF1] hover:text-white'
+            }`}
+          >
+            <span>INMY CITY</span>
+          </button>
+        </div>
 
         {/* Center: Desktop Navigation */}
         <nav

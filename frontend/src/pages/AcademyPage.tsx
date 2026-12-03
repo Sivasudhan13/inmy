@@ -21,6 +21,7 @@ import {
   submitEnquiry,
   verifyCertificate,
 } from '../utils/api';
+import { SignalPowerTransfer } from '../sections/SignalPowerTransfer';
 
 type EnquiryType = 'college' | 'student';
 
@@ -207,6 +208,9 @@ export const AcademyPage: React.FC = () => {
           </p>
         </div>
       </section>
+
+      {/* Skills, AI, Innovation & Power Signal Convergence Animation */}
+      <SignalPowerTransfer />
 
       {/* 2. Three Core Academy Tracks */}
       <section className="py-16 sm:py-24 bg-white border-b border-[#E9E9EC]">
