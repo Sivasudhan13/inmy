@@ -1,0 +1,43 @@
+{
+  "name": "inmy-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite frontend --port 5173",
+    "dev:frontend": "vite frontend --port 5173",
+    "dev:admin": "vite admin --port 5174",
+    "dev:backend": "node backend/index.mjs",
+    "server": "node backend/index.mjs",
+    "build:frontend": "tsc -b frontend/tsconfig.json && vite build frontend",
+    "build:admin": "tsc -b admin/tsconfig.json && vite build admin",
+    "build": "npm run build:frontend && npm run build:admin",
+    "preview": "vite preview frontend --port 5173"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.117.3",
+    "@react-three/fiber": "^8.17.10",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "framer-motion": "^11.11.17",
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.16",
+    "lucide-react": "^0.460.0",
+    "mongodb": "^7.9.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.169.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.1"
+  }
+}

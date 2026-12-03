@@ -1,0 +1,16 @@
+{
+  "name": "INMY Solutions",
+  "short_name": "INMY",
+  "description": "INMY Solutions — Best Application Development, AI Innovation R&D, Campus Placement Training & WFH Internships in Tamil Nadu, India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#9C2FF1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
