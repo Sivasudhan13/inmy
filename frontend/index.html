@@ -31,14 +31,20 @@
     />
     <meta property="og:site_name" content="INMY Solutions" />
     <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content="https://inmysolutions.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="INMY Solutions — Mobile App Development, AI Innovation & Software Engineering in Tamil Nadu" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@inmysolutions" />
     <meta name="twitter:title" content="INMY Solutions | Application Development, AI &amp; R&amp;D" />
     <meta
       name="twitter:description"
       content="Mobile apps, web platforms, AI innovation, campus placement training, and WFH internships in Tamil Nadu."
     />
+    <meta name="twitter:image" content="https://inmysolutions.com/og-image.png" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -57,42 +63,119 @@
             "@type": ["Organization", "LocalBusiness"],
             "@id": "https://inmysolutions.com/#organization",
             "name": "INMY Solutions",
-            "alternateName": ["INMY", "INMY Tech", "INMY Academy"],
+            "legalName": "INMY Solutions",
+            "alternateName": ["INMY", "INMY Tech", "INMY Academy", "Sivasudhan"],
             "url": "https://inmysolutions.com",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://inmysolutions.com/favicon.svg",
+              "width": 512,
+              "height": 512
+            },
+            "image": "https://inmysolutions.com/favicon.svg",
             "slogan": "Imagine Beyond. Build What's Next.",
-            "description": "INMY Solutions is a technology, software engineering, AI innovation R&D, and training company in Tamil Nadu, India.",
+            "description": "INMY Solutions is a government-registered (UDYAM-TN-28-0239662) technology, software engineering, AI innovation, R&D, and training company in Tiruppur, Tamil Nadu, India. We build mobile apps, web platforms, AI systems, and offer WFH internships and campus placement training.",
             "founder": {
               "@type": "Person",
-              "name": "Sivasudhan E"
+              "name": "Sivasudhan E",
+              "jobTitle": "Founder & CEO",
+              "email": "sivasudhanesakkidurai@gmail.com"
             },
-            "email": "mailto:sivasudhanofficial@gmail.com",
-            "telephone": "+91 81443 37544",
+            "email": "sivasudhanesakkidurai@gmail.com",
+            "telephone": "+918144337544",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "Sugavanam Garden, Vavipalayam",
-              "addressLocality": "Vavipalayam",
+              "streetAddress": "Sugavanam Garden, Vavipalayam, Kalipalayam",
+              "addressLocality": "Tiruppur",
               "addressRegion": "Tamil Nadu",
+              "postalCode": "641666",
               "addressCountry": "IN"
             },
-            "areaServed": ["Tamil Nadu", "India", "Global"]
+            "geo": {
+              "@type": "GeoCoordinates",
+              "addressCountry": "IN",
+              "addressRegion": "Tamil Nadu"
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Tiruppur" },
+              { "@type": "City", "name": "Coimbatore" },
+              { "@type": "City", "name": "Erode" },
+              { "@type": "City", "name": "Chennai" },
+              { "@type": "State", "name": "Tamil Nadu" },
+              { "@type": "Country", "name": "India" }
+            ],
+            "identifier": {
+              "@type": "PropertyValue",
+              "name": "Udyam Registration Number",
+              "value": "UDYAM-TN-28-0239662"
+            },
+            "naics": "541511",
+            "foundingDate": "2026-12-03",
+            "numberOfEmployees": {
+              "@type": "QuantitativeValue",
+              "value": "1-10"
+            },
+            "sameAs": [
+              "https://www.instagram.com/inmy.solutions/",
+              "https://www.linkedin.com/in/inmy-solutions-904644455"
+            ],
+            "knowsAbout": [
+              "Mobile App Development",
+              "Android App Development",
+              "iOS App Development",
+              "React Native Development",
+              "Web Development",
+              "Web Application Development",
+              "Custom Software Development",
+              "Artificial Intelligence",
+              "Machine Learning",
+              "AI Innovation",
+              "Business Automation",
+              "Research and Development",
+              "Brain-Computer Interface",
+              "Computer Vision",
+              "UI/UX Design"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "INMY Solutions Services",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile App Development (Android & iOS)", "url": "https://inmysolutions.com/services/mobile-app-development" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "React Native Cross-Platform Development", "url": "https://inmysolutions.com/services/mobile-app-development" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Application Development", "url": "https://inmysolutions.com/services/web-development" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Software Development", "url": "https://inmysolutions.com/services/software-development" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Solutions & Machine Learning", "url": "https://inmysolutions.com/services/ai-solutions" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Automation", "url": "https://inmysolutions.com/services/business-automation" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "E-commerce Development", "url": "https://inmysolutions.com/services/ecommerce-development" } }
+              ]
+            }
           },
           {
             "@type": "WebSite",
             "@id": "https://inmysolutions.com/#website",
             "url": "https://inmysolutions.com",
             "name": "INMY Solutions",
-            "publisher": { "@id": "https://inmysolutions.com/#organization" }
+            "description": "Official website of INMY Solutions — mobile app development, web development, AI innovation, and software engineering company in Tamil Nadu, India.",
+            "publisher": { "@id": "https://inmysolutions.com/#organization" },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://inmysolutions.com/?q={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
           },
           {
             "@type": "ItemList",
-            "name": "INMY Solutions Navigation Sections",
+            "name": "INMY Solutions Site Navigation",
             "itemListElement": [
               { "@type": "SiteNavigationElement", "position": 1, "name": "Services", "url": "https://inmysolutions.com/services" },
               { "@type": "SiteNavigationElement", "position": 2, "name": "INMY Academy & Internships", "url": "https://inmysolutions.com/academy" },
               { "@type": "SiteNavigationElement", "position": 3, "name": "Innovation & AI R&D", "url": "https://inmysolutions.com/innovation" },
               { "@type": "SiteNavigationElement", "position": 4, "name": "Industries", "url": "https://inmysolutions.com/industries" },
               { "@type": "SiteNavigationElement", "position": 5, "name": "Our Work", "url": "https://inmysolutions.com/our-work" },
-              { "@type": "SiteNavigationElement", "position": 6, "name": "About Us", "url": "https://inmysolutions.com/about" },
+              { "@type": "SiteNavigationElement", "position": 6, "name": "About INMY", "url": "https://inmysolutions.com/about" },
               { "@type": "SiteNavigationElement", "position": 7, "name": "Careers", "url": "https://inmysolutions.com/careers" },
               { "@type": "SiteNavigationElement", "position": 8, "name": "Contact", "url": "https://inmysolutions.com/contact" }
             ]
@@ -105,7 +188,7 @@
                 "name": "What services does INMY Solutions provide?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "INMY Solutions designs and engineers Android & iOS mobile applications, responsive web platforms, AI & machine learning systems, UI/UX design, software automation, and emerging tech R&D."
+                  "text": "INMY Solutions designs and engineers Android & iOS mobile applications, responsive web platforms, AI & machine learning systems, UI/UX design, software automation, and emerging tech R&D. We serve businesses, startups, and entrepreneurs in Tiruppur, Coimbatore, Erode, Chennai, and across India."
                 }
               },
               {
@@ -118,10 +201,34 @@
               },
               {
                 "@type": "Question",
-                "name": "Where is INMY Solutions located and who is the founder?",
+                "name": "Where is INMY Solutions located?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "INMY Solutions was founded by Sivasudhan E and operates from Sugavanam Garden, Vavipalayam, Tamil Nadu, India."
+                  "text": "INMY Solutions is located in Tiruppur (Kalipalayam, Vavipalayam), Tamil Nadu, India. INMY is a registered MSME enterprise with Udyam Registration Number UDYAM-TN-28-0239662."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Who is the founder of INMY Solutions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "INMY Solutions was founded by Sivasudhan E. The company was incorporated on 03 December 2026 in Tiruppur, Tamil Nadu."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does INMY develop mobile apps for Android and iOS?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. INMY develops native Android apps, native iOS apps, and cross-platform applications using React Native. We serve startups, small businesses, and enterprises across Tamil Nadu and India."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can I contact INMY Solutions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can contact INMY Solutions at +91 81443 37544, via email at sivasudhanesakkidurai@gmail.com, or through WhatsApp. Visit https://inmysolutions.com/contact for all contact options."
                 }
               }
             ]

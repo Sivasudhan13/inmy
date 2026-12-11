@@ -3,7 +3,6 @@ import {
   BrowserRouter,
   Routes,
   Route,
-  Navigate,
   useLocation,
 } from 'react-router-dom';
 import { MotionConfig, motion, useScroll, useSpring } from 'framer-motion';
@@ -35,6 +34,21 @@ const AcademyPage = lazy(() => import('./pages/AcademyPage').then((m) => ({ defa
 const CareersPage = lazy(() => import('./pages/CareersPage').then((m) => ({ default: m.CareersPage })));
 const ContactPage = lazy(() => import('./pages/ContactPage').then((m) => ({ default: m.ContactPage })));
 const CityPage = lazy(() => import('./pages/CityPage').then((m) => ({ default: m.CityPage })));
+// SEO: service sub-pages
+const MobileAppDevelopmentPage = lazy(() =>
+  import('./pages/services/MobileAppDevelopmentPage').then((m) => ({ default: m.MobileAppDevelopmentPage }))
+);
+const ServiceSubPage = lazy(() =>
+  import('./pages/services/ServiceSubPage').then((m) => ({ default: m.ServiceSubPage }))
+);
+// SEO: location pages
+const LocationPage = lazy(() =>
+  import('./pages/locations/LocationPage').then((m) => ({ default: m.LocationPage }))
+);
+// 404
+const NotFoundPage = lazy(() =>
+  import('./pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage }))
+);
 import { scrollToSection } from './utils/scroll';
 
 const HomePage: React.FC = () => {
@@ -98,6 +112,11 @@ export function App() {
                 <Route path="/" element={<HomePage />} />
                 <Route path="/about" element={<AboutPage />} />
                 <Route path="/services" element={<ServicesPage />} />
+                {/* Service sub-pages */}
+                <Route path="/services/mobile-app-development" element={<MobileAppDevelopmentPage />} />
+                <Route path="/services/:slug" element={<ServiceSubPage />} />
+                {/* Location pages */}
+                <Route path="/locations/:city" element={<LocationPage />} />
                 <Route path="/industries" element={<IndustriesPage />} />
                 <Route path="/innovation" element={<InnovationPage />} />
                 <Route path="/our-work" element={<OurWorkPage />} />
@@ -105,7 +124,7 @@ export function App() {
                 <Route path="/careers" element={<CareersPage />} />
                 <Route path="/contact" element={<ContactPage />} />
                 <Route path="/city" element={<CityPage />} />
-                <Route path="*" element={<Navigate to="/" replace />} />
+                <Route path="*" element={<NotFoundPage />} />
               </Routes>
             </Suspense>
           </div>

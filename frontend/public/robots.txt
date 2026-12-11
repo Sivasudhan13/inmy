@@ -1,5 +1,10 @@
 User-agent: *
 Allow: /
 Disallow: /admin
+Disallow: /admin/
+
+# Block common crawl waste
+Disallow: /*.json$
+Allow: /manifest.webmanifest
 
 Sitemap: https://inmysolutions.com/sitemap.xml

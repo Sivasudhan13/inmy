@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- ── Core pages ───────────────────────────────────────────────────── -->
   <url>
     <loc>https://inmysolutions.com/</loc>
     <changefreq>weekly</changefreq>
@@ -11,14 +13,9 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://inmysolutions.com/academy</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://inmysolutions.com/innovation</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://inmysolutions.com/industries</loc>
@@ -29,6 +26,11 @@
     <loc>https://inmysolutions.com/our-work</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/academy</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://inmysolutions.com/about</loc>
@@ -43,6 +45,71 @@
   <url>
     <loc>https://inmysolutions.com/contact</loc>
     <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- ── Service sub-pages ────────────────────────────────────────────── -->
+  <url>
+    <loc>https://inmysolutions.com/services/mobile-app-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/services/android-app-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/services/ios-app-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/services/web-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/services/software-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/services/ai-solutions</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/services/business-automation</loc>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://inmysolutions.com/services/ecommerce-development</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ── Location pages ───────────────────────────────────────────────── -->
+  <url>
+    <loc>https://inmysolutions.com/locations/tiruppur</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/locations/coimbatore</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/locations/erode</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://inmysolutions.com/locations/chennai</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>

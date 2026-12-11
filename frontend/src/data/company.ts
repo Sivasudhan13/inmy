@@ -21,6 +21,10 @@ export const COMPANY_INFO = {
     statement:
       'Focused on exploring emerging technologies, disciplined research, and building meaningful digital systems that solve real-world challenges.',
   },
+  social: {
+    instagram: 'https://www.instagram.com/inmy.solutions/',
+    linkedin: 'https://www.linkedin.com/in/inmy-solutions-904644455',
+  },
   contact: {
     phoneDisplay: '+91 81443 37544',
     phoneHref: 'tel:+918144337544',
