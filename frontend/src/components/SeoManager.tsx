@@ -137,7 +137,36 @@ const FALLBACK_SEO: SeoConfig = {
         'ecommerce development Tamil Nadu, online store development Tiruppur, ecommerce app development Coimbatore, marketplace development India, ecommerce website Tamil Nadu',
     },
 
-    // ── Location pages ────────────────────────────────────────────────────
+    // ── Academy / Training pages ─────────────────────────────────────────
+    '/academy/mern-stack': {
+      title: 'MERN Stack Training in Tamil Nadu | INMY Academy',
+      description:
+        'Learn MERN Stack (MongoDB, Express, React, Node.js) with practical projects at INMY Academy. Industry-ready full-stack development training for students in Tamil Nadu.',
+      keywords:
+        'MERN stack training Tamil Nadu, MongoDB Express React Node training, full stack development course Tamil Nadu, INMY Academy MERN course',
+    },
+    '/academy/full-stack': {
+      title: 'Full Stack Development Training — Tamil Nadu | INMY Academy',
+      description:
+        'Full stack web development training with real project experience at INMY Academy. Learn React, Node.js, databases, and deployment for a software engineering career.',
+      keywords:
+        'full stack development training Tamil Nadu, web development course Tamil Nadu, React Node training, INMY Academy full stack course',
+    },
+    '/academy/internship': {
+      title: 'Software Engineering WFH Internship — Tamil Nadu | INMY Academy',
+      description:
+        'Work-From-Home software engineering internship at INMY Academy. Practical project experience in mobile, web, and AI development for students across Tamil Nadu.',
+      keywords:
+        'software internship Tamil Nadu, WFH internship Tamil Nadu, work from home internship, software engineering internship, INMY Academy internship certificate',
+    },
+    // ── Career support ────────────────────────────────────────────────────
+    '/career-support': {
+      title: 'Software Career Guidance for Freshers — Tamil Nadu | INMY',
+      description:
+        'Career guidance and job readiness support for software engineering freshers in Tamil Nadu. Resume preparation, technical interview preparation, and portfolio building at INMY.',
+      keywords:
+        'software career guidance Tamil Nadu, fresher career support, software job preparation Tamil Nadu, interview preparation for freshers, INMY career support',
+    },
     '/locations/tiruppur': {
       title: 'Mobile App & Software Development Company in Tiruppur | INMY Solutions',
       description:
@@ -366,6 +395,45 @@ function buildRouteJsonLd(path: string, siteUrl: string) {
       'provider': { '@id': `${base}/#organization` },
       'areaServed': { '@type': 'City', 'name': cityName },
       'url': `${base}${path}`,
+    });
+  }
+
+  // ── Academy sub-pages ─────────────────────────────────────────────────
+  if (path.startsWith('/academy/')) {
+    const trackSlug = path.split('/').pop() || '';
+    const trackNames: Record<string, string> = {
+      'mern-stack': 'MERN Stack Development Training',
+      'full-stack': 'Full Stack Web Development Training',
+      'internship': 'Work-From-Home Software Engineering Internship',
+    };
+    const trackName = trackNames[trackSlug] || 'INMY Academy Program';
+    graph.push({
+      '@type': 'Course',
+      '@id': `${base}${path}#course`,
+      'name': trackName,
+      'description': `${trackName} at INMY Academy in Tamil Nadu. Practical, project-based learning for engineering students and freshers.`,
+      'provider': { '@id': `${base}/#organization` },
+      'url': `${base}${path}`,
+      'educationalLevel': 'Beginner to Intermediate',
+      'inLanguage': 'en',
+      'hasCourseInstance': {
+        '@type': 'CourseInstance',
+        'courseMode': 'Online',
+        'location': 'Work-From-Home (Remote), Tamil Nadu, India',
+      },
+    });
+  }
+
+  // ── Career support page ────────────────────────────────────────────────
+  if (path === '/career-support') {
+    graph.push({
+      '@type': 'Service',
+      '@id': `${base}/career-support#service`,
+      'name': 'Software Career Guidance for Freshers',
+      'description': 'Career guidance, resume preparation, technical interview preparation, and portfolio building support for software engineering freshers in Tamil Nadu.',
+      'provider': { '@id': `${base}/#organization` },
+      'areaServed': { '@type': 'State', 'name': 'Tamil Nadu, India' },
+      'url': `${base}/career-support`,
     });
   }
 

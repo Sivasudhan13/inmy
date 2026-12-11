@@ -45,6 +45,14 @@ const ServiceSubPage = lazy(() =>
 const LocationPage = lazy(() =>
   import('./pages/locations/LocationPage').then((m) => ({ default: m.LocationPage }))
 );
+// SEO: academy sub-pages
+const AcademySubPage = lazy(() =>
+  import('./pages/academy/AcademySubPage').then((m) => ({ default: m.AcademySubPage }))
+);
+// SEO: career support
+const CareerSupportPage = lazy(() =>
+  import('./pages/CareerSupportPage').then((m) => ({ default: m.CareerSupportPage }))
+);
 // 404
 const NotFoundPage = lazy(() =>
   import('./pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage }))
@@ -120,7 +128,11 @@ export function App() {
                 <Route path="/industries" element={<IndustriesPage />} />
                 <Route path="/innovation" element={<InnovationPage />} />
                 <Route path="/our-work" element={<OurWorkPage />} />
+                {/* Academy + sub-pages */}
                 <Route path="/academy" element={<AcademyPage />} />
+                <Route path="/academy/:track" element={<AcademySubPage />} />
+                {/* Career support */}
+                <Route path="/career-support" element={<CareerSupportPage />} />
                 <Route path="/careers" element={<CareersPage />} />
                 <Route path="/contact" element={<ContactPage />} />
                 <Route path="/city" element={<CityPage />} />
