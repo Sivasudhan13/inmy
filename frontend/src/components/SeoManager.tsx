@@ -10,7 +10,7 @@ import { fetchSeoConfig, SeoConfig, trackPageVisit } from '../utils/api';
 
 const FALLBACK_SEO: SeoConfig = {
   siteName: 'INMY Solutions',
-  siteUrl: 'https://inmysolutions.com',
+  siteUrl: 'https://inmy-frontend-wcbw.vercel.app',
   defaultKeywords:
     'INMY, INMY Solutions, mobile app development Tamil Nadu, software company Tiruppur, AI innovation Tamil Nadu, app developers Coimbatore',
   routes: {

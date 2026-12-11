@@ -7,4 +7,4 @@ Disallow: /admin/
 Disallow: /*.json$
 Allow: /manifest.webmanifest
 
-Sitemap: https://inmysolutions.com/sitemap.xml
+Sitemap: https://inmy-frontend-wcbw.vercel.app/sitemap.xml
