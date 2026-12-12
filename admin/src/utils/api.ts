@@ -379,3 +379,193 @@ export async function saveSeoConfig(seo: SeoConfig): Promise<SeoConfig> {
   const data = await res.json();
   return data.seo;
 }
+
+// ═══════════════════════════════════════════════════════════════════════════
+// INMY IntentMesh — Search Intelligence API types & calls
+// ═══════════════════════════════════════════════════════════════════════════
+
+export interface KeywordRecord {
+  id: string;
+  phrase: string;
+  intent: 'informational' | 'commercial' | 'transactional' | 'local' | 'navigational' | 'problem-based';
+  category: string;
+  location: string;
+  language: 'en' | 'tanglish' | 'ta';
+  page: string;
+  priority: 'high' | 'medium' | 'low';
+  source: 'seed' | 'manual' | 'search-console' | 'ai-suggestion';
+  verified: boolean;
+  searchVolume?: number | null;
+  difficulty?: number | null;
+  notes?: string;
+  createdAt: string;
+}
+
+export interface ContentOpportunity {
+  id: string;
+  title: string;
+  page: string;
+  searchRelevance: number;
+  businessRelevance: number;
+  demandEvidence: 'high' | 'medium' | 'low';
+  competition: 'high' | 'medium' | 'low';
+  conversionPotential: number;
+  contentUniqueness: number;
+  existingCoverage: 'full' | 'partial' | 'none';
+  totalScore: number;
+  status: 'pending' | 'approved' | 'in-progress' | 'published' | 'rejected';
+  source: 'ai-suggestion' | 'manual' | 'search-console';
+  createdAt: string;
+}
+
+export interface WeeklyTask {
+  id: string;
+  priority: 'critical' | 'high' | 'medium' | 'low';
+  module: string;
+  action: string;
+  status: 'pending' | 'in-progress' | 'done' | 'skipped';
+  dueDate: string;
+}
+
+export interface WeeklyPlan {
+  weekOf: string;
+  generatedBy: string;
+  tasks: WeeklyTask[];
+  note: string;
+}
+
+export interface TechnicalHealthItem {
+  id: string;
+  check: string;
+  status: 'pass' | 'warning' | 'fail' | 'action-required';
+  detail: string;
+  verified: boolean;
+}
+
+export interface TechnicalHealth {
+  lastChecked: string;
+  items: TechnicalHealthItem[];
+}
+
+export interface CompetitorNote {
+  id: string;
+  competitor: string;
+  finding: string;
+  opportunity: string;
+  source: string;
+  createdAt: string;
+}
+
+export interface IntentMeshData {
+  keywords: KeywordRecord[];
+  contentOpportunities: ContentOpportunity[];
+  weeklyPlan: WeeklyPlan;
+  technicalHealth: TechnicalHealth;
+  competitorNotes: CompetitorNote[];
+}
+
+export async function fetchIntentMesh(): Promise<IntentMeshData> {
+  const token = getAdminToken();
+  const res = await fetch(`${API_BASE}/api/intentmesh`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  if (!res.ok) throw new Error('Unauthorized');
+  const data = await res.json();
+  return data.data;
+}
+
+export async function fetchKeywords(): Promise<KeywordRecord[]> {
+  const token = getAdminToken();
+  const res = await fetch(`${API_BASE}/api/intentmesh/keywords`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  if (!res.ok) throw new Error('Unauthorized');
+  const data = await res.json();
+  return data.keywords || [];
+}
+
+export async function addKeyword(payload: Partial<KeywordRecord>): Promise<KeywordRecord> {
+  const token = getAdminToken();
+  const res = await fetch(`${API_BASE}/api/intentmesh/keywords`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+    body: JSON.stringify(payload),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed');
+  return data.keyword;
+}
+
+export async function deleteKeyword(id: string): Promise<void> {
+  const token = getAdminToken();
+  await fetch(`${API_BASE}/api/intentmesh/keywords/${id}`, {
+    method: 'DELETE',
+    headers: { Authorization: `Bearer ${token}` },
+  });
+}
+
+export async function fetchOpportunities(): Promise<ContentOpportunity[]> {
+  const token = getAdminToken();
+  const res = await fetch(`${API_BASE}/api/intentmesh/opportunities`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  if (!res.ok) throw new Error('Unauthorized');
+  const data = await res.json();
+  return data.opportunities || [];
+}
+
+export async function updateOpportunityStatus(id: string, status: ContentOpportunity['status']): Promise<ContentOpportunity> {
+  const token = getAdminToken();
+  const res = await fetch(`${API_BASE}/api/intentmesh/opportunities/${id}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+    body: JSON.stringify({ status }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed');
+  return data.opportunity;
+}
+
+export async function fetchWeeklyPlan(): Promise<WeeklyPlan> {
+  const token = getAdminToken();
+  const res = await fetch(`${API_BASE}/api/intentmesh/weekly-plan`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  if (!res.ok) throw new Error('Unauthorized');
+  const data = await res.json();
+  return data.weeklyPlan;
+}
+
+export async function updateWeeklyTask(taskId: string, status: WeeklyTask['status']): Promise<WeeklyTask> {
+  const token = getAdminToken();
+  const res = await fetch(`${API_BASE}/api/intentmesh/weekly-plan/${taskId}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+    body: JSON.stringify({ status }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed');
+  return data.task;
+}
+
+export async function fetchTechnicalHealth(): Promise<TechnicalHealth> {
+  const token = getAdminToken();
+  const res = await fetch(`${API_BASE}/api/intentmesh/technical-health`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  if (!res.ok) throw new Error('Unauthorized');
+  const data = await res.json();
+  return data.technicalHealth;
+}
+
+export async function updateHealthItem(itemId: string, patch: Partial<TechnicalHealthItem>): Promise<TechnicalHealthItem> {
+  const token = getAdminToken();
+  const res = await fetch(`${API_BASE}/api/intentmesh/technical-health/${itemId}`, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+    body: JSON.stringify(patch),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed');
+  return data.item;
+}

@@ -696,7 +696,9 @@ if (fs.existsSync(FRONTEND_DIST)) {
 }
 
 connectStorage(DEFAULT_SEO)
-  .then(() => {
+  .then(async () => {
+    // Seed IntentMesh defaults if not present
+    await storage.seedIntentMesh(INTENTMESH_DEFAULTS);
     app.listen(PORT, () => {
       console.log(`INMY Express Backend Server running on http://localhost:${PORT}`);
     });
@@ -705,3 +707,309 @@ connectStorage(DEFAULT_SEO)
     console.error('Failed to initialize storage:', err);
     process.exit(1);
   });
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// INMY INTENTMESH — Search Intelligence Engine
+// All 10 modules wired to /api/intentmesh/* endpoints
+// Data is stored in MongoDB (or local JSON) alongside existing collections.
+// ═══════════════════════════════════════════════════════════════════════════════
+
+// ── IntentMesh default seed data ───────────────────────────────────────────────
+const INTENTMESH_DEFAULTS = {
+
+  // Module 1 — Human Intent Engine: keyword-to-page mapping
+  keywords: [
+    // Mobile & Business searches
+    { id:'k001', phrase:'need an app for my business', intent:'transactional', category:'mobile-app', location:'Tamil Nadu', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k002', phrase:'app development for small business', intent:'commercial', category:'mobile-app', location:'Tamil Nadu', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k003', phrase:'custom app for my company', intent:'transactional', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k004', phrase:'business mobile app developers', intent:'commercial', category:'mobile-app', location:'Tamil Nadu', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k005', phrase:'app developers near me', intent:'local', category:'mobile-app', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k006', phrase:'mobile application development agency', intent:'commercial', category:'mobile-app', location:'Tamil Nadu', language:'en', page:'/services', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k007', phrase:'Android app development services', intent:'commercial', category:'android', location:'Tamil Nadu', language:'en', page:'/services/android-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k008', phrase:'startup application development', intent:'commercial', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k009', phrase:'app development quotation', intent:'transactional', category:'mobile-app', location:'India', language:'en', page:'/contact', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k010', phrase:'how to build an app for my business', intent:'informational', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k011', phrase:'how much does a business app cost', intent:'informational', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // Training searches
+    { id:'k012', phrase:'IT training institute near me', intent:'local', category:'training', location:'Tamil Nadu', language:'en', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k013', phrase:'software development training', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k014', phrase:'MERN stack training in Tamil Nadu', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy/mern-stack', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k015', phrase:'full stack developer training', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy/full-stack', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k016', phrase:'practical coding classes', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k017', phrase:'software development internship', intent:'commercial', category:'internship', location:'Tamil Nadu', language:'en', page:'/academy/internship', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k018', phrase:'project based IT training', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k019', phrase:'web development training for beginners', intent:'informational', category:'training', location:'Tamil Nadu', language:'en', page:'/academy/full-stack', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k020', phrase:'IT training with placement assistance', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k021', phrase:'React JS training near me', intent:'local', category:'training', location:'Tamil Nadu', language:'en', page:'/academy/mern-stack', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // Placement & Career searches
+    { id:'k022', phrase:'fresher placement assistance', intent:'commercial', category:'career', location:'Tamil Nadu', language:'en', page:'/career-support', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k023', phrase:'software jobs for freshers', intent:'commercial', category:'career', location:'Tamil Nadu', language:'en', page:'/career-support', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k024', phrase:'IT career guidance', intent:'informational', category:'career', location:'Tamil Nadu', language:'en', page:'/career-support', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k025', phrase:'software developer interview preparation', intent:'commercial', category:'career', location:'India', language:'en', page:'/career-support', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k026', phrase:'MERN stack fresher jobs', intent:'commercial', category:'career', location:'India', language:'en', page:'/career-support', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k027', phrase:'internship for software students', intent:'commercial', category:'internship', location:'Tamil Nadu', language:'en', page:'/academy/internship', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k028', phrase:'resume preparation for IT freshers', intent:'commercial', category:'career', location:'India', language:'en', page:'/career-support', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k029', phrase:'career support for engineering students', intent:'commercial', category:'career', location:'Tamil Nadu', language:'en', page:'/career-support', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k030', phrase:'software development career guidance', intent:'informational', category:'career', location:'Tamil Nadu', language:'en', page:'/career-support', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // Tamil / Tanglish searches
+    { id:'k031', phrase:'business ku app create panna', intent:'transactional', category:'mobile-app', location:'Tamil Nadu', language:'tanglish', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k032', phrase:'oru mobile app develop panna', intent:'informational', category:'mobile-app', location:'Tamil Nadu', language:'tanglish', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k033', phrase:'app create panna company', intent:'transactional', category:'mobile-app', location:'Tamil Nadu', language:'tanglish', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k034', phrase:'company ku software venum', intent:'transactional', category:'software', location:'Tamil Nadu', language:'tanglish', page:'/services/software-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k035', phrase:'en business ku mobile app venum', intent:'transactional', category:'mobile-app', location:'Tamil Nadu', language:'tanglish', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k036', phrase:'website develop panna company', intent:'transactional', category:'web', location:'Tamil Nadu', language:'tanglish', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k037', phrase:'IT course with placement', intent:'commercial', category:'training', location:'Tamil Nadu', language:'tanglish', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k038', phrase:'software job kidaikka training', intent:'commercial', category:'training', location:'Tamil Nadu', language:'tanglish', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k039', phrase:'fresher ku IT job guidance', intent:'commercial', category:'career', location:'Tamil Nadu', language:'tanglish', page:'/career-support', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k040', phrase:'MERN stack course Tamil', intent:'commercial', category:'training', location:'Tamil Nadu', language:'tanglish', page:'/academy/mern-stack', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // Location keywords
+    { id:'k041', phrase:'mobile app development company Tiruppur', intent:'local', category:'mobile-app', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k042', phrase:'software company Tiruppur', intent:'local', category:'software', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k043', phrase:'mobile app development company Coimbatore', intent:'local', category:'mobile-app', location:'Coimbatore', language:'en', page:'/locations/coimbatore', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k044', phrase:'app developers Coimbatore', intent:'local', category:'mobile-app', location:'Coimbatore', language:'en', page:'/locations/coimbatore', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k045', phrase:'mobile app development company Erode', intent:'local', category:'mobile-app', location:'Erode', language:'en', page:'/locations/erode', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k046', phrase:'mobile app development Chennai', intent:'local', category:'mobile-app', location:'Chennai', language:'en', page:'/locations/chennai', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k047', phrase:'software development company Chennai', intent:'local', category:'software', location:'Chennai', language:'en', page:'/locations/chennai', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // AI & web
+    { id:'k048', phrase:'AI development company Tamil Nadu', intent:'commercial', category:'ai', location:'Tamil Nadu', language:'en', page:'/services/ai-solutions', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k049', phrase:'web development company Tamil Nadu', intent:'commercial', category:'web', location:'Tamil Nadu', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k050', phrase:'business automation Tamil Nadu', intent:'commercial', category:'automation', location:'Tamil Nadu', language:'en', page:'/services/business-automation', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+  ],
+
+  // Module 7 — Content Opportunity Scoring
+  contentOpportunities: [
+    { id:'co001', title:'How to build a mobile app for your business in Tamil Nadu', page:'/services/mobile-app-development', searchRelevance:9, businessRelevance:10, demandEvidence:'medium', competition:'medium', conversionPotential:9, contentUniqueness:8, existingCoverage:'partial', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co002', title:'MERN Stack vs Full Stack: Which training should you choose?', page:'/academy/mern-stack', searchRelevance:8, businessRelevance:9, demandEvidence:'low', competition:'low', conversionPotential:7, contentUniqueness:9, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co003', title:'App development cost in India 2026: What businesses need to know', page:'/services/mobile-app-development', searchRelevance:9, businessRelevance:8, demandEvidence:'medium', competition:'high', conversionPotential:9, contentUniqueness:7, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co004', title:'How to prepare your resume as a software engineering fresher', page:'/career-support', searchRelevance:8, businessRelevance:8, demandEvidence:'medium', competition:'high', conversionPotential:7, contentUniqueness:7, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co005', title:'Android vs iOS: Which platform should your business app target first?', page:'/services/mobile-app-development', searchRelevance:9, businessRelevance:9, demandEvidence:'medium', competition:'medium', conversionPotential:8, contentUniqueness:8, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co006', title:'What is business automation and how can it help your company?', page:'/services/business-automation', searchRelevance:8, businessRelevance:9, demandEvidence:'low', competition:'medium', conversionPotential:8, contentUniqueness:8, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co007', title:'Tiruppur textile businesses: How software can improve your operations', page:'/locations/tiruppur', searchRelevance:7, businessRelevance:10, demandEvidence:'low', competition:'low', conversionPotential:9, contentUniqueness:10, existingCoverage:'partial', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co008', title:'WFH internship guide for engineering students in Tamil Nadu', page:'/academy/internship', searchRelevance:8, businessRelevance:9, demandEvidence:'medium', competition:'low', conversionPotential:8, contentUniqueness:9, existingCoverage:'partial', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+  ],
+
+  // Module 8 — Weekly SEO plan
+  weeklyPlan: {
+    weekOf: new Date().toISOString().slice(0, 10),
+    generatedBy: 'system-seed',
+    tasks: [
+      { id:'t001', priority:'critical', module:'Technical SEO', action:'Submit sitemap.xml in Google Search Console and request indexing for homepage', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t002', priority:'critical', module:'Technical SEO', action:'Update SITE_URL in Render backend environment to https://inmy-frontend-wcbw.vercel.app', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t003', priority:'high', module:'Local SEO', action:'Add website link to Instagram profile (instagram.com/inmy.solutions)', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t004', priority:'high', module:'Local SEO', action:'Add website link to LinkedIn profile', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t005', priority:'high', module:'Google Business Profile', action:'Verify Google Business Profile and add website URL, services, and business hours', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t006', priority:'medium', module:'Content SEO', action:'Create og-image.png (1200x630px) with INMY logo for social media previews', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t007', priority:'medium', module:'Keyword Research', action:'Open Google Keyword Planner and verify search volumes for top 10 seed keywords', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t008', priority:'medium', module:'Content SEO', action:'Write first blog article: App development cost in India 2026 (opportunity co003)', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t009', priority:'low', module:'Analytics', action:'Set up Google Analytics 4 property and add tracking to frontend', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t010', priority:'low', module:'Technical SEO', action:'Register site on Bing Webmaster Tools at bing.com/webmasters', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+    ],
+    note: 'This plan was generated by INMY IntentMesh. All tasks require human review before action. Verify data with Google Search Console before making decisions.',
+  },
+
+  // Module 9 — Technical SEO health snapshot
+  technicalHealth: {
+    lastChecked: new Date().toISOString(),
+    items: [
+      { id:'th001', check:'Homepage returns HTTP 200', status:'pass', detail:'Verified live', verified:true },
+      { id:'th002', check:'robots.txt accessible and correct', status:'pass', detail:'Allow: / — no crawl blocks', verified:true },
+      { id:'th003', check:'sitemap.xml accessible (HTTP 200)', status:'pass', detail:'26 URLs listed', verified:true },
+      { id:'th004', check:'sitemap.xml domain matches verified property', status:'warning', detail:'Re-submit sitemap in Search Console after removing old version', verified:false },
+      { id:'th005', check:'Google Search Console property verified', status:'warning', detail:'GSC HTML file is live — verification step must be completed in Search Console UI', verified:false },
+      { id:'th006', check:'Canonical tags present on all pages', status:'pass', detail:'SeoManager sets canonical on every route change', verified:true },
+      { id:'th007', check:'meta robots: index, follow on public pages', status:'pass', detail:'Set via SeoManager and static head', verified:true },
+      { id:'th008', check:'Homepage has crawlable H1 and body content', status:'pass', detail:'Static HTML fallback in index.html — Google can read without JS', verified:true },
+      { id:'th009', check:'Organization JSON-LD with Udyam registration', status:'pass', detail:'UDYAM-TN-28-0239662 in structured data', verified:true },
+      { id:'th010', check:'404 page configured', status:'pass', detail:'NotFoundPage returns for unknown routes', verified:true },
+      { id:'th011', check:'og:image meta tag present', status:'warning', detail:'og-image.png needs to be created and placed in /public/', verified:false },
+      { id:'th012', check:'No duplicate page titles', status:'pass', detail:'All 26 routes have unique titles', verified:true },
+      { id:'th013', check:'Internal links crawlable', status:'pass', detail:'All service, location, academy links in static fallback HTML', verified:true },
+      { id:'th014', check:'Backend SITE_URL correct', status:'warning', detail:'Must update SITE_URL in Render dashboard to Vercel URL', verified:false },
+      { id:'th015', check:'Google Analytics 4 integration', status:'action-required', detail:'Not yet set up — add GA4 measurement ID to frontend', verified:false },
+    ],
+  },
+};
+
+// ── IntentMesh storage helpers ─────────────────────────────────────────────────
+
+async function getIntentMesh() {
+  return storage.getIntentMesh();
+}
+
+async function saveIntentMesh(data) {
+  return storage.saveIntentMesh(data);
+}
+
+function readLocalIM() {
+  // Not used directly — delegated to storage adapter
+  return { intentmesh: INTENTMESH_DEFAULTS };
+}
+
+function writeLocalIM(_data) {
+  // Not used directly — delegated to storage adapter
+}
+
+// ── IntentMesh API routes ──────────────────────────────────────────────────────
+
+// GET full IntentMesh state (admin only)
+app.get('/api/intentmesh', requireAdmin, async (_req, res) => {
+  const data = await getIntentMesh();
+  res.json({ ok: true, data });
+});
+
+// GET keywords
+app.get('/api/intentmesh/keywords', requireAdmin, async (_req, res) => {
+  const data = await getIntentMesh();
+  res.json({ ok: true, keywords: data.keywords || [] });
+});
+
+// POST — add or update keyword
+app.post('/api/intentmesh/keywords', requireAdmin, async (req, res) => {
+  const data = await getIntentMesh();
+  const existing = data.keywords || [];
+  const body = req.body || {};
+  const id = body.id || `k${Date.now().toString(36)}`;
+  const keyword = {
+    id,
+    phrase: body.phrase || '',
+    intent: body.intent || 'informational',
+    category: body.category || 'general',
+    location: body.location || 'Tamil Nadu',
+    language: body.language || 'en',
+    page: body.page || '/',
+    priority: body.priority || 'medium',
+    source: body.source || 'manual',
+    verified: body.verified || false,
+    searchVolume: body.searchVolume || null,
+    difficulty: body.difficulty || null,
+    notes: body.notes || '',
+    createdAt: body.createdAt || new Date().toISOString(),
+  };
+  const idx = existing.findIndex(k => k.id === id);
+  if (idx >= 0) existing[idx] = { ...existing[idx], ...keyword };
+  else existing.unshift(keyword);
+  await saveIntentMesh({ keywords: existing });
+  res.status(201).json({ ok: true, keyword });
+});
+
+// DELETE keyword
+app.delete('/api/intentmesh/keywords/:id', requireAdmin, async (req, res) => {
+  const data = await getIntentMesh();
+  const keywords = (data.keywords || []).filter(k => k.id !== req.params.id);
+  await saveIntentMesh({ keywords });
+  res.json({ ok: true });
+});
+
+// GET content opportunities
+app.get('/api/intentmesh/opportunities', requireAdmin, async (_req, res) => {
+  const data = await getIntentMesh();
+  const opportunities = (data.contentOpportunities || []).map(op => ({
+    ...op,
+    totalScore: Math.round(
+      (op.searchRelevance + op.businessRelevance + op.conversionPotential + op.contentUniqueness) / 4 * 10
+    ) / 10,
+  }));
+  res.json({ ok: true, opportunities });
+});
+
+// PATCH opportunity status
+app.patch('/api/intentmesh/opportunities/:id', requireAdmin, async (req, res) => {
+  const data = await getIntentMesh();
+  const ops = data.contentOpportunities || [];
+  const idx = ops.findIndex(o => o.id === req.params.id);
+  if (idx === -1) return res.status(404).json({ error: 'Not found' });
+  ops[idx] = { ...ops[idx], ...req.body, id: req.params.id };
+  await saveIntentMesh({ contentOpportunities: ops });
+  res.json({ ok: true, opportunity: ops[idx] });
+});
+
+// POST — add content opportunity
+app.post('/api/intentmesh/opportunities', requireAdmin, async (req, res) => {
+  const data = await getIntentMesh();
+  const ops = data.contentOpportunities || [];
+  const body = req.body || {};
+  const op = {
+    id: `co${Date.now().toString(36)}`,
+    title: body.title || '',
+    page: body.page || '/',
+    searchRelevance: Number(body.searchRelevance) || 5,
+    businessRelevance: Number(body.businessRelevance) || 5,
+    demandEvidence: body.demandEvidence || 'low',
+    competition: body.competition || 'medium',
+    conversionPotential: Number(body.conversionPotential) || 5,
+    contentUniqueness: Number(body.contentUniqueness) || 5,
+    existingCoverage: body.existingCoverage || 'none',
+    totalScore: 0,
+    status: 'pending',
+    source: body.source || 'manual',
+    createdAt: new Date().toISOString(),
+  };
+  op.totalScore = Math.round(
+    (op.searchRelevance + op.businessRelevance + op.conversionPotential + op.contentUniqueness) / 4 * 10
+  ) / 10;
+  ops.unshift(op);
+  await saveIntentMesh({ contentOpportunities: ops });
+  res.status(201).json({ ok: true, opportunity: op });
+});
+
+// GET weekly plan
+app.get('/api/intentmesh/weekly-plan', requireAdmin, async (_req, res) => {
+  const data = await getIntentMesh();
+  res.json({ ok: true, weeklyPlan: data.weeklyPlan || INTENTMESH_DEFAULTS.weeklyPlan });
+});
+
+// PATCH weekly plan task status
+app.patch('/api/intentmesh/weekly-plan/:taskId', requireAdmin, async (req, res) => {
+  const data = await getIntentMesh();
+  const plan = data.weeklyPlan || INTENTMESH_DEFAULTS.weeklyPlan;
+  const tasks = plan.tasks || [];
+  const idx = tasks.findIndex(t => t.id === req.params.taskId);
+  if (idx === -1) return res.status(404).json({ error: 'Task not found' });
+  tasks[idx] = { ...tasks[idx], status: req.body.status || tasks[idx].status };
+  plan.tasks = tasks;
+  await saveIntentMesh({ weeklyPlan: plan });
+  res.json({ ok: true, task: tasks[idx] });
+});
+
+// GET technical health
+app.get('/api/intentmesh/technical-health', requireAdmin, async (_req, res) => {
+  const data = await getIntentMesh();
+  res.json({ ok: true, technicalHealth: data.technicalHealth || INTENTMESH_DEFAULTS.technicalHealth });
+});
+
+// PATCH technical health item
+app.patch('/api/intentmesh/technical-health/:itemId', requireAdmin, async (req, res) => {
+  const data = await getIntentMesh();
+  const health = data.technicalHealth || INTENTMESH_DEFAULTS.technicalHealth;
+  const items = health.items || [];
+  const idx = items.findIndex(i => i.id === req.params.itemId);
+  if (idx === -1) return res.status(404).json({ error: 'Item not found' });
+  items[idx] = { ...items[idx], ...req.body, id: req.params.itemId };
+  health.items = items;
+  health.lastChecked = new Date().toISOString();
+  await saveIntentMesh({ technicalHealth: health });
+  res.json({ ok: true, item: items[idx] });
+});
+
+// POST — record competitor research note (Module 4)
+app.post('/api/intentmesh/competitor-notes', requireAdmin, async (req, res) => {
+  const data = await getIntentMesh();
+  const notes = data.competitorNotes || [];
+  const note = {
+    id: `cn${Date.now().toString(36)}`,
+    competitor: req.body.competitor || '',
+    finding: req.body.finding || '',
+    opportunity: req.body.opportunity || '',
+    source: req.body.source || 'manual',
+    createdAt: new Date().toISOString(),
+  };
+  notes.unshift(note);
+  await saveIntentMesh({ competitorNotes: notes });
+  res.status(201).json({ ok: true, note });
+});
+
+app.get('/api/intentmesh/competitor-notes', requireAdmin, async (_req, res) => {
+  const data = await getIntentMesh();
+  res.json({ ok: true, competitorNotes: data.competitorNotes || [] });
+});

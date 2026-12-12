@@ -254,5 +254,44 @@ export function createStorageAdapter(defaultSeo) {
         ) || null
       );
     },
+
+    async getIntentMesh(defaultData) {
+      if (mongoDb) {
+        const doc = await mongoDb.collection('intentmesh').findOne({ _id: 'global' });
+        if (!doc) return defaultData || null;
+        const { _id: _dropped, ...rest } = doc;
+        return rest;
+      }
+      const db = readLocal(defaultSeo);
+      return db.intentmesh || defaultData || null;
+    },
+
+    async saveIntentMesh(data) {
+      if (mongoDb) {
+        await mongoDb
+          .collection('intentmesh')
+          .updateOne({ _id: 'global' }, { $set: data }, { upsert: true });
+        return data;
+      }
+      const db = readLocal(defaultSeo);
+      db.intentmesh = { ...(db.intentmesh || {}), ...data };
+      writeLocal(db);
+      return db.intentmesh;
+    },
+
+    async seedIntentMesh(defaultData) {
+      if (mongoDb) {
+        const existing = await mongoDb.collection('intentmesh').findOne({ _id: 'global' });
+        if (!existing) {
+          await mongoDb.collection('intentmesh').insertOne({ _id: 'global', ...defaultData });
+        }
+        return;
+      }
+      const db = readLocal(defaultSeo);
+      if (!db.intentmesh) {
+        db.intentmesh = defaultData;
+        writeLocal(db);
+      }
+    },
   };
 }

@@ -16,6 +16,7 @@ import {
   RefreshCw,
   Save,
   Search,
+  Sparkles,
   Trash2,
   TrendingUp,
   Users,
@@ -50,8 +51,9 @@ import {
   updateEnrollment,
   updateMouStatus,
 } from '../utils/api';
+import { IntentMeshPage } from './IntentMeshPage';
 
-type AdminTab = 'overview' | 'mous_courses' | 'certificates' | 'seo';
+type AdminTab = 'overview' | 'mous_courses' | 'certificates' | 'seo' | 'intentmesh';
 type EnquiryFilter = 'all' | 'college' | 'student' | 'business';
 
 export const AdminPage: React.FC = () => {
@@ -327,6 +329,18 @@ export const AdminPage: React.FC = () => {
               >
                 <Globe className="w-3.5 h-3.5" />
                 <span>SEO</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setActiveTab('intentmesh')}
+                className={`inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-xs font-bold transition-colors ${
+                  activeTab === 'intentmesh'
+                    ? 'bg-gradient-to-r from-[#352673] to-[#9C2FF1] text-white'
+                    : 'text-[#6B6870] hover:text-[#0B0B0D]'
+                }`}
+              >
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>IntentMesh</span>
               </button>
             </div>
 
@@ -1518,6 +1532,10 @@ export const AdminPage: React.FC = () => {
               </div>
             </form>
           )
+        )}
+        {/* IntentMesh Tab */}
+        {activeTab === 'intentmesh' && (
+          <IntentMeshPage />
         )}
       </div>
     </main>
