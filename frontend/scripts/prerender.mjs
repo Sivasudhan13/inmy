@@ -296,12 +296,23 @@ function staticBody(meta, routePath) {
     ([href, label]) =>
       `<li><a href="${href}" style="color:#0B0B0D;text-decoration:none;">${label}</a></li>`
   ).join('');
-  const bullets = (meta.bullets || [])
+  const bullets = (meta.sections?.length ? [] : (meta.bullets || []))
     .map(
       (b) =>
         `<li style="font-size:0.95rem;color:#444;line-height:1.7;background:#fff;border:1px solid #E9E9EC;border-radius:10px;padding:12px 16px;">${escText(b)}</li>`
     )
     .join('');
+  const articleSections = (meta.sections || [])
+    .map(
+      (section) => `<section style="margin:0 0 32px;">
+        <h2 style="font-size:1.4rem;font-weight:800;color:#0B0B0D;line-height:1.3;margin:0 0 12px;">${escText(section.heading)}</h2>
+        ${(section.paragraphs || []).map((paragraph) => `<p style="font-size:1rem;color:#444;line-height:1.8;margin:0 0 14px;">${escText(paragraph)}</p>`).join('')}
+      </section>`
+    )
+    .join('');
+  const articleContentSection = articleSections
+    ? `<article aria-label="${escAttr(meta.h1 || meta.title)}" style="padding:40px 24px;max-width:860px;margin:0 auto;">${articleSections}</article>`
+    : '';
   const links = (meta.links || [])
     .map(
       (l) =>
@@ -338,6 +349,7 @@ function staticBody(meta, routePath) {
             <a href="${site.whatsapp}" style="display:inline-block;background:#22C55E;color:#fff;padding:12px 24px;border-radius:999px;font-size:0.875rem;font-weight:600;text-decoration:none;" target="_blank" rel="noopener noreferrer">WhatsApp: ${site.phone}</a>
           </div>
         </section>
+        ${articleContentSection}
         ${bulletsSection}
         ${linksSection}
         <section style="padding:40px 24px;background:#F7F7F9;border-top:1px solid #E9E9EC;">
@@ -389,7 +401,7 @@ for (const post of blogData.posts) {
       category: post.category,
       h1: post.title,
       lead: `${post.description} — by ${blogData.author?.name || 'Sivasudhan E'} (${blogData.author?.role || 'Founder, INMY'}), ${post.publishedAt}, ${minutes} min read.`,
-      bullets: post.sections.map((s) => s.heading),
+      sections: post.sections,
       links: [
         { label: 'All articles', href: '/blog' },
         { label: 'Our services', href: '/services' },
