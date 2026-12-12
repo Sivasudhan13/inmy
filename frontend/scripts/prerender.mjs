@@ -152,6 +152,7 @@ function buildRouteJsonLd(routePath, meta) {
           headline: meta.h1 || meta.title,
           description: meta.description,
           datePublished: meta.publishedAt,
+          dateModified: meta.updatedAt || meta.publishedAt,
           author: { '@type': 'Person', name: blogData.author?.name || 'Sivasudhan E' },
           publisher: { '@id': `${base}/#organization` },
           mainEntityOfPage: url,
@@ -313,6 +314,20 @@ function staticBody(meta, routePath) {
   const articleContentSection = articleSections
     ? `<article aria-label="${escAttr(meta.h1 || meta.title)}" style="padding:40px 24px;max-width:860px;margin:0 auto;">${articleSections}</article>`
     : '';
+  const faqItems = (meta.faqs || [])
+    .map(
+      (f) => `<div style="margin-bottom:18px;">
+        <h3 style="font-size:1rem;font-weight:700;color:#0B0B0D;margin:0 0 6px;">${escText(f.q)}</h3>
+        <p style="font-size:0.9rem;color:#444;line-height:1.7;margin:0;">${escText(f.a)}</p>
+      </div>`
+    )
+    .join('');
+  const faqSection = faqItems
+    ? `<section style="padding:36px 24px;max-width:860px;margin:0 auto;">
+        <h2 style="font-size:1.4rem;font-weight:800;color:#0B0B0D;margin-bottom:16px;">Frequently asked questions</h2>
+        ${faqItems}
+      </section>`
+    : '';
   const links = (meta.links || [])
     .map(
       (l) =>
@@ -350,6 +365,7 @@ function staticBody(meta, routePath) {
           </div>
         </section>
         ${articleContentSection}
+        ${faqSection}
         ${bulletsSection}
         ${linksSection}
         <section style="padding:40px 24px;background:#F7F7F9;border-top:1px solid #E9E9EC;">
@@ -398,6 +414,8 @@ for (const post of blogData.posts) {
       changefreq: 'monthly',
       schema: 'article',
       publishedAt: post.publishedAt,
+      updatedAt: post.updatedAt,
+      faqs: post.faqs || [],
       category: post.category,
       h1: post.title,
       lead: `${post.description} — by ${blogData.author?.name || 'Sivasudhan E'} (${blogData.author?.role || 'Founder, INMY'}), ${post.publishedAt}, ${minutes} min read.`,
@@ -496,7 +514,41 @@ fs.writeFileSync(
 // ── robots.txt from the same manifest ────────────────────────────────────────
 fs.writeFileSync(
   path.join(distDir, 'robots.txt'),
-  `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\n\nSitemap: ${base}/sitemap.xml\n`
+  [
+    'User-agent: *',
+    'Allow: /',
+    'Disallow: /admin/',
+    'Disallow: /api/',
+    '',
+    '# Search and AI crawlers — explicitly allowed so INMY content is',
+    '# discoverable in AI-assisted search surfaces, not just classic results.',
+    'User-agent: Bingbot',
+    'Allow: /',
+    '',
+    'User-agent: OAI-SearchBot',
+    'Allow: /',
+    '',
+    'User-agent: GPTBot',
+    'Allow: /',
+    '',
+    'User-agent: ChatGPT-User',
+    'Allow: /',
+    '',
+    'User-agent: Google-Extended',
+    'Allow: /',
+    '',
+    'User-agent: ClaudeBot',
+    'Allow: /',
+    '',
+    'User-agent: PerplexityBot',
+    'Allow: /',
+    '',
+    'User-agent: Applebot',
+    'Allow: /',
+    '',
+    `Sitemap: ${base}/sitemap.xml`,
+    '',
+  ].join('\n')
 );
 
 console.log(`[prerender] wrote ${written} route HTML files (${routeEntries.length} routes incl. ${contentRoutes.length} content pages), 404.html, sitemap.xml (${routeEntries.length} URLs), robots.txt — build date ${buildDate}`);

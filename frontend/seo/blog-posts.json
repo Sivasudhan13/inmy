@@ -1,122 +1,439 @@
 {
-  "author": { "name": "Sivasudhan E", "role": "Founder, INMY" },
+  "author": {
+    "name": "Sivasudhan E",
+    "role": "Founder, INMY"
+  },
   "posts": [
     {
       "slug": "how-ai-is-transforming-small-businesses",
       "title": "How AI Is Transforming Small Businesses",
       "description": "A practical, hype-free look at where artificial intelligence genuinely helps small businesses today — and where it does not.",
       "category": "Artificial Intelligence",
-      "tags": ["AI", "small business", "automation"],
+      "tags": [
+        "AI",
+        "small business",
+        "automation"
+      ],
       "publishedAt": "2026-12-12",
       "sections": [
-        { "heading": "Where AI actually helps", "paragraphs": ["Artificial intelligence is most useful to a small business when it removes repetitive judgment work: classifying incoming messages, drafting first-pass replies, extracting data from documents, summarising long threads, and spotting unusual entries in a ledger. These tasks do not need a research lab. They need a well-scoped model connected to the systems you already use.", "The pattern that works is narrow and boring: one workflow, one clear input, one measurable output. A textile exporter that used to retype purchase orders from email attachments can have them extracted and queued for approval. A clinic can have appointment requests answered and scheduled without a staff member watching the inbox all day."] },
-        { "heading": "Where it does not", "paragraphs": ["AI is the wrong tool when the cost of a mistake is high and no human reviews the result. Automated replies to unhappy customers, unreviewed legal or tax wording, and fully automated hiring decisions are examples where the downside outweighs the saved minutes.", "It is also the wrong tool when the underlying process is broken. Automating a chaotic workflow makes the chaos faster. Fix the steps first, then automate them."] },
-        { "heading": "What a realistic first project looks like", "paragraphs": ["Pick one repeated task that consumes staff hours every week. Define what a correct output looks like. Keep a human approving the output for the first month, and measure the time saved. If the numbers justify it, expand to the next task.", "You do not need to train your own model for most of these use cases. Integration work — connecting a capable model to your data with the right prompts, validation and logging — is where the engineering effort belongs, and it is the kind of work we do at INMY."] },
-        { "heading": "Costs and data hygiene", "paragraphs": ["Before any AI project, check what data you actually have and whether you are allowed to use it. Customer personal data should stay inside systems you control or a provider with an acceptable data policy. Clean, structured, consented data is worth more than a clever model fed messy spreadsheets."] },
-        { "heading": "A sane checklist", "paragraphs": ["Start with one workflow. Define success numerically. Keep a human in the loop. Log every automated action so errors are traceable. Review monthly, and stop the experiment if the numbers disappoint. Treat AI as an expense-reducing tool with measurable payback, not a strategy by itself."] }
-      ]
+        {
+          "heading": "Where AI actually helps",
+          "paragraphs": [
+            "Artificial intelligence is most useful to a small business when it removes repetitive judgment work: classifying incoming messages, drafting first-pass replies, extracting data from documents, summarising long threads, and spotting unusual entries in a ledger. These tasks do not need a research lab. They need a well-scoped model connected to the systems you already use.",
+            "The pattern that works is narrow and boring: one workflow, one clear input, one measurable output. A textile exporter that used to retype purchase orders from email attachments can have them extracted and queued for approval. A clinic can have appointment requests answered and scheduled without a staff member watching the inbox all day."
+          ]
+        },
+        {
+          "heading": "Where it does not",
+          "paragraphs": [
+            "AI is the wrong tool when the cost of a mistake is high and no human reviews the result. Automated replies to unhappy customers, unreviewed legal or tax wording, and fully automated hiring decisions are examples where the downside outweighs the saved minutes.",
+            "It is also the wrong tool when the underlying process is broken. Automating a chaotic workflow makes the chaos faster. Fix the steps first, then automate them."
+          ]
+        },
+        {
+          "heading": "What a realistic first project looks like",
+          "paragraphs": [
+            "Pick one repeated task that consumes staff hours every week. Define what a correct output looks like. Keep a human approving the output for the first month, and measure the time saved. If the numbers justify it, expand to the next task.",
+            "You do not need to train your own model for most of these use cases. Integration work — connecting a capable model to your data with the right prompts, validation and logging — is where the engineering effort belongs, and it is the kind of work we do at INMY."
+          ]
+        },
+        {
+          "heading": "Costs and data hygiene",
+          "paragraphs": [
+            "Before any AI project, check what data you actually have and whether you are allowed to use it. Customer personal data should stay inside systems you control or a provider with an acceptable data policy. Clean, structured, consented data is worth more than a clever model fed messy spreadsheets."
+          ]
+        },
+        {
+          "heading": "A sane checklist",
+          "paragraphs": [
+            "Start with one workflow. Define success numerically. Keep a human in the loop. Log every automated action so errors are traceable. Review monthly, and stop the experiment if the numbers disappoint. Treat AI as an expense-reducing tool with measurable payback, not a strategy by itself."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the cheapest useful AI project for a small business?",
+          "a": "Automating one repetitive document or message task — extraction of purchase orders or drafting first-pass replies — with a human approving outputs. Narrow scope keeps cost and risk low."
+        },
+        {
+          "q": "Do we need our own AI model?",
+          "a": "No. Most practical systems integrate an existing capable model with your data, validation and logging. INMY builds that integration layer."
+        }
+      ],
+      "updatedAt": "2026-12-12"
     },
     {
       "slug": "how-to-build-a-mobile-app-for-your-startup",
       "title": "How to Build a Mobile App for Your Startup",
       "description": "A step-by-step guide for founders: scoping an app, choosing a development approach, and launching without burning your runway.",
       "category": "Mobile Development",
-      "tags": ["startups", "mobile apps", "product development"],
+      "tags": [
+        "startups",
+        "mobile apps",
+        "product development"
+      ],
       "publishedAt": "2026-12-12",
       "sections": [
-        { "heading": "Start from the problem, not the app", "paragraphs": ["Write down the single job your app does for its first users. If you cannot state it in one sentence, the build will drift. Every feature request that does not serve that sentence belongs in a later version."] },
-        { "heading": "Choose your platform deliberately", "paragraphs": ["If your first users are split between Android and iOS and the app is mostly forms, lists and notifications, a cross-platform framework such as React Native usually costs less and ships sooner than two native codebases.", "Go fully native — Kotlin for Android, Swift for iOS — when you need heavy graphics, deep platform integration, or the last word in performance. Be honest about which category you are in; most business apps are not in it."] },
-        { "heading": "Scope an honest first version", "paragraphs": ["A first version needs authentication, one core workflow done well, basic analytics, and a way to contact you. It does not need social login, chat, a referral program and an admin console with forty screens. Ship small, watch real usage, then decide.", "Write the store listing and screenshots before development ends. They force you to describe the app plainly, and they are part of your conversion funnel."] },
-        { "heading": "Budgeting and timeline reality", "paragraphs": ["Costs scale with screens, integrations and backend complexity, not with ambition. A focused single-workflow app is a different project from a marketplace with payments, seller dashboards and moderation. Ask any development partner for a breakdown by feature so you can cut scope deliberately instead of discovering overruns late.", "Plan for launch costs too: store registrations, testing devices and post-launch fixes."] },
-        { "heading": "After launch", "paragraphs": ["Instrument the app on day one: activation, core workflow completion and retention are the numbers that matter. Ship small updates on a steady cadence. An app that visibly improves every few weeks earns trust from users and from you."] }
-      ]
+        {
+          "heading": "Start from the problem, not the app",
+          "paragraphs": [
+            "Write down the single job your app does for its first users. If you cannot state it in one sentence, the build will drift. Every feature request that does not serve that sentence belongs in a later version."
+          ]
+        },
+        {
+          "heading": "Choose your platform deliberately",
+          "paragraphs": [
+            "If your first users are split between Android and iOS and the app is mostly forms, lists and notifications, a cross-platform framework such as React Native usually costs less and ships sooner than two native codebases.",
+            "Go fully native — Kotlin for Android, Swift for iOS — when you need heavy graphics, deep platform integration, or the last word in performance. Be honest about which category you are in; most business apps are not in it."
+          ]
+        },
+        {
+          "heading": "Scope an honest first version",
+          "paragraphs": [
+            "A first version needs authentication, one core workflow done well, basic analytics, and a way to contact you. It does not need social login, chat, a referral program and an admin console with forty screens. Ship small, watch real usage, then decide.",
+            "Write the store listing and screenshots before development ends. They force you to describe the app plainly, and they are part of your conversion funnel."
+          ]
+        },
+        {
+          "heading": "Budgeting and timeline reality",
+          "paragraphs": [
+            "Costs scale with screens, integrations and backend complexity, not with ambition. A focused single-workflow app is a different project from a marketplace with payments, seller dashboards and moderation. Ask any development partner for a breakdown by feature so you can cut scope deliberately instead of discovering overruns late.",
+            "Plan for launch costs too: store registrations, testing devices and post-launch fixes."
+          ]
+        },
+        {
+          "heading": "After launch",
+          "paragraphs": [
+            "Instrument the app on day one: activation, core workflow completion and retention are the numbers that matter. Ship small updates on a steady cadence. An app that visibly improves every few weeks earns trust from users and from you."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How long does a first version take?",
+          "a": "A focused single-workflow app is typically a matter of weeks, not quarters; exact timelines come from a scoped estimate after a requirements conversation."
+        },
+        {
+          "q": "Should we launch on Android, iOS or both first?",
+          "a": "Launch where your first users are. If both stores matter early, React Native usually reaches both sooner than two native builds."
+        }
+      ],
+      "updatedAt": "2026-12-12"
     },
     {
       "slug": "react-native-vs-native-app-development",
       "title": "React Native vs Native App Development",
       "description": "When one codebase is the right choice, when native is worth the cost, and how to decide for a business app.",
       "category": "Mobile Development",
-      "tags": ["React Native", "Android", "iOS", "architecture"],
+      "tags": [
+        "React Native",
+        "Android",
+        "iOS",
+        "architecture"
+      ],
       "publishedAt": "2026-12-12",
       "sections": [
-        { "heading": "The real trade-off", "paragraphs": ["React Native gives you one TypeScript codebase producing apps for both Android and iOS. You pay for that with occasional platform-specific work and dependency on the framework's release cycle. Native development gives you the platform's own tools and best possible performance, and you pay for it twice — once per platform — forever."] },
-        { "heading": "Choose React Native when", "paragraphs": ["The app is built from lists, forms, feeds and notifications. Your team is already comfortable in the React ecosystem, which also helps with hiring. You want both stores supplied from one release train, and time-to-market matters more than the last few frames of animation smoothness."] },
-        { "heading": "Choose native when", "paragraphs": ["You need heavy real-time graphics, video processing or AR. You depend on platform APIs that the bridge exposes awkwardly. You have separate Android and iOS teams anyway, or regulatory constraints that make a shared JavaScript layer unwelcome."] },
-        { "heading": "A decision procedure", "paragraphs": ["List your app's screens and mark any that need unusual platform capability. If that list is short, React Native is almost always the cheaper path to a solid product, and native modules can cover the exceptions. If the list is long, budget for two native codebases and say so early.", "Whatever you choose, keep the backend API platform-neutral so the decision stays reversible where it matters most."] }
-      ]
+        {
+          "heading": "The real trade-off",
+          "paragraphs": [
+            "React Native gives you one TypeScript codebase producing apps for both Android and iOS. You pay for that with occasional platform-specific work and dependency on the framework's release cycle. Native development gives you the platform's own tools and best possible performance, and you pay for it twice — once per platform — forever."
+          ]
+        },
+        {
+          "heading": "Choose React Native when",
+          "paragraphs": [
+            "The app is built from lists, forms, feeds and notifications. Your team is already comfortable in the React ecosystem, which also helps with hiring. You want both stores supplied from one release train, and time-to-market matters more than the last few frames of animation smoothness."
+          ]
+        },
+        {
+          "heading": "Choose native when",
+          "paragraphs": [
+            "You need heavy real-time graphics, video processing or AR. You depend on platform APIs that the bridge exposes awkwardly. You have separate Android and iOS teams anyway, or regulatory constraints that make a shared JavaScript layer unwelcome."
+          ]
+        },
+        {
+          "heading": "A decision procedure",
+          "paragraphs": [
+            "List your app's screens and mark any that need unusual platform capability. If that list is short, React Native is almost always the cheaper path to a solid product, and native modules can cover the exceptions. If the list is long, budget for two native codebases and say so early.",
+            "Whatever you choose, keep the backend API platform-neutral so the decision stays reversible where it matters most."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is React Native good enough for a business app?",
+          "a": "For apps built from lists, forms, feeds and notifications, yes — near-native performance with one codebase across Android and iOS."
+        },
+        {
+          "q": "Can we start React Native and go native later?",
+          "a": "Keep the backend API platform-neutral and the answer is usually yes for most features; heavy graphics work would be rebuilt natively if it becomes necessary."
+        }
+      ],
+      "updatedAt": "2026-12-12"
     },
     {
       "slug": "how-business-automation-saves-time",
       "title": "How Business Automation Saves Time",
       "description": "Which manual processes are worth automating first, how to measure the saving, and the failure modes to avoid.",
       "category": "Business Automation",
-      "tags": ["automation", "operations", "workflows"],
+      "tags": [
+        "automation",
+        "operations",
+        "workflows"
+      ],
       "publishedAt": "2026-12-12",
       "sections": [
-        { "heading": "Find the hours before writing code", "paragraphs": ["For one week, note every task your staff repeat: retyping data between tools, chasing confirmations on WhatsApp, compiling the same report, reconciling entries by hand. Multiply each task's minutes by frequency and headcount. The largest product is your first automation target — not the most impressive one."] },
-        { "heading": "Automate the handoffs, not the judgment", "paragraphs": ["The safest early wins are moves of data and notifications between systems: a form submission creating a record, a status change sending a WhatsApp update, a nightly job compiling numbers people currently assemble manually. Keep approvals and exceptions with humans, who see them in a simple list."] },
-        { "heading": "Measure honestly", "paragraphs": ["Before automating, record the baseline: hours per week, error rate, delay from request to completion. After rollout, compare. If a task absorbed three hours weekly and now absorbs twenty minutes, that is a real, reportable saving. Without the baseline, automation projects survive on vibes."] },
-        { "heading": "Failure modes", "paragraphs": ["Automating a process nobody has documented, building an internal tool nobody was trained to use, and hard-coding rules that change every season are the three common failures. Write the current process down first, involve the person doing the work, and prefer configurable rules over silent magic."] }
-      ]
+        {
+          "heading": "Find the hours before writing code",
+          "paragraphs": [
+            "For one week, note every task your staff repeat: retyping data between tools, chasing confirmations on WhatsApp, compiling the same report, reconciling entries by hand. Multiply each task's minutes by frequency and headcount. The largest product is your first automation target — not the most impressive one."
+          ]
+        },
+        {
+          "heading": "Automate the handoffs, not the judgment",
+          "paragraphs": [
+            "The safest early wins are moves of data and notifications between systems: a form submission creating a record, a status change sending a WhatsApp update, a nightly job compiling numbers people currently assemble manually. Keep approvals and exceptions with humans, who see them in a simple list."
+          ]
+        },
+        {
+          "heading": "Measure honestly",
+          "paragraphs": [
+            "Before automating, record the baseline: hours per week, error rate, delay from request to completion. After rollout, compare. If a task absorbed three hours weekly and now absorbs twenty minutes, that is a real, reportable saving. Without the baseline, automation projects survive on vibes."
+          ]
+        },
+        {
+          "heading": "Failure modes",
+          "paragraphs": [
+            "Automating a process nobody has documented, building an internal tool nobody was trained to use, and hard-coding rules that change every season are the three common failures. Write the current process down first, involve the person doing the work, and prefer configurable rules over silent magic."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which process should we automate first?",
+          "a": "The repeated task with the largest minutes-times-frequency product — usually data re-entry, confirmations or report compilation — not the most impressive one."
+        },
+        {
+          "q": "How do we prove the automation saved time?",
+          "a": "Record baseline hours, error rate and turnaround before the build, then compare after rollout. INMY helps capture that baseline first."
+        }
+      ],
+      "updatedAt": "2026-12-12"
     },
     {
       "slug": "how-to-choose-a-software-development-company",
       "title": "How to Choose a Software Development Company",
       "description": "Questions that reveal how a development partner actually works — before you sign anything.",
       "category": "Working with Developers",
-      "tags": ["outsourcing", "due diligence", "software projects"],
+      "tags": [
+        "outsourcing",
+        "due diligence",
+        "software projects"
+      ],
       "publishedAt": "2026-12-12",
       "sections": [
-        { "heading": "Ask for a scope conversation, not a brochure", "paragraphs": ["A serious partner's first response is a set of questions about your users, workflow and constraints — not a price list. Vague requirements should produce a proposed discovery step, not an instant quote."] },
-        { "heading": "Questions worth asking", "paragraphs": ["Who exactly will do the work, and will they change mid-project? Which decisions will you make together versus alone? What happens when the timeline slips? Who owns the code and repositories from day one? How are handover and documentation handled if we stop working together?", "The answers matter less than whether the company has ready, specific answers. A team that has shipped before can answer these from memory."] },
-        { "heading": "Evaluate how they talk about money", "paragraphs": ["Prefer a breakdown tied to features or milestones over one round number. Ask what is excluded — testing devices, store fees, third-party licences, post-launch support — so surprises land early. Fixed prices are only honest when the scope is genuinely fixed; a milestone-based structure tolerates learning."] },
-        { "heading": "Check working style", "paragraphs": ["Ask to see how a project is tracked and how often you will see working software. Regular builds you can open beat polished weekly reports. For ongoing work, ask who fields your messages after launch — the same team or a queue."] },
-        { "heading": "Red flags", "paragraphs": ["Guaranteed rankings, guaranteed timelines without scope detail, unwillingness to put ownership and handover terms in writing, and quotations that drop sharply the moment you hesitate. Cheap now is expensive at month four."] }
-      ]
+        {
+          "heading": "Ask for a scope conversation, not a brochure",
+          "paragraphs": [
+            "A serious partner's first response is a set of questions about your users, workflow and constraints — not a price list. Vague requirements should produce a proposed discovery step, not an instant quote."
+          ]
+        },
+        {
+          "heading": "Questions worth asking",
+          "paragraphs": [
+            "Who exactly will do the work, and will they change mid-project? Which decisions will you make together versus alone? What happens when the timeline slips? Who owns the code and repositories from day one? How are handover and documentation handled if we stop working together?",
+            "The answers matter less than whether the company has ready, specific answers. A team that has shipped before can answer these from memory."
+          ]
+        },
+        {
+          "heading": "Evaluate how they talk about money",
+          "paragraphs": [
+            "Prefer a breakdown tied to features or milestones over one round number. Ask what is excluded — testing devices, store fees, third-party licences, post-launch support — so surprises land early. Fixed prices are only honest when the scope is genuinely fixed; a milestone-based structure tolerates learning."
+          ]
+        },
+        {
+          "heading": "Check working style",
+          "paragraphs": [
+            "Ask to see how a project is tracked and how often you will see working software. Regular builds you can open beat polished weekly reports. For ongoing work, ask who fields your messages after launch — the same team or a queue."
+          ]
+        },
+        {
+          "heading": "Red flags",
+          "paragraphs": [
+            "Guaranteed rankings, guaranteed timelines without scope detail, unwillingness to put ownership and handover terms in writing, and quotations that drop sharply the moment you hesitate. Cheap now is expensive at month four."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What should be in writing before we start?",
+          "a": "Scope breakdown by feature or milestone, exclusions, code and repository ownership, handover terms and the escalation path when timelines slip."
+        },
+        {
+          "q": "Is a fixed price better?",
+          "a": "Only when the scope is genuinely fixed. Milestone-based pricing tolerates the learning that real projects always involve."
+        }
+      ],
+      "updatedAt": "2026-12-12"
     },
     {
       "slug": "ai-solutions-for-modern-businesses",
       "title": "AI Solutions for Modern Businesses",
       "description": "A map of applied AI use cases that pay for themselves: assistants, document processing, prediction and support automation.",
       "category": "Artificial Intelligence",
-      "tags": ["AI", "applied AI", "integration"],
+      "tags": [
+        "AI",
+        "applied AI",
+        "integration"
+      ],
       "publishedAt": "2026-12-12",
       "sections": [
-        { "heading": "Assistants that answer with your data", "paragraphs": ["The most requested applied-AI system is an assistant that answers questions using only company material — catalogue, policies, order status. Done properly, it is retrieval plus a language model, with citations back to source documents so staff can verify every answer."] },
-        { "heading": "Document processing", "paragraphs": ["Invoices, purchase orders, application forms and delivery notes are structured enough to extract automatically, with a review screen for low-confidence fields. The saving is measured in typing hours and error rates, both of which you can baseline beforehand."] },
-        { "heading": "Prediction where history exists", "paragraphs": ["If you have years of sales or service-demand records, forecasting replenishment or staffing is a tractable machine-learning task. If your history is thin or messy, fix data capture first — the model will not conjure signal from absence."] },
-        { "heading": "Support automation with a human edge", "paragraphs": ["Draft replies, automatic classification and summarisation help a small support team behave like a larger one. Let the system draft and classify, and let a person approve anything that leaves the building. Log outcomes so quality is inspectable."] },
-        { "heading": "What all good deployments share", "paragraphs": ["A narrow workflow, an evaluation set you test changes against, logging on every automated action, and an owner inside the business who can switch it off. That is the difference between an AI feature and an AI liability."] }
-      ]
+        {
+          "heading": "Assistants that answer with your data",
+          "paragraphs": [
+            "The most requested applied-AI system is an assistant that answers questions using only company material — catalogue, policies, order status. Done properly, it is retrieval plus a language model, with citations back to source documents so staff can verify every answer."
+          ]
+        },
+        {
+          "heading": "Document processing",
+          "paragraphs": [
+            "Invoices, purchase orders, application forms and delivery notes are structured enough to extract automatically, with a review screen for low-confidence fields. The saving is measured in typing hours and error rates, both of which you can baseline beforehand."
+          ]
+        },
+        {
+          "heading": "Prediction where history exists",
+          "paragraphs": [
+            "If you have years of sales or service-demand records, forecasting replenishment or staffing is a tractable machine-learning task. If your history is thin or messy, fix data capture first — the model will not conjure signal from absence."
+          ]
+        },
+        {
+          "heading": "Support automation with a human edge",
+          "paragraphs": [
+            "Draft replies, automatic classification and summarisation help a small support team behave like a larger one. Let the system draft and classify, and let a person approve anything that leaves the building. Log outcomes so quality is inspectable."
+          ]
+        },
+        {
+          "heading": "What all good deployments share",
+          "paragraphs": [
+            "A narrow workflow, an evaluation set you test changes against, logging on every automated action, and an owner inside the business who can switch it off. That is the difference between an AI feature and an AI liability."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can AI use only our company data?",
+          "a": "Yes — retrieval-grounded assistants answer from your documents and cite sources, keeping responses verifiable and data contained."
+        },
+        {
+          "q": "How do we keep AI answers trustworthy?",
+          "a": "Keep a human approving outbound actions, log every automated step and test changes against an evaluation set of known questions."
+        }
+      ],
+      "updatedAt": "2026-12-12"
     },
     {
       "slug": "why-startups-need-custom-software",
       "title": "Why Startups Need Custom Software",
       "description": "When building your own system beats stitching together SaaS tools — and when it does not.",
       "category": "Startup Technology",
-      "tags": ["startups", "custom software", "product strategy"],
+      "tags": [
+        "startups",
+        "custom software",
+        "product strategy"
+      ],
       "publishedAt": "2026-12-12",
       "sections": [
-        { "heading": "The spreadsheet ceiling", "paragraphs": ["Every operating startup eventually hits it: the business runs on spreadsheets, chat groups and three subscriptions that almost talk to each other. Work gets duplicated, numbers disagree, and onboarding a new hire takes a week of explanation. That ceiling is the signal to consider custom software."] },
-        { "heading": "What custom software buys you", "paragraphs": ["A system shaped exactly around your workflow, with the roles, validations and reports your business actually needs, and data you own outright in a schema you can extend. When your product is the differentiator, custom software stops being overhead and becomes the product."] },
-        { "heading": "When not to build", "paragraphs": ["Do not build what a commodity tool already does well — email, accounting, calendars, video calls. The rule of thumb: build where your process is unusual and valuable; rent where it is generic. Every hour spent rebuilding generic tooling is an hour not spent on customers."] },
-        { "heading": "Keeping it affordable", "paragraphs": ["Start with the one module that hurts most — quotations, dispatch, inventory, whatever consumes the most staff hours — and ship it in weeks, not quarters. Keep the architecture boring: a documented API, a normal database, and deployment you understand. That is what keeps a small system cheap to extend later."] }
-      ]
+        {
+          "heading": "The spreadsheet ceiling",
+          "paragraphs": [
+            "Every operating startup eventually hits it: the business runs on spreadsheets, chat groups and three subscriptions that almost talk to each other. Work gets duplicated, numbers disagree, and onboarding a new hire takes a week of explanation. That ceiling is the signal to consider custom software."
+          ]
+        },
+        {
+          "heading": "What custom software buys you",
+          "paragraphs": [
+            "A system shaped exactly around your workflow, with the roles, validations and reports your business actually needs, and data you own outright in a schema you can extend. When your product is the differentiator, custom software stops being overhead and becomes the product."
+          ]
+        },
+        {
+          "heading": "When not to build",
+          "paragraphs": [
+            "Do not build what a commodity tool already does well — email, accounting, calendars, video calls. The rule of thumb: build where your process is unusual and valuable; rent where it is generic. Every hour spent rebuilding generic tooling is an hour not spent on customers."
+          ]
+        },
+        {
+          "heading": "Keeping it affordable",
+          "paragraphs": [
+            "Start with the one module that hurts most — quotations, dispatch, inventory, whatever consumes the most staff hours — and ship it in weeks, not quarters. Keep the architecture boring: a documented API, a normal database, and deployment you understand. That is what keeps a small system cheap to extend later."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When is custom software a mistake for a startup?",
+          "a": "When a commodity tool already does the job — email, accounting, calendars. Build only where your process is unusual and valuable."
+        },
+        {
+          "q": "How do we keep the first version affordable?",
+          "a": "Ship the single most painful module first in weeks, keep the architecture boring, and extend from a documented API and a normal database."
+        }
+      ],
+      "updatedAt": "2026-12-12"
     },
     {
       "slug": "mobile-app-development-trends",
       "title": "Mobile App Development Trends",
       "description": "The shifts that actually change how business apps get built: on-device AI, cross-platform maturity, offline-first design and store rules.",
       "category": "Mobile Development",
-      "tags": ["mobile apps", "trends", "platforms"],
+      "tags": [
+        "mobile apps",
+        "trends",
+        "platforms"
+      ],
       "publishedAt": "2026-12-12",
       "sections": [
-        { "heading": "Cross-platform is the default for business apps", "paragraphs": ["The frameworks have matured to the point where forms, feeds and notifications feel native on both stores from a single codebase. Teams increasingly treat a second native codebase as a deliberate, justified choice rather than a default."] },
-        { "heading": "On-device AI features", "paragraphs": ["Speech, vision and language capabilities increasingly run partly on the device, which improves latency and privacy and reduces per-request cost. For a business app this shows up as transcription, document scanning and smart form filling — practical features, not demos."] },
-        { "heading": "Offline-first is a requirement, not a feature", "paragraphs": ["Field staff, delivery routes and weak-connectivity regions are the norm for many Indian businesses. Designing sync and conflict handling from the start is far cheaper than retrofitting it after the first outage-related data loss."] },
-        { "heading": "Store rules keep tightening", "paragraphs": ["Permissions must be justified, background activity is policed, and data-safety declarations are audited. Budget review time for every release and treat store compliance as a standing checklist item, not a launch-day surprise."] },
-        { "heading": "What stays constant", "paragraphs": ["Small scoped releases, real-device testing across the screen sizes your users actually hold, and instrumentation from day one. Trend cycles change; those habits keep paying."] }
-      ]
+        {
+          "heading": "Cross-platform is the default for business apps",
+          "paragraphs": [
+            "The frameworks have matured to the point where forms, feeds and notifications feel native on both stores from a single codebase. Teams increasingly treat a second native codebase as a deliberate, justified choice rather than a default."
+          ]
+        },
+        {
+          "heading": "On-device AI features",
+          "paragraphs": [
+            "Speech, vision and language capabilities increasingly run partly on the device, which improves latency and privacy and reduces per-request cost. For a business app this shows up as transcription, document scanning and smart form filling — practical features, not demos."
+          ]
+        },
+        {
+          "heading": "Offline-first is a requirement, not a feature",
+          "paragraphs": [
+            "Field staff, delivery routes and weak-connectivity regions are the norm for many Indian businesses. Designing sync and conflict handling from the start is far cheaper than retrofitting it after the first outage-related data loss."
+          ]
+        },
+        {
+          "heading": "Store rules keep tightening",
+          "paragraphs": [
+            "Permissions must be justified, background activity is policed, and data-safety declarations are audited. Budget review time for every release and treat store compliance as a standing checklist item, not a launch-day surprise."
+          ]
+        },
+        {
+          "heading": "What stays constant",
+          "paragraphs": [
+            "Small scoped releases, real-device testing across the screen sizes your users actually hold, and instrumentation from day one. Trend cycles change; those habits keep paying."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do offline-first apps cost more?",
+          "a": "Designing sync and conflict handling from the start adds modest effort; retrofitting it after data loss costs far more."
+        },
+        {
+          "q": "Are store rejections avoidable?",
+          "a": "Largely — treat permissions justifications, data-safety declarations and background-activity rules as a standing pre-release checklist."
+        }
+      ],
+      "updatedAt": "2026-12-12"
     }
   ]
 }

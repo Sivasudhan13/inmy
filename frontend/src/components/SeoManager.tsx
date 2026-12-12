@@ -28,6 +28,7 @@ const BLOG_POSTS = blogData.posts as {
   description: string;
   category: string;
   publishedAt: string;
+  updatedAt?: string;
 }[];
 const PORTFOLIO_CATEGORIES = portfolioData.categories as {
   id: string;
@@ -358,6 +359,7 @@ function buildRouteJsonLd(path: string, siteUrl: string) {
         headline: post.title,
         description: post.description,
         datePublished: post.publishedAt,
+        dateModified: post.updatedAt || post.publishedAt,
         author: { '@type': 'Person', name: blogData.author?.name || 'Sivasudhan E' },
         publisher: { '@id': `${base}/#organization` },
         mainEntityOfPage: `${base}${path}`,

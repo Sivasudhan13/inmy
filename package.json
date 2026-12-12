@@ -10,6 +10,8 @@
     "dev:backend": "node backend/index.mjs",
     "server": "node backend/index.mjs",
     "build:frontend": "tsc -b frontend/tsconfig.json && vite build frontend && node frontend/scripts/prerender.mjs",
+    "seo:validate": "node frontend/scripts/seo-validate.mjs",
+    "build:frontend:seo": "npm run build:frontend && npm run seo:validate",
     "build:admin": "tsc -b admin/tsconfig.json && vite build admin",
     "build": "npm run build:frontend && npm run build:admin",
     "preview": "vite preview frontend --port 5173"

@@ -163,6 +163,7 @@
         "React frontends with Node.js/Express backends and MongoDB.",
         "Admin dashboards, business portals and customer-facing platforms.",
         "API design, integrations and authentication.",
+        "Progressive Web App (PWA) capabilities — installable, offline-tolerant apps.",
         "Deployment, hosting setup and ongoing maintenance."
       ],
       "links": [

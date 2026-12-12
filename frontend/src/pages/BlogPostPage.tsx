@@ -42,6 +42,12 @@ export const BlogPostPage: React.FC = () => {
             <CalendarDays className="w-3.5 h-3.5" aria-hidden="true" />
             Published {post.publishedAt}
           </span>
+          {post.updatedAt && post.updatedAt !== post.publishedAt && (
+            <span className="inline-flex items-center gap-1.5">
+              <CalendarDays className="w-3.5 h-3.5" aria-hidden="true" />
+              Updated {post.updatedAt}
+            </span>
+          )}
           <span className="inline-flex items-center gap-1.5">
             <Clock className="w-3.5 h-3.5" aria-hidden="true" />
             {readingMinutesOf(post)} min read
@@ -60,6 +66,24 @@ export const BlogPostPage: React.FC = () => {
             ))}
           </section>
         ))}
+        {post.faqs && post.faqs.length > 0 && (
+          <section className="mt-8">
+            <h2 className="font-display text-xl font-bold text-[#0B0B0D]">
+              Frequently asked questions
+            </h2>
+            <div className="mt-4 grid gap-4">
+              {post.faqs.map((f) => (
+                <div
+                  key={f.q}
+                  className="rounded-xl border border-[#E9E9EC] bg-white p-4"
+                >
+                  <h3 className="text-sm font-bold text-[#0B0B0D]">{f.q}</h3>
+                  <p className="mt-1.5 text-sm text-[#444] leading-relaxed">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
         <div className="mt-8 flex flex-wrap gap-2">
           {post.tags.map((t) => (
             <span
