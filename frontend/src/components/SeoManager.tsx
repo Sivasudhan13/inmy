@@ -395,7 +395,19 @@ export const SeoManager: React.FC = () => {
     fetchSeoConfig().then((remote) => {
       if (mounted && remote) {
         remoteRoutesRef.current = remote.routes as Record<string, RouteMeta>;
-        remoteSiteUrlRef.current = remote.siteUrl;
+        // Never accept a remote siteUrl that differs from the build-time
+        // canonical domain. The admin panel may hold a stale or wrong value
+        // (e.g. a planned future domain that is not yet live). The prerendered
+        // HTML, the sitemap and robots.txt all use SITE_URL from the manifest,
+        // so the runtime metadata must stay consistent with that.
+        const remoteHost = remote.siteUrl?.replace(/\/+$/, '');
+        const buildHost  = SITE_URL.replace(/\/+$/, '');
+        if (remoteHost && remoteHost === buildHost) {
+          remoteSiteUrlRef.current = remoteHost;
+        }
+        // If the remote domain differs, we silently ignore it and keep SITE_URL.
+        // Titles and descriptions from the remote are still accepted because
+        // they do not affect canonical URLs.
       }
     });
     return () => {

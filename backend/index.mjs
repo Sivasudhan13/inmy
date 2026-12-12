@@ -482,6 +482,11 @@ app.post('/api/analytics/lead', async (req, res) => {
 
 app.get('/api/seo', async (_req, res) => {
   const seo = await storage.getSeo();
+  // Always return the authoritative SITE_URL regardless of what is stored.
+  // The DB may hold a stale or wrong domain set via the admin panel.
+  if (seo && seo.siteUrl !== SITE_URL) {
+    seo.siteUrl = SITE_URL;
+  }
   res.json(seo);
 });
 
@@ -756,7 +761,14 @@ app.delete('/api/enrollments/:id', requireAdmin, async (req, res) => {
 });
 
 app.put('/api/seo', requireAdmin, async (req, res) => {
-  const saved = await storage.saveSeo(req.body || {});
+  const body = req.body || {};
+  // The siteUrl field is controlled by the SITE_URL env var, not the admin panel.
+  // Strip any siteUrl from admin updates so the DB can never override the
+  // authoritative domain with a wrong value.
+  delete body.siteUrl;
+  const saved = await storage.saveSeo(body);
+  // Return the saved config with the authoritative siteUrl injected.
+  if (saved) saved.siteUrl = SITE_URL;
   res.json({ ok: true, seo: saved });
 });
 
@@ -804,6 +816,14 @@ if (fs.existsSync(FRONTEND_DIST)) {
 
 connectStorage(DEFAULT_SEO)
   .then(async () => {
+    // Startup migration: if the persisted siteUrl in the DB is wrong
+    // (e.g. set to a planned custom domain that is not yet live), reset it
+    // to the authoritative SITE_URL so /api/seo never returns a wrong domain.
+    const currentSeo = await storage.getSeo();
+    if (currentSeo && currentSeo.siteUrl && currentSeo.siteUrl !== SITE_URL) {
+      console.log(`[startup] correcting siteUrl: ${currentSeo.siteUrl} → ${SITE_URL}`);
+      await storage.saveSeo({ ...currentSeo, siteUrl: SITE_URL });
+    }
     // Seed IntentMesh defaults if not present
     await storage.seedIntentMesh(INTENTMESH_DEFAULTS);
     app.listen(PORT, () => {
