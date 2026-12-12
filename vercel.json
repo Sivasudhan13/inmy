@@ -7,16 +7,37 @@
     {
       "source": "/our-work",
       "destination": "/projects",
+      "permanent": true,
+      "statusCode": 301
+    },
+    {
+      "source": "/our-work/",
+      "destination": "/projects",
+      "statusCode": 301,
       "permanent": true
     },
     {
       "source": "/services/ai-solutions",
       "destination": "/services/ai-development",
+      "permanent": true,
+      "statusCode": 301
+    },
+    {
+      "source": "/services/ai-solutions/",
+      "destination": "/services/ai-development",
+      "statusCode": 301,
       "permanent": true
     },
     {
       "source": "/services/software-development",
       "destination": "/services/custom-software-development",
+      "permanent": true,
+      "statusCode": 301
+    },
+    {
+      "source": "/services/software-development/",
+      "destination": "/services/custom-software-development",
+      "statusCode": 301,
       "permanent": true
     }
   ],
