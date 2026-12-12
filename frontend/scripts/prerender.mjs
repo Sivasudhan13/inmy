@@ -287,7 +287,9 @@ const NAV = [
   ['/projects', 'Projects'],
   ['/blog', 'Blog'],
   ['/innovation', 'Innovation'],
+  ['/industries', 'Industries'],
   ['/academy', 'Academy'],
+  ['/careers', 'Careers'],
   ['/about', 'About'],
   ['/contact', 'Contact'],
 ];
@@ -408,7 +410,7 @@ for (const post of blogData.posts) {
   contentRoutes.push({
     path: `/blog/${post.slug}`,
     meta: {
-      title: `${post.title} | INMY Blog`,
+      title: `${post.title} | INMY`,
       description: post.description,
       priority: '0.7',
       changefreq: 'monthly',
@@ -432,7 +434,7 @@ for (const category of portfolioData.categories) {
   contentRoutes.push({
     path: `/projects/${category.id}`,
     meta: {
-      title: `${category.category} — Engineering Profile | INMY Solutions`,
+      title: `${category.category} — Project Profile | INMY`,
       description: category.description,
       priority: '0.7',
       changefreq: 'monthly',

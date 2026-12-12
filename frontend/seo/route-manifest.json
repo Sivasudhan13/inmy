@@ -11,15 +11,15 @@
   },
   "routes": {
     "/": {
-      "title": "INMY Solutions | Mobile App Development, AI & Software Company in Tamil Nadu",
-      "description": "INMY Solutions (UDYAM-TN-28-0239662) is a technology and software engineering company in Tiruppur, Tamil Nadu. We build mobile apps, web platforms, AI systems, and offer WFH internships & campus placement training.",
+      "title": "INMY Solutions | Mobile App & AI Company — Tamil Nadu",
+      "description": "INMY Solutions (UDYAM-TN-28-0239662) builds mobile apps, web platforms, AI systems and custom software for businesses across Tamil Nadu and India.",
       "priority": "1.0",
       "changefreq": "weekly",
       "schema": "home"
     },
     "/about": {
-      "title": "About INMY Solutions | Founded by Sivasudhan E — Tiruppur, Tamil Nadu",
-      "description": "INMY Solutions was founded by Sivasudhan E in Tiruppur, Tamil Nadu. MSME Registered: UDYAM-TN-28-0239662. We build mobile apps, web platforms, AI systems, and train software engineers.",
+      "title": "About INMY Solutions | Sivasudhan E — Tiruppur, Tamil Nadu",
+      "description": "INMY Solutions is an MSME-registered technology company in Tiruppur, Tamil Nadu, led by Sivasudhan E. Mobile apps, web platforms, AI and custom software.",
       "priority": "0.8",
       "changefreq": "monthly",
       "schema": "page",
@@ -57,8 +57,8 @@
       ]
     },
     "/services": {
-      "title": "INMY Services | Mobile App, Web, AI & Custom Software Development — Tamil Nadu",
-      "description": "Android & iOS mobile app development, web application development, AI & ML systems, UI/UX design, and custom software solutions by INMY Solutions — Tiruppur, Tamil Nadu, India.",
+      "title": "Technology Services | INMY Solutions — Tamil Nadu, India",
+      "description": "Mobile app, web, AI and custom software development by INMY Solutions, Tiruppur. Android, iOS, React Native, SaaS and automation for businesses across India.",
       "priority": "0.95",
       "changefreq": "weekly",
       "schema": "service-hub",
@@ -132,8 +132,8 @@
       ]
     },
     "/services/mobile-app-development": {
-      "title": "Mobile App Development Company in Tamil Nadu | Android & iOS — INMY Solutions",
-      "description": "INMY Solutions builds custom Android and iOS mobile applications for businesses in Tiruppur, Coimbatore, Erode, Chennai, and India. Need an app for your business? We handle everything from design to deployment.",
+      "title": "Mobile App Development Company in Tamil Nadu | INMY",
+      "description": "INMY Solutions builds custom Android and iOS apps for businesses in Tiruppur, Coimbatore, Chennai and across India. React Native and native development.",
       "priority": "0.95",
       "changefreq": "monthly",
       "schema": "service",
@@ -166,8 +166,8 @@
       ]
     },
     "/services/android-app-development": {
-      "title": "Android App Development Company — Tiruppur, Coimbatore, Tamil Nadu | INMY",
-      "description": "Professional Android application development by INMY Solutions for businesses in Tiruppur, Coimbatore, Erode, and India. Fast, reliable, and user-friendly Android apps.",
+      "title": "Android App Development Company — Tamil Nadu | INMY",
+      "description": "Professional Android app development for businesses in Tiruppur, Coimbatore and across India. Kotlin, Material Design, Play Store deployment by INMY Solutions.",
       "priority": "0.9",
       "changefreq": "monthly",
       "schema": "service",
@@ -196,8 +196,8 @@
       ]
     },
     "/services/ios-app-development": {
-      "title": "iOS App Development Company — Tamil Nadu, India | INMY Solutions",
-      "description": "Custom iOS mobile app development by INMY Solutions for businesses in Tamil Nadu. Native Swift or React Native for iPhone and iPad.",
+      "title": "iOS App Development Company — Tamil Nadu | INMY",
+      "description": "Custom iPhone and iPad app development using Swift or React Native for businesses in Tamil Nadu. App Store submission handled end to end by INMY Solutions.",
       "priority": "0.9",
       "changefreq": "monthly",
       "schema": "service",
@@ -226,8 +226,8 @@
       ]
     },
     "/services/react-native-development": {
-      "title": "React Native App Development Company — India | INMY Solutions",
-      "description": "INMY Solutions builds cross-platform mobile apps using React Native for businesses across India. One codebase for Android and iOS — faster delivery, lower cost.",
+      "title": "React Native App Development Company — India | INMY",
+      "description": "Cross-platform mobile apps for Android and iOS from one codebase. INMY builds React Native apps for businesses across India — faster and more affordable.",
       "priority": "0.9",
       "changefreq": "monthly",
       "schema": "service",
@@ -256,8 +256,8 @@
       ]
     },
     "/services/web-development": {
-      "title": "Web Development Company in Tamil Nadu | React, MERN & Full-Stack — INMY",
-      "description": "INMY Solutions builds modern, responsive websites and web applications using React, Node.js, and MERN stack for businesses in Tiruppur, Coimbatore, Erode, and Chennai.",
+      "title": "Web Development Company in Tamil Nadu | INMY Solutions",
+      "description": "Modern websites and web applications on React, Node.js and the MERN stack. INMY Solutions serves businesses in Tiruppur, Coimbatore, Chennai and across India.",
       "priority": "0.9",
       "changefreq": "monthly",
       "schema": "service",
@@ -287,8 +287,8 @@
       ]
     },
     "/services/custom-software-development": {
-      "title": "Custom Software Development Company — Tamil Nadu, India | INMY Solutions",
-      "description": "INMY Solutions delivers custom software for startups and businesses in Tamil Nadu. SaaS platforms, business management software, and enterprise solutions.",
+      "title": "Custom Software Development — Tamil Nadu | INMY",
+      "description": "Custom business software, SaaS platforms and internal tools for startups and enterprises in Tamil Nadu and India. Built and maintained by INMY Solutions.",
       "priority": "0.9",
       "changefreq": "monthly",
       "schema": "service",
@@ -317,8 +317,8 @@
       ]
     },
     "/services/saas-development": {
-      "title": "SaaS Application Development Company — India | INMY Solutions",
-      "description": "INMY Solutions builds Software as a Service (SaaS) applications for startups and businesses in India. Multi-tenant architecture, subscription billing, and scalable cloud-ready products.",
+      "title": "SaaS Application Development Company — India | INMY",
+      "description": "Multi-tenant SaaS products with subscription billing and scalable architecture. INMY Solutions builds SaaS for startups and businesses across India.",
       "priority": "0.9",
       "changefreq": "monthly",
       "schema": "service",
@@ -347,8 +347,8 @@
       ]
     },
     "/services/api-integration": {
-      "title": "API Integration & Development Services — India | INMY Solutions",
-      "description": "INMY Solutions designs and integrates REST APIs, GraphQL APIs, and third-party API integrations for businesses across India. Payment gateways, CRMs, delivery platforms, and more.",
+      "title": "API Integration & Development Services — India | INMY",
+      "description": "REST and GraphQL APIs, payment gateways, CRM and third-party integrations for businesses across India. Designed and built by INMY Solutions.",
       "priority": "0.85",
       "changefreq": "monthly",
       "schema": "service",
@@ -377,8 +377,8 @@
       ]
     },
     "/services/ai-development": {
-      "title": "AI Development Company in Tamil Nadu | Artificial Intelligence Solutions — INMY",
-      "description": "INMY Solutions builds AI-powered applications, intelligent chatbots, machine learning systems, and AI automation for businesses in Tamil Nadu and India.",
+      "title": "AI Development Company in Tamil Nadu | INMY Solutions",
+      "description": "AI-powered applications, intelligent chatbots and machine learning integration for businesses in Tamil Nadu and India. Practical AI, not demos.",
       "priority": "0.9",
       "changefreq": "monthly",
       "schema": "service",
@@ -407,8 +407,8 @@
       ]
     },
     "/services/business-automation": {
-      "title": "Business Automation Services — Tamil Nadu, India | INMY Solutions",
-      "description": "Automate your business workflows with INMY Solutions. Intelligent automation systems, process automation tools, and digital workflow solutions for Tamil Nadu businesses.",
+      "title": "Business Automation Services — Tamil Nadu | INMY",
+      "description": "Workflow automation, billing systems and process digitisation for businesses in Tamil Nadu. INMY Solutions replaces manual repetition with reliable software.",
       "priority": "0.85",
       "changefreq": "monthly",
       "schema": "service",
@@ -437,8 +437,8 @@
       ]
     },
     "/services/ecommerce-development": {
-      "title": "E-commerce App & Website Development — Tamil Nadu | INMY Solutions",
-      "description": "INMY Solutions builds e-commerce websites and mobile apps for businesses in Tamil Nadu. Custom online stores, marketplace platforms, and digital commerce solutions.",
+      "title": "E-commerce Development — Tamil Nadu | INMY Solutions",
+      "description": "Custom e-commerce websites and shopping apps for businesses in Tamil Nadu and India. Online stores, marketplaces and payment integrations by INMY.",
       "priority": "0.85",
       "changefreq": "monthly",
       "schema": "service",
@@ -467,8 +467,8 @@
       ]
     },
     "/services/business-app-development": {
-      "title": "Business App Development Company — Tamil Nadu & India | INMY Solutions",
-      "description": "INMY Solutions builds business apps that run your operations — quotation and billing apps, field staff tracking, inventory and order management, approval workflows and customer portals for businesses across Tamil Nadu and India.",
+      "title": "Business App Development — Tamil Nadu & India | INMY",
+      "description": "Operational apps for billing, field tracking, inventory and approvals. INMY builds business applications for companies across Tamil Nadu and India.",
       "priority": "0.85",
       "changefreq": "monthly",
       "schema": "service",
@@ -502,8 +502,8 @@
       ]
     },
     "/academy": {
-      "title": "INMY Academy | Campus Placement Training, WFH Internships & Tech Courses — Tamil Nadu",
-      "description": "INMY Academy offers campus placement training for colleges, Work-From-Home (WFH) engineering internships, and Full-Stack, Mobile & AI development courses in Tamil Nadu.",
+      "title": "INMY Academy | Placement Training & Internships — Tamil Nadu",
+      "description": "Campus placement training, WFH engineering internships and MERN stack courses for students across Tamil Nadu. Practical, project-based learning at INMY Academy.",
       "priority": "0.92",
       "changefreq": "weekly",
       "schema": "academy",
@@ -536,7 +536,7 @@
     },
     "/academy/mern-stack": {
       "title": "MERN Stack Training in Tamil Nadu | INMY Academy",
-      "description": "Learn MERN Stack (MongoDB, Express, React, Node.js) with practical projects at INMY Academy. Industry-ready full-stack development training for students in Tamil Nadu.",
+      "description": "Practical MERN stack training (MongoDB, Express, React, Node.js) with real projects. Industry-ready full-stack development for students in Tamil Nadu.",
       "priority": "0.78",
       "changefreq": "monthly",
       "schema": "course",
@@ -565,7 +565,7 @@
     },
     "/academy/full-stack": {
       "title": "Full Stack Development Training — Tamil Nadu | INMY Academy",
-      "description": "Full stack web development training with real project experience at INMY Academy. Learn React, Node.js, databases, and deployment for a software engineering career in Tamil Nadu.",
+      "description": "Full stack training with real project experience at INMY Academy. Learn React, Node.js, databases and deployment for a software career in Tamil Nadu.",
       "priority": "0.78",
       "changefreq": "monthly",
       "schema": "course",
@@ -593,8 +593,8 @@
       ]
     },
     "/academy/internship": {
-      "title": "Software Engineering WFH Internship — Tamil Nadu | INMY Academy",
-      "description": "Work-From-Home software engineering internship at INMY Academy. Practical project experience in mobile, web, and AI development with a verified certificate for students in Tamil Nadu.",
+      "title": "WFH Software Engineering Internship — Tamil Nadu | INMY",
+      "description": "Remote software engineering internship at INMY Academy. Real project work in mobile, web and AI with a verifiable certificate for Tamil Nadu students.",
       "priority": "0.8",
       "changefreq": "monthly",
       "schema": "course",
@@ -623,7 +623,7 @@
     },
     "/career-support": {
       "title": "Software Career Guidance for Freshers — Tamil Nadu | INMY",
-      "description": "Career guidance and job readiness support for software engineering freshers in Tamil Nadu. Resume preparation, technical interview preparation, portfolio building — honest guidance, no false promises.",
+      "description": "Resume preparation, technical interview practice and portfolio guidance for software freshers in Tamil Nadu. Honest career support, no false promises.",
       "priority": "0.75",
       "changefreq": "monthly",
       "schema": "service",
@@ -651,8 +651,8 @@
       ]
     },
     "/careers": {
-      "title": "INMY Careers & Internships | Join INMY Solutions — Tiruppur, Tamil Nadu",
-      "description": "Explore career opportunities and remote internships at INMY Solutions. Join our engineering and research teams based in Tiruppur, Tamil Nadu.",
+      "title": "Careers & Internships at INMY Solutions — Tiruppur",
+      "description": "Engineering roles and WFH internships at INMY Solutions, Tiruppur. Join our mobile, web and AI development teams across Tamil Nadu.",
       "priority": "0.8",
       "changefreq": "weekly",
       "schema": "page",
@@ -679,8 +679,8 @@
       ]
     },
     "/contact": {
-      "title": "Contact INMY Solutions | +91 81443 37544 — Tiruppur, Tamil Nadu, India",
-      "description": "Contact INMY Solutions for mobile app development, web development, AI R&D, or INMY Academy partnerships. Call +91 81443 37544 or email sivasudhanofficial@gmail.com.",
+      "title": "Contact INMY Solutions | +91 81443 37544 — Tiruppur",
+      "description": "Contact INMY Solutions for mobile app, web, AI or software development. Call +91 81443 37544 or email us. Based in Tiruppur, Tamil Nadu.",
       "priority": "0.88",
       "changefreq": "monthly",
       "schema": "contact",
@@ -703,8 +703,8 @@
       ]
     },
     "/industries": {
-      "title": "INMY Industries | Food Tech, AI, FinTech & Enterprise Digital Platforms",
-      "description": "INMY builds digital platforms and mobile ecosystems for Food Tech, FinTech, Healthcare, Hyperlocal Services, and Enterprise clients across Tamil Nadu and India.",
+      "title": "Industries INMY Builds For | Tamil Nadu & India",
+      "description": "INMY builds digital platforms for food tech, fintech, healthcare, logistics and enterprise clients across Tamil Nadu and India.",
       "priority": "0.82",
       "changefreq": "monthly",
       "schema": "page",
@@ -733,8 +733,8 @@
       ]
     },
     "/innovation": {
-      "title": "INMY Innovation & R&D | AI, Computer Vision & Neuroscience — Tamil Nadu",
-      "description": "INMY Innovation Lab explores Applied AI, Computer Vision, Machine Learning, and Neuroscience (Brain-Computer Interface) research in Tamil Nadu, India.",
+      "title": "INMY Innovation Lab | AI, Computer Vision & R&D",
+      "description": "INMY Innovation Lab explores applied AI, computer vision, machine learning and neuroscience research from Tiruppur, Tamil Nadu.",
       "priority": "0.9",
       "changefreq": "monthly",
       "schema": "innovation",
@@ -762,8 +762,8 @@
       ]
     },
     "/projects": {
-      "title": "INMY Projects | Mobile Apps, AI, Web Platforms & Custom Software",
-      "description": "Engineering profiles of systems built by INMY Solutions — mobile application platforms, commerce and booking systems, AI applications, internal business tools and applied R&D.",
+      "title": "INMY Projects | Mobile Apps, AI & Web Platforms",
+      "description": "Engineering profiles of systems built by INMY — mobile platforms, commerce, booking, AI applications and business software. Verified work, no invented metrics.",
       "priority": "0.82",
       "changefreq": "monthly",
       "schema": "page",
@@ -792,8 +792,8 @@
       ]
     },
     "/services/digital-transformation": {
-      "title": "Digital Transformation Services — Tamil Nadu & India | INMY Solutions",
-      "description": "INMY Solutions moves business operations online step by step — process mapping, structured data systems, staff-facing tools and reporting, without big-bang rewrites.",
+      "title": "Digital Transformation Services — Tamil Nadu | INMY",
+      "description": "Incremental business digitisation — process mapping, structured systems and staff-facing tools. INMY moves operations online one workflow at a time.",
       "priority": "0.85",
       "changefreq": "monthly",
       "schema": "service",
@@ -827,8 +827,8 @@
       ]
     },
     "/services/startup-development": {
-      "title": "Startup Technology Development — MVPs & Product Iteration | INMY Solutions",
-      "description": "INMY Solutions is a startup engineering partner — MVP scoping, mobile and web builds, backend APIs and iteration support after launch. You own the code from day one.",
+      "title": "Startup App Development — MVPs & Iteration | INMY",
+      "description": "MVP scoping, mobile and web builds, backend APIs and post-launch iteration for startup founders. INMY — code you own from day one.",
       "priority": "0.85",
       "changefreq": "monthly",
       "schema": "service",
@@ -863,7 +863,7 @@
     },
     "/case-studies": {
       "title": "INMY Case Studies | Engineering Profiles by Category",
-      "description": "How INMY engineers systems — category-level case studies covering mobile platforms, commerce, booking, hyperlocal services, AI applications and internal business software.",
+      "description": "Category-level engineering profiles from INMY Solutions covering mobile platforms, commerce, AI applications and internal business software.",
       "priority": "0.8",
       "changefreq": "monthly",
       "schema": "page",
@@ -890,8 +890,8 @@
       ]
     },
     "/blog": {
-      "title": "INMY Blog | Applied AI, Mobile & Web Development, Business Automation",
-      "description": "Practical articles from the INMY engineering team on applied AI, mobile and web development, business automation and working with software companies.",
+      "title": "INMY Blog | App Development, AI & Business Technology",
+      "description": "Practical articles from INMY on mobile app development, AI for business, automation, SaaS development and working with software companies across India.",
       "priority": "0.85",
       "changefreq": "weekly",
       "schema": "page",
@@ -923,8 +923,8 @@
       ]
     },
     "/locations/tiruppur": {
-      "title": "Mobile App & Software Development Company in Tiruppur | INMY Solutions",
-      "description": "INMY Solutions (UDYAM-TN-28-0239662) is a government-registered mobile app and software development company based in Tiruppur, Tamil Nadu. Serving textile businesses, startups, and local enterprises.",
+      "title": "Mobile App & Software Development Company — Tiruppur",
+      "description": "INMY Solutions (UDYAM-TN-28-0239662) is a registered technology company based in Tiruppur. Mobile apps, web platforms, software and AI for local businesses.",
       "priority": "0.88",
       "changefreq": "monthly",
       "schema": "location",
@@ -957,8 +957,8 @@
       ]
     },
     "/locations/coimbatore": {
-      "title": "Mobile App & Software Development Company in Coimbatore | INMY Solutions",
-      "description": "INMY Solutions serves businesses in Coimbatore with mobile app development, web development, custom software, and AI solutions. Contact us to discuss your project.",
+      "title": "Mobile App & Software Development — Coimbatore | INMY",
+      "description": "INMY Solutions serves Coimbatore businesses with mobile app development, web platforms, custom software and AI solutions from our Tiruppur base.",
       "priority": "0.85",
       "changefreq": "monthly",
       "schema": "location",
@@ -991,8 +991,8 @@
       ]
     },
     "/locations/erode": {
-      "title": "Mobile App & Software Development Company in Erode | INMY Solutions",
-      "description": "INMY Solutions provides mobile app development, web development, and custom software services to businesses in Erode, Tamil Nadu.",
+      "title": "Mobile App & Software Development — Erode | INMY",
+      "description": "INMY Solutions provides mobile app development, web development and custom software to businesses in Erode, Tamil Nadu.",
       "priority": "0.82",
       "changefreq": "monthly",
       "schema": "location",
@@ -1021,8 +1021,8 @@
       ]
     },
     "/locations/chennai": {
-      "title": "Mobile App & Software Development Services in Chennai | INMY Solutions",
-      "description": "INMY Solutions serves businesses in Chennai with mobile app development, AI solutions, web applications, and custom software engineering.",
+      "title": "Mobile App & Software Development — Chennai | INMY",
+      "description": "INMY Solutions serves Chennai businesses with mobile app development, AI solutions, web applications and custom software engineering.",
       "priority": "0.82",
       "changefreq": "monthly",
       "schema": "location",
@@ -1055,8 +1055,8 @@
       ]
     },
     "/locations/tamil-nadu": {
-      "title": "Software & App Development Company Serving Tamil Nadu | INMY Solutions",
-      "description": "INMY Solutions is a Tamil Nadu technology company (UDYAM-TN-28-0239662) building mobile apps, web platforms, custom software and AI systems for businesses across the state.",
+      "title": "Software & App Development Company — Tamil Nadu | INMY",
+      "description": "INMY Solutions (UDYAM-TN-28-0239662) builds mobile apps, web platforms and AI systems for businesses across Tamil Nadu — textiles, retail, healthcare, startups.",
       "priority": "0.8",
       "changefreq": "monthly",
       "schema": "location",
@@ -1091,8 +1091,8 @@
       ]
     },
     "/locations/bangalore": {
-      "title": "App & Software Development for Bangalore Startups | INMY Solutions",
-      "description": "INMY Solutions serves Bangalore startups and businesses with MVP development, SaaS builds, web platforms and AI integration — delivered remotely by a Tamil Nadu engineering team.",
+      "title": "App & Software Development for Bangalore Startups | INMY",
+      "description": "INMY Solutions serves Bangalore startups with MVP development, SaaS builds and AI integration. Tamil Nadu-based engineering team, remote delivery, code you own.",
       "priority": "0.78",
       "changefreq": "monthly",
       "schema": "location",
@@ -1126,8 +1126,8 @@
       ]
     },
     "/locations/india": {
-      "title": "App & Software Development Company for Businesses Across India | INMY Solutions",
-      "description": "INMY Solutions builds mobile apps, web platforms, custom software, SaaS products and AI systems for businesses across India — remote delivery, milestone pricing, code you own.",
+      "title": "App & Software Development Company — India | INMY",
+      "description": "INMY Solutions builds mobile apps, web platforms, SaaS products and AI systems for businesses across India. Milestone pricing, remote delivery, code you own.",
       "priority": "0.8",
       "changefreq": "monthly",
       "schema": "location",

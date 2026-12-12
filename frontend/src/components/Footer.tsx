@@ -62,6 +62,8 @@ export const Footer: React.FC = () => {
     { label: 'Projects', href: '/projects' },
     { label: 'Case Studies', href: '/case-studies' },
     { label: 'Blog', href: '/blog' },
+    { label: 'Industries', href: '/industries' },
+    { label: 'Careers', href: '/careers' },
   ];
 
   const innovationLinks = [
