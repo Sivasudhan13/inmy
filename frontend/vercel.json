@@ -1,4 +1,36 @@
 {
+  "redirects": [
+    {
+      "source": "/our-work",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/our-work/",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-solutions",
+      "destination": "/services/ai-development",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-solutions/",
+      "destination": "/services/ai-development",
+      "permanent": true
+    },
+    {
+      "source": "/services/software-development",
+      "destination": "/services/custom-software-development",
+      "permanent": true
+    },
+    {
+      "source": "/services/software-development/",
+      "destination": "/services/custom-software-development",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",
