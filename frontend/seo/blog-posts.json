@@ -434,6 +434,260 @@
         }
       ],
       "updatedAt": "2026-12-12"
+    },
+    {
+      "slug": "app-development-cost-in-india",
+      "title": "App Development Cost in India — Honest Ranges and What Changes Them",
+      "description": "What a business app actually costs to build in India, what drives the number up or down, and how to get a quote that means something.",
+      "category": "Mobile Development",
+      "tags": [
+        "cost",
+        "app development",
+        "India",
+        "budget"
+      ],
+      "publishedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "sections": [
+        {
+          "heading": "Why quotes vary so much",
+          "paragraphs": [
+            "Two companies in Tiruppur ask for a quotation for a mobile app. One gets a quote for ₹80,000, the other gets ₹8,00,000. Neither figure is necessarily wrong — they are almost certainly describing different things. Scope, platform, backend complexity and the team's working model all move the number by an order of magnitude.",
+            "The only honest answer to how much an app costs is: after a requirements conversation, a scope breakdown by feature, and an agreed deliverable list. Without those three things, any figure is a placeholder."
+          ]
+        },
+        {
+          "heading": "The variables that matter most",
+          "paragraphs": [
+            "Platform choice: a React Native app that ships on Android and iOS from one codebase costs less to build than two separate native apps. For most business apps — forms, lists, notifications, offline data — React Native is the right default and native is the justified exception.",
+            "Backend complexity: an app that talks to a simple backend API costs less than one with real-time sync, role hierarchies, automated scheduling, payment processing and delivery tracking. Each integration adds design, development and test time.",
+            "Number of screens and roles: five screens for one type of user is a different project from twenty screens across three roles (customer, driver, admin) with different views and permissions per role.",
+            "Design: using a component system built on existing patterns is faster and cheaper than custom-designing every screen from scratch. Both produce professional results; one takes longer."
+          ]
+        },
+        {
+          "heading": "Rough ranges, honestly stated",
+          "paragraphs": [
+            "A focused single-workflow business app — one role, five to eight screens, one backend API, store-deployed: ₹60,000 to ₹1,50,000 at an honest Indian rate from a team that is not hiding complexity.",
+            "A multi-role operational app — three roles, fifteen screens, payment integration, notifications, offline sync, admin panel: ₹2,00,000 to ₹5,00,000 depending on the integrations.",
+            "A full marketplace or platform — buyer and seller apps, web dashboard, logistics integration, subscription billing, moderation: ₹5,00,000 and up, with the ceiling set by scope, not by arbitrary rate.",
+            "These are build-only estimates. Ongoing maintenance, store registrations, third-party service fees and content updates are separate line items and should appear in any honest proposal."
+          ]
+        },
+        {
+          "heading": "What makes a quote trustworthy",
+          "paragraphs": [
+            "A quote tied to a feature list is trustworthy. A round number attached to 'mobile app' is not — it is a marketing number that will change once the real scope is discussed.",
+            "Ask for the quote to list every exclusion explicitly: test devices, store submission fees, third-party API costs, design revisions beyond a stated limit, post-launch support. Surprises in a software project almost always live in the exclusions list of a contract nobody read carefully."
+          ]
+        },
+        {
+          "heading": "How INMY approaches pricing",
+          "paragraphs": [
+            "We begin every project with a requirements conversation, produce a written scope with features listed, and price against that scope. If the scope is not settled, we scope-to-price as a first engagement step.",
+            "Contact us with your workflow and we will tell you which category your app sits in and what a realistic engagement looks like."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is it cheaper to build for Android only first?",
+          "a": "Yes, one platform is cheaper to build and test than two. If your first users are predominantly Android — true for most of Tamil Nadu and India — launching Android first and adding iOS later is a reasonable sequence."
+        },
+        {
+          "q": "Why are some agencies so much cheaper than others?",
+          "a": "Price differences reflect scope assumptions, team location, hourly rates and what is excluded. A very low quote usually means a template with your logo, not a custom-built app — clarify the deliverable before comparing numbers."
+        }
+      ]
+    },
+    {
+      "slug": "mern-stack-explained-for-business-owners",
+      "title": "MERN Stack Explained for Business Owners",
+      "description": "What the MERN stack actually is, when it is a good choice for your business web application, and what questions to ask a development team that proposes it.",
+      "category": "Web Development",
+      "tags": [
+        "MERN stack",
+        "web development",
+        "MongoDB",
+        "React",
+        "Node.js"
+      ],
+      "publishedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "sections": [
+        {
+          "heading": "What MERN stands for",
+          "paragraphs": [
+            "MERN is MongoDB (database), Express (backend framework), React (frontend framework) and Node.js (runtime that runs the backend). It is a full-stack JavaScript combination — the same language on the server and in the browser — which makes team organisation and code sharing simpler.",
+            "You do not need to understand the technical details of each layer. What matters for a business decision is what the stack is good at, what it is not, and whether a team proposing it can demonstrate they have used it on real projects."
+          ]
+        },
+        {
+          "heading": "What MERN is good at",
+          "paragraphs": [
+            "Business dashboards, customer portals, SaaS platforms, internal tools and content-driven applications. Any product where the core loop is: user logs in, reads and writes structured data, sees results updated — MERN handles that well and predictably.",
+            "Because React is the most widely used frontend framework in India, finding qualified developers is easier and your codebase stays maintainable after a team change."
+          ]
+        },
+        {
+          "heading": "What MERN is not ideal for",
+          "paragraphs": [
+            "Mobile apps: MERN is a web stack. For Android and iOS you need React Native (which shares React knowledge but is a different build chain) or native development.",
+            "Very high-volume financial systems or hard-real-time applications sometimes benefit from more specialised stacks. For the majority of business applications, MERN is well within its capability range.",
+            "Extremely large relational datasets where every query joins many tables: a traditional relational database such as PostgreSQL is often a better fit than MongoDB. Good teams know when to swap the M in MERN for Postgres."
+          ]
+        },
+        {
+          "heading": "Questions to ask a team proposing MERN",
+          "paragraphs": [
+            "Show me a past project built on MERN — not a demo, a live URL. How is the backend structured: a monolith or separate services? How do you handle authentication and authorisation? How do you deploy and monitor it in production? What is the rollback procedure when a release breaks something?",
+            "A team that answers these plainly and quickly has used the stack under real conditions. A team that deflects into jargon has often only done tutorials."
+          ]
+        },
+        {
+          "heading": "INMY and the MERN stack",
+          "paragraphs": [
+            "INMY builds on the MERN stack for web platforms, business dashboards and SaaS products. INMY Academy also teaches the stack to engineering students in Tamil Nadu through its MERN Stack Training track — practical project-based learning, not slides.",
+            "If you are evaluating a web application build and want an honest assessment of whether MERN fits your requirements, contact us and we will tell you plainly."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is MERN the same as MEAN or MEVN?",
+          "a": "No. MEAN uses Angular and MEVN uses Vue instead of React for the frontend. They share the same MongoDB, Express and Node.js backend pattern. React is the most common choice in the Indian market today."
+        },
+        {
+          "q": "Can a MERN app connect to my existing database?",
+          "a": "Yes, though MERN conventionally uses MongoDB. If your data lives in MySQL or PostgreSQL, a Node and Express backend can connect to it; the team should propose that change explicitly rather than forcing a migration."
+        }
+      ]
+    },
+    {
+      "slug": "how-to-integrate-ai-without-inhouse-team",
+      "title": "How to Integrate AI Into Your Existing Software Without an In-House Team",
+      "description": "A practical guide for business owners: what AI integration actually involves, what to outsource versus keep internal, and what to watch out for.",
+      "category": "Artificial Intelligence",
+      "tags": [
+        "AI integration",
+        "outsourcing",
+        "AI for business",
+        "practical AI"
+      ],
+      "publishedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "sections": [
+        {
+          "heading": "What AI integration means in practice",
+          "paragraphs": [
+            "Adding AI to existing software is usually an integration project, not a research project. You take a capable pre-built model — for language, vision, speech or classification — and connect it to your data and your existing product through an API. The engineering work is in that connection: the prompts, the validation, the user interface and the logging.",
+            "Very few business AI projects require training a custom model. Most require choosing the right hosted service, structuring your data cleanly, and building the layer that makes the model's output useful and trustworthy inside your product."
+          ]
+        },
+        {
+          "heading": "Three AI integrations that pay for themselves",
+          "paragraphs": [
+            "Document extraction: invoices, purchase orders and delivery notes arrive by email or WhatsApp. An extraction pipeline reads them, pulls the structured fields, and queues them for a one-click review. Staff typing time drops, error rates drop.",
+            "Support draft assistance: when a customer message arrives, the system drafts a reply based on your previous responses and your product documentation. A staff member reviews and sends it in one click instead of writing from scratch. Response time improves; quality stays consistent.",
+            "Internal search over your documents: a retrieval-grounded assistant that answers questions using only your SOPs, catalogues and policies — with citations back to the source document so every answer is checkable. Useful for onboarding, compliance and customer service."
+          ]
+        },
+        {
+          "heading": "What you must keep internal",
+          "paragraphs": [
+            "The decision about which outputs are acceptable and which go to human review. No AI output should leave your business unreviewed if it touches a customer, a financial record or a compliance requirement.",
+            "The evaluation set: a list of fifty to a hundred questions with known correct answers, used to test whether the integration is performing well and to catch regressions when the underlying model or your data changes.",
+            "Data governance: what data is sent to which provider, under what agreement, and who inside your business approved that. This is a decision, not a default."
+          ]
+        },
+        {
+          "heading": "How to scope an AI integration project",
+          "paragraphs": [
+            "Pick one workflow. Define what a correct output looks like. Set a target — for example, 90 percent of extracted invoices pass review without correction. Build the minimum integration needed to reach that target. Measure it for thirty days. Then decide whether to extend.",
+            "AI integration projects that start with wanting to add AI everywhere tend to produce a demo that nobody uses. Projects that start with one measurable workflow tend to produce something with real payback."
+          ]
+        },
+        {
+          "heading": "Working with an external team on AI integration",
+          "paragraphs": [
+            "The right partner asks what problem you are solving, what data you have, and what a correct output looks like — before discussing any technology. They build logging and monitoring into the first version. They set up the evaluation set with you, not for you.",
+            "INMY builds AI integration for businesses across Tamil Nadu and India. Contact us with the workflow you want to improve and we will tell you honestly whether AI is the right tool for it."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do we need a large dataset to use AI?",
+          "a": "For integration with a hosted pre-built model, no. For training a custom model, yes — typically thousands of labelled examples at minimum. Most business use cases use hosted models, so your data is used as context, not training material."
+        },
+        {
+          "q": "Is our business data safe if we use an AI API?",
+          "a": "That depends on the API provider's data policy and the agreement you sign. Enterprise tiers of most major providers exclude your data from training. Verify this before sending any customer or financial data to any provider."
+        }
+      ]
+    },
+    {
+      "slug": "saas-development-guide-for-founders",
+      "title": "SaaS Development Guide for Founders: From Idea to Multi-Tenant Product",
+      "description": "What SaaS development actually involves, how multi-tenancy works, what to build in the first version, and what a founder needs to understand before engaging a development team.",
+      "category": "Startup Technology",
+      "tags": [
+        "SaaS",
+        "product development",
+        "multi-tenant",
+        "startups"
+      ],
+      "publishedAt": "2026-12-12",
+      "updatedAt": "2026-12-12",
+      "sections": [
+        {
+          "heading": "What makes a product a SaaS",
+          "paragraphs": [
+            "Software as a Service means customers pay a recurring subscription to use software hosted by you, accessed over a browser or an app, without installing anything. The key engineering implication is multi-tenancy: many customers sharing one application instance, with their data isolated from each other.",
+            "That isolation is an architecture decision made at the start. Retrofitting it into a single-tenant application after customers have been onboarded is expensive and risky. It belongs in the design before the first line of product code is written."
+          ]
+        },
+        {
+          "heading": "The core architecture decisions",
+          "paragraphs": [
+            "Shared database versus separate databases per tenant: a shared database with a tenant identifier on every row is simpler to operate and cheaper to scale initially; separate databases give stronger isolation and are easier to audit. Most early-stage SaaS products use shared with row-level isolation, and migrate customers who need stricter isolation later.",
+            "Authentication and organisation model: users belong to organisations (tenants); roles are scoped within an organisation. This is different from a simple user and admin model and needs to be built into authentication from day one.",
+            "Billing integration: Razorpay or Stripe subscription plans, free-trial logic, upgrade and downgrade, proration, invoice generation and dunning (retrying failed payments) are significant engineering work. Use a provider that handles the billing engine; build only the UI and the plan-enforcement logic yourself."
+          ]
+        },
+        {
+          "heading": "What to build in the first version",
+          "paragraphs": [
+            "Authentication and organisation creation. The core workflow that makes the product useful — the one job customers pay for. Admin controls for the account: user management, billing, data export. A way to contact support.",
+            "Not in the first version: a marketplace, a referral program, an affiliate system, white-labelling, an API for third parties, or analytics beyond the minimum your team needs. Every one of those is a separate product and belongs in a later phase.",
+            "The discipline is: what is the one thing a customer does in the first week that makes them continue paying? Build that, instrument it, and ship it."
+          ]
+        },
+        {
+          "heading": "Pricing and billing models",
+          "paragraphs": [
+            "Per-seat pricing (charge per user) is the most common and easiest to explain. Usage-based pricing (charge per API call, per record processed) is more accurate but harder to predict for customers. Flat-rate pricing is simple but misses revenue from large customers.",
+            "Start with per-seat or flat-rate. Add usage-based tiers only when you have data showing customers value the usage difference."
+          ]
+        },
+        {
+          "heading": "Engaging a development team for SaaS",
+          "paragraphs": [
+            "Tell them: the one job the product does, the first customer type, the billing model you have chosen, and the integrations the product must have on day one. Ask them to design the multi-tenant data model before writing any other code and to review it with you.",
+            "INMY builds SaaS products for startups and businesses across India. We scope the multi-tenant architecture first, build billing integration early, and iterate on the product with you after launch. Contact us with your product idea and we will tell you what a realistic first version looks like."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can we start SaaS without investors?",
+          "a": "Yes. A focused MVP with one workflow and simple per-seat billing can be built, launched and charged for without external funding. Revenue from early customers is a better validation signal than investment anyway."
+        },
+        {
+          "q": "How long does it take to build a SaaS MVP?",
+          "a": "A focused MVP with authentication, one core workflow and billing integration is typically an eight to sixteen week project depending on complexity. Add onboarding flows, an admin console and advanced analytics and the timeline grows proportionally."
+        }
+      ]
     }
   ]
 }

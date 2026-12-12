@@ -127,16 +127,31 @@ ok('hygiene + JSON-LD parseability checked');
 const posts = JSON.parse(
   fs.readFileSync(path.resolve(__dirname, '../seo/blog-posts.json'), 'utf8')
 ).posts;
+let blogChecked = 0;
 for (const post of posts) {
-  const html = readRoute(`/blog/${post.slug}`);
+  const routePath = `/blog/${post.slug}`;
+  const htmlFile = path.join(distDir, post.slug, 'index.html');
+  // blog sub-pages live at dist/blog/<slug>/index.html
+  const blogFile = path.join(distDir, 'blog', post.slug, 'index.html');
+  if (!fs.existsSync(blogFile)) { fail(`${routePath}: prerendered file missing at ${blogFile}`); continue; }
+  const html = fs.readFileSync(blogFile, 'utf8');
   const heading = post.sections[0]?.heading || '';
-  const paragraph = post.sections[0]?.paragraphs?.[0] || '';
-  if (heading && !html.includes(heading.replace(/&/g, '&amp;'))) fail(`/blog/${post.slug}: first section heading not in static HTML`);
-  if (paragraph && !html.includes(paragraph.slice(0, 40).replace(/&/g, '&amp;'))) fail(`/blog/${post.slug}: article body not fully prerendered`);
-  if ((post.faqs || []).length && !html.includes('Frequently asked questions')) fail(`/blog/${post.slug}: FAQ block missing in static HTML`);
-  if (!html.includes(`"dateModified":"${post.updatedAt || post.publishedAt}"`)) fail(`/blog/${post.slug}: dateModified missing in Article schema`);
+  const paragraph = post.sections[0]?.paragraphs?.[0]?.slice(0, 40) || '';
+  if (heading && !html.includes(heading.replace(/&/g, '&amp;'))) fail(`${routePath}: first section heading not in static HTML`);
+  if (paragraph && !html.includes(paragraph.replace(/&/g, '&amp;'))) fail(`${routePath}: article body not fully prerendered`);
+  if ((post.faqs || []).length && !html.includes('Frequently asked questions')) fail(`${routePath}: FAQ block missing in static HTML`);
+  const dm = post.updatedAt || post.publishedAt;
+  if (!html.includes(`"dateModified":"${dm}"`)) fail(`${routePath}: dateModified ${dm} missing in Article schema`);
+  blogChecked++;
 }
-ok(`${posts.length} blog articles checked for full prerendered content`);
+ok(`${blogChecked} blog articles checked for full prerendered content`);
 
-console.log(failures.length === 0 ? '\nSEO validation PASSED' : `\nSEO validation FAILED with ${failures.length} issue(s)`);
+// 8. Internal linking: every service page must link to /contact.
+const serviceRoutes = routeFiles.filter(r => r.startsWith('/services/'));
+for (const route of serviceRoutes) {
+  const html = readRoute(route);
+  if (!html.includes('href="/contact"')) fail(`${route}: no internal link to /contact`);
+}
+ok(`${serviceRoutes.length} service pages checked for /contact link`);
+
 process.exit(failures.length === 0 ? 0 : 1);

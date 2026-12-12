@@ -23,19 +23,37 @@
       "priority": "0.8",
       "changefreq": "monthly",
       "schema": "page",
-      "h1": "About INMY Solutions",
-      "lead": "INMY Solutions is an MSME-registered technology company (Udyam Registration: UDYAM-TN-28-0239662) based in Tiruppur, Tamil Nadu, founded by Sivasudhan E. We build mobile applications, web platforms, AI systems and custom software, and run INMY Academy for engineering students and freshers.",
+      "h1": "About INMY Solutions — Technology That Moves Ideas Forward",
+      "lead": "INMY Solutions (Udyam Registration UDYAM-TN-28-0239662) is a technology and software engineering company founded and led by Sivasudhan E, based in Tiruppur, Tamil Nadu. We build mobile applications, web platforms, AI systems, custom software and SaaS products for businesses and startups across Tamil Nadu and India — and run INMY Academy for engineering students and freshers.",
       "bullets": [
-        "Founded and led by Sivasudhan E, based in Tiruppur, Tamil Nadu.",
-        "Registered MSME enterprise — Udyam Registration UDYAM-TN-28-0239662.",
-        "Engineering team for mobile apps, web platforms, AI systems and custom software.",
-        "INMY Academy runs campus placement training, WFH internships and development courses."
+        "Founded and led by Sivasudhan E — engineer, researcher, and builder.",
+        "Registered MSME enterprise — Udyam Registration UDYAM-TN-28-0239662, Tiruppur, Tamil Nadu.",
+        "Engineering team delivering mobile apps (Android, iOS, React Native), web platforms, AI systems, custom software, SaaS products and business automation.",
+        "INMY Academy: campus placement training for engineering colleges, Work-From-Home internships, and practical MERN stack and full-stack development courses.",
+        "Innovation Lab: applied AI, computer vision, machine learning and exploratory neuroscience research.",
+        "Serving businesses in Tiruppur, Coimbatore, Erode, Chennai and remotely across India and internationally."
       ],
       "links": [
-        { "label": "Our services", "href": "/services" },
-        { "label": "Our work", "href": "/projects" },
-        { "label": "INMY Academy", "href": "/academy" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Our services",
+          "href": "/services"
+        },
+        {
+          "label": "Projects and case studies",
+          "href": "/projects"
+        },
+        {
+          "label": "INMY Academy",
+          "href": "/academy"
+        },
+        {
+          "label": "Innovation Lab",
+          "href": "/innovation"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services": {
@@ -55,14 +73,62 @@
         "E-commerce websites and shopping apps, plus API integration services."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Web Development", "href": "/services/web-development" },
-        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
-        { "label": "AI Solutions", "href": "/services/ai-development" },
-        { "label": "React Native Development", "href": "/services/react-native-development" },
-        { "label": "SaaS Development", "href": "/services/saas-development" },
-        { "label": "API Integration", "href": "/services/api-integration" },
-        { "label": "E-commerce Development", "href": "/services/ecommerce-development" }
+        {
+          "href": "/services/mobile-app-development",
+          "label": "Mobile App Development"
+        },
+        {
+          "href": "/services/web-development",
+          "label": "Web Development"
+        },
+        {
+          "href": "/services/custom-software-development",
+          "label": "Custom Software Development"
+        },
+        {
+          "href": "/services/ai-development",
+          "label": "AI Development"
+        },
+        {
+          "href": "/services/react-native-development",
+          "label": "React Native Development"
+        },
+        {
+          "href": "/services/saas-development",
+          "label": "SaaS Development"
+        },
+        {
+          "href": "/services/api-integration",
+          "label": "API Integration"
+        },
+        {
+          "href": "/services/ecommerce-development",
+          "label": "E-commerce Development"
+        },
+        {
+          "href": "/services/business-automation",
+          "label": "Business Automation"
+        },
+        {
+          "href": "/services/business-app-development",
+          "label": "Business App Development"
+        },
+        {
+          "href": "/services/digital-transformation",
+          "label": "Digital Transformation"
+        },
+        {
+          "href": "/services/startup-development",
+          "label": "Startup Development"
+        },
+        {
+          "href": "/blog/app-development-cost-in-india",
+          "label": "Blog: App development cost in India"
+        },
+        {
+          "href": "/blog/saas-development-guide-for-founders",
+          "label": "Blog: SaaS development guide"
+        }
       ]
     },
     "/services/mobile-app-development": {
@@ -81,10 +147,22 @@
         "Ongoing maintenance, updates and feature releases."
       ],
       "links": [
-        { "label": "Android App Development", "href": "/services/android-app-development" },
-        { "label": "iOS App Development", "href": "/services/ios-app-development" },
-        { "label": "React Native Development", "href": "/services/react-native-development" },
-        { "label": "Contact INMY about your app", "href": "/contact" }
+        {
+          "label": "Android App Development",
+          "href": "/services/android-app-development"
+        },
+        {
+          "label": "iOS App Development",
+          "href": "/services/ios-app-development"
+        },
+        {
+          "label": "React Native Development",
+          "href": "/services/react-native-development"
+        },
+        {
+          "label": "Contact INMY about your app",
+          "href": "/contact"
+        }
       ]
     },
     "/services/android-app-development": {
@@ -103,9 +181,18 @@
         "Full Google Play Store submission, listing and compliance support."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "iOS App Development", "href": "/services/ios-app-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "iOS App Development",
+          "href": "/services/ios-app-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/ios-app-development": {
@@ -124,9 +211,18 @@
         "Maintenance and version updates for shipped apps."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Android App Development", "href": "/services/android-app-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "Android App Development",
+          "href": "/services/android-app-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/react-native-development": {
@@ -145,9 +241,18 @@
         "Migration and maintenance of existing React Native apps."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Web Development", "href": "/services/web-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "Web Development",
+          "href": "/services/web-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/web-development": {
@@ -167,9 +272,18 @@
         "Deployment, hosting setup and ongoing maintenance."
       ],
       "links": [
-        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
-        { "label": "E-commerce Development", "href": "/services/ecommerce-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Custom Software Development",
+          "href": "/services/custom-software-development"
+        },
+        {
+          "label": "E-commerce Development",
+          "href": "/services/ecommerce-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/custom-software-development": {
@@ -188,9 +302,18 @@
         "Long-term maintenance and iteration with your business."
       ],
       "links": [
-        { "label": "SaaS Development", "href": "/services/saas-development" },
-        { "label": "Business Automation", "href": "/services/business-automation" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "SaaS Development",
+          "href": "/services/saas-development"
+        },
+        {
+          "label": "Business Automation",
+          "href": "/services/business-automation"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/saas-development": {
@@ -209,9 +332,18 @@
         "Iteration support as your product and user base evolve."
       ],
       "links": [
-        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
-        { "label": "API Integration", "href": "/services/api-integration" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Custom Software Development",
+          "href": "/services/custom-software-development"
+        },
+        {
+          "label": "API Integration",
+          "href": "/services/api-integration"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/api-integration": {
@@ -230,9 +362,18 @@
         "Authentication, rate limiting and documentation."
       ],
       "links": [
-        { "label": "Web Development", "href": "/services/web-development" },
-        { "label": "SaaS Development", "href": "/services/saas-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Web Development",
+          "href": "/services/web-development"
+        },
+        {
+          "label": "SaaS Development",
+          "href": "/services/saas-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/ai-development": {
@@ -251,9 +392,18 @@
         "AI-supported business process automation."
       ],
       "links": [
-        { "label": "INMY Innovation Lab", "href": "/innovation" },
-        { "label": "Business Automation", "href": "/services/business-automation" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "INMY Innovation Lab",
+          "href": "/innovation"
+        },
+        {
+          "label": "Business Automation",
+          "href": "/services/business-automation"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/business-automation": {
@@ -272,9 +422,18 @@
         "Integration with the software and spreadsheets you already use."
       ],
       "links": [
-        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
-        { "label": "AI Solutions", "href": "/services/ai-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Custom Software Development",
+          "href": "/services/custom-software-development"
+        },
+        {
+          "label": "AI Solutions",
+          "href": "/services/ai-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/ecommerce-development": {
@@ -293,9 +452,18 @@
         "Post-launch maintenance and feature growth."
       ],
       "links": [
-        { "label": "Web Development", "href": "/services/web-development" },
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Web Development",
+          "href": "/services/web-development"
+        },
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/business-app-development": {
@@ -315,10 +483,22 @@
         "Offline-first design for weak-connectivity field use."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Business Automation", "href": "/services/business-automation" },
-        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "Business Automation",
+          "href": "/services/business-automation"
+        },
+        {
+          "label": "Custom Software Development",
+          "href": "/services/custom-software-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/academy": {
@@ -336,10 +516,22 @@
         "Project-based learning with verifiable completion certificates."
       ],
       "links": [
-        { "label": "MERN Stack Training", "href": "/academy/mern-stack" },
-        { "label": "Full Stack Training", "href": "/academy/full-stack" },
-        { "label": "WFH Internship", "href": "/academy/internship" },
-        { "label": "Contact INMY Academy", "href": "/contact" }
+        {
+          "label": "MERN Stack Training",
+          "href": "/academy/mern-stack"
+        },
+        {
+          "label": "Full Stack Training",
+          "href": "/academy/full-stack"
+        },
+        {
+          "label": "WFH Internship",
+          "href": "/academy/internship"
+        },
+        {
+          "label": "Contact INMY Academy",
+          "href": "/contact"
+        }
       ]
     },
     "/academy/mern-stack": {
@@ -357,9 +549,18 @@
         "Guidance for interviews and portfolio building."
       ],
       "links": [
-        { "label": "Full Stack Training", "href": "/academy/full-stack" },
-        { "label": "WFH Internship", "href": "/academy/internship" },
-        { "label": "INMY Academy", "href": "/academy" }
+        {
+          "label": "Full Stack Training",
+          "href": "/academy/full-stack"
+        },
+        {
+          "label": "WFH Internship",
+          "href": "/academy/internship"
+        },
+        {
+          "label": "INMY Academy",
+          "href": "/academy"
+        }
       ]
     },
     "/academy/full-stack": {
@@ -377,9 +578,18 @@
         "Deployment, version control and interview preparation."
       ],
       "links": [
-        { "label": "MERN Stack Training", "href": "/academy/mern-stack" },
-        { "label": "WFH Internship", "href": "/academy/internship" },
-        { "label": "INMY Academy", "href": "/academy" }
+        {
+          "label": "MERN Stack Training",
+          "href": "/academy/mern-stack"
+        },
+        {
+          "label": "WFH Internship",
+          "href": "/academy/internship"
+        },
+        {
+          "label": "INMY Academy",
+          "href": "/academy"
+        }
       ]
     },
     "/academy/internship": {
@@ -397,9 +607,18 @@
         "Verified INMY Academy certificate with a unique checkable ID."
       ],
       "links": [
-        { "label": "INMY Academy", "href": "/academy" },
-        { "label": "MERN Stack Training", "href": "/academy/mern-stack" },
-        { "label": "Contact INMY Academy", "href": "/contact" }
+        {
+          "label": "INMY Academy",
+          "href": "/academy"
+        },
+        {
+          "label": "MERN Stack Training",
+          "href": "/academy/mern-stack"
+        },
+        {
+          "label": "Contact INMY Academy",
+          "href": "/contact"
+        }
       ]
     },
     "/career-support": {
@@ -417,9 +636,18 @@
         "Honest career direction — no false placement promises."
       ],
       "links": [
-        { "label": "INMY Academy", "href": "/academy" },
-        { "label": "WFH Internship", "href": "/academy/internship" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "INMY Academy",
+          "href": "/academy"
+        },
+        {
+          "label": "WFH Internship",
+          "href": "/academy/internship"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/careers": {
@@ -436,9 +664,18 @@
         "Direct applications welcome alongside college-partnered programs."
       ],
       "links": [
-        { "label": "WFH Internship", "href": "/academy/internship" },
-        { "label": "About INMY", "href": "/about" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "WFH Internship",
+          "href": "/academy/internship"
+        },
+        {
+          "label": "About INMY",
+          "href": "/about"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/contact": {
@@ -451,9 +688,18 @@
       "lead": "Talk to INMY Solutions about mobile app development, web development, AI systems, custom software, or INMY Academy partnerships. We are based in Tiruppur, Tamil Nadu, and work with clients across India.",
       "bullets": [],
       "links": [
-        { "label": "Our services", "href": "/services" },
-        { "label": "About INMY", "href": "/about" },
-        { "label": "INMY Academy", "href": "/academy" }
+        {
+          "label": "Our services",
+          "href": "/services"
+        },
+        {
+          "label": "About INMY",
+          "href": "/about"
+        },
+        {
+          "label": "INMY Academy",
+          "href": "/academy"
+        }
       ]
     },
     "/industries": {
@@ -472,9 +718,18 @@
         "Enterprise internal tools and operational systems."
       ],
       "links": [
-        { "label": "Our services", "href": "/services" },
-        { "label": "Our work", "href": "/projects" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Our services",
+          "href": "/services"
+        },
+        {
+          "label": "Our work",
+          "href": "/projects"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/innovation": {
@@ -492,28 +747,48 @@
         "Exploratory neuroscience and brain-computer interface concepts."
       ],
       "links": [
-        { "label": "AI Solutions services", "href": "/services/ai-development" },
-        { "label": "About INMY", "href": "/about" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "AI Solutions services",
+          "href": "/services/ai-development"
+        },
+        {
+          "label": "About INMY",
+          "href": "/about"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/projects": {
-      "title": "INMY Portfolio | Mobile Apps, AI & Web Projects — Tamil Nadu",
-      "description": "Explore INMY Solutions portfolio — mobile ecosystems, AI assistants, digital platforms, and custom software projects built for clients across Tamil Nadu and India.",
+      "title": "INMY Projects | Mobile Apps, AI, Web Platforms & Custom Software",
+      "description": "Engineering profiles of systems built by INMY Solutions — mobile application platforms, commerce and booking systems, AI applications, internal business tools and applied R&D.",
       "priority": "0.82",
       "changefreq": "monthly",
       "schema": "page",
-      "h1": "Work by INMY Solutions",
-      "lead": "Selected projects and engineering work by the INMY team — mobile applications, AI assistants, digital platforms and custom software built for clients across Tamil Nadu and India.",
+      "h1": "Projects by INMY Solutions",
+      "lead": "Engineering profiles of the systems INMY builds — mobile application platforms, commerce and booking systems, hyperlocal service networks, AI-powered applications, internal business software and applied research. Client identities stay confidential unless a client agrees to be named.",
       "bullets": [
-        "Mobile applications and business apps.",
-        "AI assistants and automation systems.",
-        "Web platforms and internal business tools."
+        "Mobile application platforms for Android and iOS.",
+        "E-commerce and multi-vendor marketplace systems.",
+        "Digital booking and scheduling platforms.",
+        "Hyperlocal service discovery and dispatch systems.",
+        "AI-powered applications and applied research."
       ],
       "links": [
-        { "label": "Our services", "href": "/services" },
-        { "label": "Industries we build for", "href": "/industries" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Case studies",
+          "href": "/case-studies"
+        },
+        {
+          "label": "Our services",
+          "href": "/services"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/digital-transformation": {
@@ -533,10 +808,22 @@
         "Pilot phases and training before every rollout."
       ],
       "links": [
-        { "label": "Business Automation", "href": "/services/business-automation" },
-        { "label": "Business App Development", "href": "/services/business-app-development" },
-        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Business Automation",
+          "href": "/services/business-automation"
+        },
+        {
+          "label": "Business App Development",
+          "href": "/services/business-app-development"
+        },
+        {
+          "label": "Custom Software Development",
+          "href": "/services/custom-software-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/services/startup-development": {
@@ -556,31 +843,22 @@
         "Iteration and maintenance support after launch."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "SaaS Development", "href": "/services/saas-development" },
-        { "label": "React Native Development", "href": "/services/react-native-development" },
-        { "label": "Contact INMY", "href": "/contact" }
-      ]
-    },
-    "/projects": {
-      "title": "INMY Projects | Mobile Apps, AI, Web Platforms & Custom Software",
-      "description": "Engineering profiles of systems built by INMY Solutions — mobile application platforms, commerce and booking systems, AI applications, internal business tools and applied R&D.",
-      "priority": "0.82",
-      "changefreq": "monthly",
-      "schema": "page",
-      "h1": "Projects by INMY Solutions",
-      "lead": "Engineering profiles of the systems INMY builds — mobile application platforms, commerce and booking systems, hyperlocal service networks, AI-powered applications, internal business software and applied research. Client identities stay confidential unless a client agrees to be named.",
-      "bullets": [
-        "Mobile application platforms for Android and iOS.",
-        "E-commerce and multi-vendor marketplace systems.",
-        "Digital booking and scheduling platforms.",
-        "Hyperlocal service discovery and dispatch systems.",
-        "AI-powered applications and applied research."
-      ],
-      "links": [
-        { "label": "Case studies", "href": "/case-studies" },
-        { "label": "Our services", "href": "/services" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "SaaS Development",
+          "href": "/services/saas-development"
+        },
+        {
+          "label": "React Native Development",
+          "href": "/services/react-native-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/case-studies": {
@@ -597,9 +875,18 @@
         "Related services are linked from every profile."
       ],
       "links": [
-        { "label": "All projects", "href": "/projects" },
-        { "label": "Our services", "href": "/services" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "All projects",
+          "href": "/projects"
+        },
+        {
+          "label": "Our services",
+          "href": "/services"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/blog": {
@@ -611,16 +898,28 @@
       "h1": "INMY Blog — Engineering Notes for Growing Businesses",
       "lead": "Practical writing from the team that builds the systems: applied AI, mobile and web development, business automation and how to work well with a software company.",
       "bullets": [
-        "How AI is transforming small businesses — where it helps and where it does not.",
+        "App development cost in India — honest ranges and what changes them.",
+        "MERN stack explained for business owners.",
+        "How to integrate AI without an in-house team.",
+        "SaaS development guide for founders.",
+        "How AI is transforming small businesses.",
         "How to build a mobile app for your startup.",
-        "React Native versus native app development.",
-        "How business automation saves time.",
-        "How to choose a software development company."
+        "React Native vs native app development.",
+        "Business automation — finding the hours before writing code."
       ],
       "links": [
-        { "label": "Our services", "href": "/services" },
-        { "label": "Projects", "href": "/projects" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Our services",
+          "href": "/services"
+        },
+        {
+          "label": "Projects",
+          "href": "/projects"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/locations/tiruppur": {
@@ -639,10 +938,22 @@
         "AI solutions and machine learning integration."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
-        { "label": "Business Automation", "href": "/services/business-automation" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "Custom Software Development",
+          "href": "/services/custom-software-development"
+        },
+        {
+          "label": "Business Automation",
+          "href": "/services/business-automation"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/locations/coimbatore": {
@@ -661,10 +972,22 @@
         "AI solutions and business automation."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Web Development", "href": "/services/web-development" },
-        { "label": "AI Solutions", "href": "/services/ai-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "Web Development",
+          "href": "/services/web-development"
+        },
+        {
+          "label": "AI Solutions",
+          "href": "/services/ai-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/locations/erode": {
@@ -683,9 +1006,18 @@
         "AI integration and support."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "Custom Software Development",
+          "href": "/services/custom-software-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/locations/chennai": {
@@ -704,10 +1036,22 @@
         "AI solutions and business automation."
       ],
       "links": [
-        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "SaaS Development", "href": "/services/saas-development" },
-        { "label": "AI Solutions", "href": "/services/ai-development" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Mobile App Development",
+          "href": "/services/mobile-app-development"
+        },
+        {
+          "label": "SaaS Development",
+          "href": "/services/saas-development"
+        },
+        {
+          "label": "AI Solutions",
+          "href": "/services/ai-development"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/locations/tamil-nadu": {
@@ -728,10 +1072,22 @@
         "In-person collaboration available in the western region; statewide delivery remote-first."
       ],
       "links": [
-        { "label": "Tiruppur", "href": "/locations/tiruppur" },
-        { "label": "Coimbatore", "href": "/locations/coimbatore" },
-        { "label": "Chennai", "href": "/locations/chennai" },
-        { "label": "All services", "href": "/services" }
+        {
+          "label": "Tiruppur",
+          "href": "/locations/tiruppur"
+        },
+        {
+          "label": "Coimbatore",
+          "href": "/locations/coimbatore"
+        },
+        {
+          "label": "Chennai",
+          "href": "/locations/chennai"
+        },
+        {
+          "label": "All services",
+          "href": "/services"
+        }
       ]
     },
     "/locations/bangalore": {
@@ -751,10 +1107,22 @@
         "Remote delivery with shared repositories and weekly working builds."
       ],
       "links": [
-        { "label": "Startup Development", "href": "/services/startup-development" },
-        { "label": "SaaS Development", "href": "/services/saas-development" },
-        { "label": "Projects", "href": "/projects" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "Startup Development",
+          "href": "/services/startup-development"
+        },
+        {
+          "label": "SaaS Development",
+          "href": "/services/saas-development"
+        },
+        {
+          "label": "Projects",
+          "href": "/projects"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     },
     "/locations/india": {
@@ -774,10 +1142,22 @@
         "Applied AI features and business workflow automation."
       ],
       "links": [
-        { "label": "All services", "href": "/services" },
-        { "label": "Projects", "href": "/projects" },
-        { "label": "INMY Blog", "href": "/blog" },
-        { "label": "Contact INMY", "href": "/contact" }
+        {
+          "label": "All services",
+          "href": "/services"
+        },
+        {
+          "label": "Projects",
+          "href": "/projects"
+        },
+        {
+          "label": "INMY Blog",
+          "href": "/blog"
+        },
+        {
+          "label": "Contact INMY",
+          "href": "/contact"
+        }
       ]
     }
   }
