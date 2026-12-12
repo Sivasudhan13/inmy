@@ -21,10 +21,31 @@ export default defineConfig(({ mode }) => {
     build: {
       rollupOptions: {
         output: {
-          manualChunks: {
-            'react-vendor': ['react', 'react-dom', 'react-router-dom'],
-            'motion-vendor': ['framer-motion', 'gsap', 'lenis'],
-            'three-vendor': ['three', '@react-three/fiber', '@react-three/drei'],
+          manualChunks(id) {
+            const p = id.replace(/\\/g, '/');
+            // Raw three.js keeps its own vendor chunk; the React Three bindings
+            // (fiber, drei) stay with the lazy CityPage chunk that uses them —
+            // grouping them with three previously dragged the 477 kB
+            // three-vendor chunk into the entry preload graph.
+            if (p.includes('/node_modules/three/')) {
+              return 'three-vendor';
+            }
+            if (
+              p.includes('/node_modules/react/') ||
+              p.includes('/node_modules/react-dom/') ||
+              p.includes('/node_modules/react-router-dom/') ||
+              p.includes('/node_modules/scheduler/')
+            ) {
+              return 'react-vendor';
+            }
+            if (
+              p.includes('/node_modules/framer-motion/') ||
+              p.includes('/node_modules/gsap/') ||
+              p.includes('/node_modules/lenis/')
+            ) {
+              return 'motion-vendor';
+            }
+            return undefined;
           },
         },
       },

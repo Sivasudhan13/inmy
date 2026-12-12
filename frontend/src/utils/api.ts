@@ -33,7 +33,7 @@ export interface AnalyticsSummary {
 export interface SeoRouteMeta {
   title: string;
   description: string;
-  keywords: string;
+  keywords?: string;
 }
 
 export interface SeoConfig {

@@ -164,6 +164,26 @@ const DEFAULT_SEO = {
       keywords:
         'ecommerce development Tamil Nadu, online store development Tiruppur, ecommerce app development Coimbatore, marketplace development India',
     },
+    '/services/react-native-development': {
+      title: 'React Native App Development Company — India | INMY Solutions',
+      description:
+        'INMY Solutions builds cross-platform mobile apps using React Native for businesses across India. One codebase for Android and iOS — faster delivery, lower cost.',
+    },
+    '/services/api-integration': {
+      title: 'API Integration & Development Services — India | INMY Solutions',
+      description:
+        'INMY Solutions designs and integrates REST APIs, GraphQL APIs, and third-party API integrations for businesses across India. Payment gateways, CRMs, delivery platforms, and more.',
+    },
+    '/services/saas-development': {
+      title: 'SaaS Application Development Company — India | INMY Solutions',
+      description:
+        'INMY Solutions builds Software as a Service (SaaS) applications for startups and businesses in India. Multi-tenant architecture, subscription billing, and scalable cloud-ready products.',
+    },
+    '/services/business-app-development': {
+      title: 'Business App Development Company — Tamil Nadu & India | INMY Solutions',
+      description:
+        'INMY Solutions builds business apps that run your operations — billing, field tracking, inventory, approvals and customer portals — for businesses across Tamil Nadu and India.',
+    },
     // ── Academy / Training pages ─────────────────────────────────────────
     '/academy/mern-stack': {
       title: 'MERN Stack Training in Tamil Nadu | INMY Academy',
@@ -240,6 +260,10 @@ const ROUTE_PRIORITY = {
   '/services/ai-solutions': '0.9',
   '/services/business-automation': '0.85',
   '/services/ecommerce-development': '0.85',
+  '/services/react-native-development': '0.9',
+  '/services/api-integration': '0.85',
+  '/services/saas-development': '0.9',
+  '/services/business-app-development': '0.85',
   '/locations/tiruppur': '0.88',
   '/locations/coimbatore': '0.85',
   '/locations/erode': '0.82',
@@ -255,6 +279,10 @@ const ROUTE_PRIORITY = {
   '/career-support': '0.75',
 };
 
+// Stable lastmod for the backend-generated sitemap: the date this backend
+// process was deployed. Refreshing <lastmod> to "today" on every request made
+// the date meaningless; crawlers learn to ignore dates that always change.
+const SERVER_START_DAY = new Date().toISOString().slice(0, 10);
 const storage = createStorageAdapter(DEFAULT_SEO);
 
 function getDateKeys() {
@@ -273,7 +301,7 @@ function buildSitemapXml(seo) {
     ...Object.keys(seo?.routes || DEFAULT_SEO.routes),
     ...Object.keys(ROUTE_PRIORITY),
   ]);
-  const today = getDateKeys().dayKey;
+  const today = SERVER_START_DAY;
 
   const urls = [...routeSet]
     .sort((a, b) => {
@@ -775,6 +803,69 @@ const INTENTMESH_DEFAULTS = {
     { id:'k048', phrase:'AI development company Tamil Nadu', intent:'commercial', category:'ai', location:'Tamil Nadu', language:'en', page:'/services/ai-solutions', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
     { id:'k049', phrase:'web development company Tamil Nadu', intent:'commercial', category:'web', location:'Tamil Nadu', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
     { id:'k050', phrase:'business automation Tamil Nadu', intent:'commercial', category:'automation', location:'Tamil Nadu', language:'en', page:'/services/business-automation', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // New service pages
+    { id:'k051', phrase:'React Native development company India', intent:'commercial', category:'react-native', location:'India', language:'en', page:'/services/react-native-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k052', phrase:'cross platform app development India', intent:'commercial', category:'react-native', location:'India', language:'en', page:'/services/react-native-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k053', phrase:'hire React Native developers India', intent:'transactional', category:'react-native', location:'India', language:'en', page:'/services/react-native-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k054', phrase:'API integration services India', intent:'commercial', category:'api', location:'India', language:'en', page:'/services/api-integration', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k055', phrase:'REST API development company India', intent:'commercial', category:'api', location:'India', language:'en', page:'/services/api-integration', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k056', phrase:'SaaS development company India', intent:'commercial', category:'saas', location:'India', language:'en', page:'/services/saas-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k057', phrase:'build SaaS product India', intent:'transactional', category:'saas', location:'India', language:'en', page:'/services/saas-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k058', phrase:'SaaS startup development India', intent:'commercial', category:'saas', location:'India', language:'en', page:'/services/saas-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k062', phrase:'business app development company India', intent:'commercial', category:'business-app', location:'India', language:'en', page:'/services/business-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k063', phrase:'app for billing and inventory management', intent:'transactional', category:'business-app', location:'Tamil Nadu', language:'en', page:'/services/business-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k064', phrase:'field staff tracking app for my business', intent:'transactional', category:'business-app', location:'Tamil Nadu', language:'en', page:'/services/business-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // International — United States
+    { id:'k059', phrase:'mobile app development company India for US clients', intent:'commercial', category:'mobile-app', location:'United States', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k060', phrase:'offshore mobile app developers India', intent:'commercial', category:'mobile-app', location:'United States', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k061', phrase:'outsource app development to India', intent:'commercial', category:'mobile-app', location:'United States', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k062', phrase:'hire app developers India affordable', intent:'transactional', category:'mobile-app', location:'United States', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k063', phrase:'Indian software development company', intent:'commercial', category:'software', location:'United States', language:'en', page:'/services', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k064', phrase:'offshore software development company India', intent:'commercial', category:'software', location:'United States', language:'en', page:'/services/software-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k065', phrase:'React Native developers India for hire', intent:'transactional', category:'react-native', location:'United States', language:'en', page:'/services/react-native-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k066', phrase:'outsource SaaS development India', intent:'commercial', category:'saas', location:'United States', language:'en', page:'/services/saas-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // International — United Kingdom
+    { id:'k067', phrase:'mobile app developers India UK', intent:'commercial', category:'mobile-app', location:'United Kingdom', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k068', phrase:'outsource app development India UK', intent:'commercial', category:'mobile-app', location:'United Kingdom', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k069', phrase:'Indian software company UK clients', intent:'commercial', category:'software', location:'United Kingdom', language:'en', page:'/services', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // International — UAE
+    { id:'k070', phrase:'mobile app development company India UAE', intent:'commercial', category:'mobile-app', location:'UAE', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k071', phrase:'IT outsourcing India UAE', intent:'commercial', category:'software', location:'UAE', language:'en', page:'/services', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k072', phrase:'software development company India Dubai', intent:'commercial', category:'software', location:'UAE', language:'en', page:'/services/software-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k073', phrase:'hire developers from India UAE', intent:'transactional', category:'mobile-app', location:'UAE', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // International — Singapore
+    { id:'k074', phrase:'mobile app development company India Singapore', intent:'commercial', category:'mobile-app', location:'Singapore', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k075', phrase:'IT outsourcing India Singapore', intent:'commercial', category:'software', location:'Singapore', language:'en', page:'/services', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // International — Canada
+    { id:'k076', phrase:'Indian mobile app developers for Canadian startups', intent:'commercial', category:'mobile-app', location:'Canada', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k077', phrase:'outsource software development India Canada', intent:'commercial', category:'software', location:'Canada', language:'en', page:'/services/software-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // International — Australia
+    { id:'k078', phrase:'mobile app development company India Australia', intent:'commercial', category:'mobile-app', location:'Australia', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k079', phrase:'hire software developers India Australia', intent:'transactional', category:'software', location:'Australia', language:'en', page:'/services', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // India-wide (beyond Tamil Nadu)
+    { id:'k080', phrase:'mobile app development company India', intent:'commercial', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k081', phrase:'Android app development company India', intent:'commercial', category:'android', location:'India', language:'en', page:'/services/android-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k082', phrase:'custom software development company India', intent:'commercial', category:'software', location:'India', language:'en', page:'/services/software-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k083', phrase:'AI development company India', intent:'commercial', category:'ai', location:'India', language:'en', page:'/services/ai-solutions', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k084', phrase:'web development company India', intent:'commercial', category:'web', location:'India', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k085', phrase:'IT company Tamil Nadu', intent:'commercial', category:'general', location:'Tamil Nadu', language:'en', page:'/', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // Problem-based searches
+    { id:'k086', phrase:'how much does it cost to build an app in India', intent:'informational', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k087', phrase:'how to find a reliable app developer in India', intent:'informational', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k088', phrase:'what is the difference between React Native and native app', intent:'informational', category:'react-native', location:'India', language:'en', page:'/services/react-native-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k089', phrase:'how to automate my business processes', intent:'informational', category:'automation', location:'India', language:'en', page:'/services/business-automation', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k090', phrase:'should I build an Android or iOS app first', intent:'informational', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k091', phrase:'how to build a startup app with limited budget', intent:'informational', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k092', phrase:'benefits of custom software over ready made software', intent:'informational', category:'software', location:'India', language:'en', page:'/services/software-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k093', phrase:'how AI can help my small business', intent:'informational', category:'ai', location:'India', language:'en', page:'/services/ai-solutions', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // Brand + service combos
+    { id:'k094', phrase:'INMY Solutions mobile app development', intent:'navigational', category:'brand', location:'India', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k095', phrase:'INMY Solutions software company', intent:'navigational', category:'brand', location:'India', language:'en', page:'/', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k096', phrase:'INMY Solutions AI development', intent:'navigational', category:'brand', location:'India', language:'en', page:'/services/ai-solutions', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k097', phrase:'INMY Solutions Tiruppur', intent:'navigational', category:'brand', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k098', phrase:'INMY Solutions Academy', intent:'navigational', category:'brand', location:'Tamil Nadu', language:'en', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k099', phrase:'INMY', intent:'navigational', category:'brand', location:'India', language:'en', page:'/', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k100', phrase:'INMY Solutions', intent:'navigational', category:'brand', location:'India', language:'en', page:'/', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
   ],
 
   // Module 7 — Content Opportunity Scoring
@@ -787,6 +878,11 @@ const INTENTMESH_DEFAULTS = {
     { id:'co006', title:'What is business automation and how can it help your company?', page:'/services/business-automation', searchRelevance:8, businessRelevance:9, demandEvidence:'low', competition:'medium', conversionPotential:8, contentUniqueness:8, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
     { id:'co007', title:'Tiruppur textile businesses: How software can improve your operations', page:'/locations/tiruppur', searchRelevance:7, businessRelevance:10, demandEvidence:'low', competition:'low', conversionPotential:9, contentUniqueness:10, existingCoverage:'partial', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
     { id:'co008', title:'WFH internship guide for engineering students in Tamil Nadu', page:'/academy/internship', searchRelevance:8, businessRelevance:9, demandEvidence:'medium', competition:'low', conversionPotential:8, contentUniqueness:9, existingCoverage:'partial', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    // International opportunities
+    { id:'co009', title:'Why Indian mobile app developers are ideal for US startups', page:'/services/mobile-app-development', searchRelevance:8, businessRelevance:9, demandEvidence:'medium', competition:'high', conversionPotential:9, contentUniqueness:7, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co010', title:'React Native vs Native: Which is right for your business app?', page:'/services/react-native-development', searchRelevance:9, businessRelevance:9, demandEvidence:'medium', competition:'high', conversionPotential:8, contentUniqueness:7, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co011', title:'How to build a SaaS product: Step-by-step guide for Indian startups', page:'/services/saas-development', searchRelevance:8, businessRelevance:9, demandEvidence:'medium', competition:'medium', conversionPotential:9, contentUniqueness:8, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
+    { id:'co012', title:'API integration guide: Connect your business tools in one platform', page:'/services/api-integration', searchRelevance:7, businessRelevance:9, demandEvidence:'low', competition:'medium', conversionPotential:8, contentUniqueness:8, existingCoverage:'none', totalScore:0, status:'pending', source:'ai-suggestion', createdAt: new Date().toISOString() },
   ],
 
   // Module 8 — Weekly SEO plan
@@ -804,6 +900,11 @@ const INTENTMESH_DEFAULTS = {
       { id:'t008', priority:'medium', module:'Content SEO', action:'Write first blog article: App development cost in India 2026 (opportunity co003)', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
       { id:'t009', priority:'low', module:'Analytics', action:'Set up Google Analytics 4 property and add tracking to frontend', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
       { id:'t010', priority:'low', module:'Technical SEO', action:'Register site on Bing Webmaster Tools at bing.com/webmasters', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t011', priority:'medium', module:'International SEO', action:'Add hreflang en + x-default annotations — DONE in SeoManager (verify in production)', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t012', priority:'medium', module:'International SEO', action:'Research and validate top 3 international markets (US, UAE, Singapore) using Search Console once indexed', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t013', priority:'medium', module:'Service Pages', action:'Verify new service pages live: /services/react-native-development, /services/api-integration, /services/saas-development', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t014', priority:'high', module:'Content SEO', action:'Write: Why Indian mobile app developers are ideal for international clients (opportunity co009)', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t015', priority:'medium', module:'Brand Authority', action:'Create YouTube channel for INMY Solutions and upload first project walkthrough video', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
     ],
     note: 'This plan was generated by INMY IntentMesh. All tasks require human review before action. Verify data with Google Search Console before making decisions.',
   },
@@ -827,6 +928,11 @@ const INTENTMESH_DEFAULTS = {
       { id:'th013', check:'Internal links crawlable', status:'pass', detail:'All service, location, academy links in static fallback HTML', verified:true },
       { id:'th014', check:'Backend SITE_URL correct', status:'warning', detail:'Must update SITE_URL in Render dashboard to Vercel URL', verified:false },
       { id:'th015', check:'Google Analytics 4 integration', status:'action-required', detail:'Not yet set up — add GA4 measurement ID to frontend', verified:false },
+      { id:'th016', check:'hreflang en + x-default annotations', status:'pass', detail:'Injected on every route via SeoManager — verified in code', verified:true },
+      { id:'th017', check:'geo meta tags (geo.region, geo.position)', status:'pass', detail:'IN-TN, 11.1085;77.3411 set on all pages', verified:true },
+      { id:'th018', check:'availableLanguage in Organization schema', status:'pass', detail:'English, Tamil, Hindi declared in JSON-LD', verified:true },
+      { id:'th019', check:'International areaServed in Organization schema', status:'pass', detail:'US, UK, UAE, Canada, Australia, Singapore added', verified:true },
+      { id:'th020', check:'New service pages accessible (React Native, API, SaaS)', status:'warning', detail:'Pages exist in code — verify HTTP 200 on all three after deployment', verified:false },
     ],
   },
 };
