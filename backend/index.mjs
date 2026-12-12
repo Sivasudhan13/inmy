@@ -435,7 +435,7 @@ app.get('/robots.txt', async (_req, res) => {
   res.setHeader('Cache-Control', 'public, max-age=3600');
   res
     .type('text/plain')
-    .send(`User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\n\nSitemap: ${base}/sitemap.xml\n`);
+    .send(`User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\n\n# AI crawlers explicitly allowed\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
 });
 
 app.post('/api/analytics/visit', async (req, res) => {

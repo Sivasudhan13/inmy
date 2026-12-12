@@ -132,6 +132,7 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
       'E-commerce & marketplace development',
       'Admin dashboards & analytics panels',
       'SEO-optimized web architecture',
+      'Progressive Web App (PWA) capabilities — installable, offline-tolerant apps',
     ],
     process: [
       { step: '01', title: 'Project Scoping', desc: 'Define the website type, features, user roles, and performance requirements.' },

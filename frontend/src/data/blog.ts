@@ -13,6 +13,8 @@ export interface BlogPost {
   category: string;
   tags: string[];
   publishedAt: string;
+  updatedAt?: string;
+  faqs?: { q: string; a: string }[];
   sections: BlogSection[];
 }
 export const BLOG_AUTHOR = postsJson.author as { name: string; role: string };
