@@ -1,6 +1,9 @@
 /**
- * Location landing page — unique content for each city.
- * Route: /locations/:city  (tiruppur | coimbatore | erode | chennai)
+ * Location landing page — unique content for each served area.
+ * Route: /locations/:city
+ * (tiruppur | coimbatore | erode | chennai | tamil-nadu | bangalore | india)
+ * City pages describe genuine service availability; state/country pages are
+ * remote-service pages and say so plainly — never fake branch locations.
  */
 import React, { useEffect } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
@@ -157,6 +160,92 @@ const CITY_CONFIGS: Record<string, CityConfig> = {
       { q: 'Can INMY compete with Chennai\'s local IT companies?', a: 'Yes. We offer high-quality engineering with the responsiveness and cost-effectiveness of a focused team, without the overheads of large IT firms.' },
       { q: 'Do you work with Chennai startups for MVP development?', a: 'Yes. We regularly help startups build their first product — from requirements and design to a launch-ready MVP on Android, iOS, or web.' },
       { q: 'How do I begin a project with INMY from Chennai?', a: 'Contact us via WhatsApp (+91 81443 37544) or email. We schedule an initial call to understand your requirements and provide a detailed proposal within a few business days.' },
+    ],
+  },
+  'tamil-nadu': {
+    name: 'Tamil Nadu',
+    slug: 'tamil-nadu',
+    h1: 'Software & App Development Company Serving Tamil Nadu',
+    intro:
+      'INMY Solutions is a Tamil Nadu technology company (Udyam Registration UDYAM-TN-28-0239662) building mobile apps, web platforms, custom software and AI systems for businesses across the state — from Tiruppur and Coimbatore to Chennai, Erode, Salem, Madurai and beyond.',
+    context:
+      'Tamil Nadu has one of India\'s broadest mixes of industry — textiles in Tiruppur and Coimbatore, manufacturing across the western belt, IT and startups concentrated in Chennai, plus healthcare, education, logistics and agriculture statewide. We build for that spread: operational software for factories and trading houses, customer-facing apps for retail and services, and platforms for institutions. Our engineering team sits inside the state, so we work in the same time zone, in English and Tamil, and can visit client sites in the western region when a project needs it.',
+    services: [
+      { icon: Smartphone, title: 'Mobile App Development', desc: 'Android, iOS and React Native applications for businesses across Tamil Nadu.' },
+      { icon: Globe, title: 'Web & E-commerce Development', desc: 'Websites, web applications and online stores built for Tamil Nadu businesses.' },
+      { icon: Code2, title: 'Custom Software & SaaS', desc: 'Business management systems, internal tools and SaaS products for Tamil Nadu companies.' },
+      { icon: Sparkles, title: 'AI Solutions & Automation', desc: 'Applied AI features and workflow automation for operations across the state.' },
+    ],
+    useCases: [
+      'Textile and manufacturing order and inventory systems',
+      'Retail billing, POS-linked and customer apps',
+      'Educational institution and training platforms',
+      'Healthcare clinic workflow and appointment software',
+      'Logistics, delivery and field-staff tracking apps',
+      'Agriculture and supply-chain data tools',
+      'Startup MVPs and SaaS products',
+    ],
+    faqs: [
+      { q: 'Is INMY a Tamil Nadu company?', a: 'Yes. INMY Solutions is registered and based in Tiruppur, Tamil Nadu, with Udyam Registration Number UDYAM-TN-28-0239662.' },
+      { q: 'Which districts do you serve?', a: 'All of Tamil Nadu. Engineering work is location-independent; we collaborate online with clients statewide and can meet clients in the western region in person where useful.' },
+      { q: 'Can you build systems in Tamil and English?', a: 'Yes. Our team works in both languages, and we build interfaces that support English and Tamil text where your users need it.' },
+      { q: 'How do Tamil Nadu businesses start a project?', a: 'Contact us on WhatsApp (+91 81443 37544) or email. We begin with a requirements conversation and follow with a written scope and estimate.' },
+    ],
+  },
+  bangalore: {
+    name: 'Bangalore',
+    slug: 'bangalore',
+    h1: 'App & Software Development Services for Bangalore Businesses',
+    intro:
+      'INMY Solutions serves Bangalore startups and businesses with mobile app development, web platforms, SaaS products and AI integration. We are a Tamil Nadu-based engineering team (Udyam Registration UDYAM-TN-28-0239662) working remotely with Bangalore clients — same time zone, direct access to the engineers building your product.',
+    context:
+      'Bangalore concentrates India\'s startup ecosystem — fintech, SaaS, marketplaces, developer tools and AI products. Founders there usually need one thing from a development partner: an honest, senior team that ships the core workflow first and keeps shipping. That is the engagement model we run: scoped MVPs, weekly visible progress, code and repositories owned by you, and iteration support after launch. We do not claim a Bangalore office; we work remotely and are upfront about it.',
+    services: [
+      { icon: Smartphone, title: 'Startup MVP Development', desc: 'Mobile and web MVPs scoped around one core workflow, shipped fast.' },
+      { icon: Globe, title: 'SaaS & Web Platforms', desc: 'Multi-tenant SaaS builds, dashboards and customer-facing web platforms.' },
+      { icon: Code2, title: 'API & Integration Engineering', desc: 'Backend APIs, payment gateways and third-party integrations built to last.' },
+      { icon: Sparkles, title: 'AI Feature Integration', desc: 'Applied AI — assistants, document processing and automation — integrated into your product.' },
+    ],
+    useCases: [
+      'MVP builds for early-stage startups',
+      'SaaS products with subscription billing',
+      'Marketplace and logistics platforms',
+      'Internal tools and operational dashboards',
+      'AI-assisted product features',
+    ],
+    faqs: [
+      { q: 'Does INMY have an office in Bangalore?', a: 'No. We are based in Tiruppur, Tamil Nadu, and work with Bangalore clients remotely. You work directly with the engineers building your product, over calls and shared project channels.' },
+      { q: 'Why choose a Tiruppur team for a Bangalore startup?', a: 'You get senior, focused engineering at a lower cost than large-city firms, with direct access to the people writing the code and full ownership of your repositories.' },
+      { q: 'Can you support an existing Bangalore product?', a: 'Yes. We take over existing codebases after a review, stabilize them, and continue feature development.' },
+      { q: 'How do we start?', a: 'Message us on WhatsApp (+91 81443 37544) or email with a short description of the product. We reply with questions, then a proposed scope.' },
+    ],
+  },
+  india: {
+    name: 'India',
+    slug: 'india',
+    h1: 'App & Software Development Company for Businesses Across India',
+    intro:
+      'INMY Solutions builds mobile apps, web platforms, custom software, SaaS products and AI systems for businesses across India. We are a registered MSME (Udyam Registration UDYAM-TN-28-0239662) based in Tiruppur, Tamil Nadu, delivering remotely for clients nationwide with direct engineer access and clear, milestone-based pricing.',
+    context:
+      'Businesses across India hire us for the same reasons: a focused engineering team, plain-language communication, code they own, and honest scoping. We work with retailers, manufacturers, clinics, schools, logistics operators and startups in multiple states. Everything is delivered remotely — calls, shared repositories and working builds — so location never limits the engagement; time zones and responsiveness do, and both are on our side for Indian clients.',
+    services: [
+      { icon: Smartphone, title: 'Mobile App Development', desc: 'Android, iOS and cross-platform apps for businesses across India.' },
+      { icon: Globe, title: 'Web & E-commerce Development', desc: 'Websites, portals and online stores with payment and logistics integrations.' },
+      { icon: Code2, title: 'Custom Software & SaaS', desc: 'Operational software, internal tools and multi-tenant SaaS products.' },
+      { icon: Sparkles, title: 'AI Solutions & Business Automation', desc: 'Applied AI features and workflow automation with measurable savings.' },
+    ],
+    useCases: [
+      'Operational business apps for SMEs',
+      'Startup MVPs and iteration support',
+      'E-commerce websites and shopping apps',
+      'Institution and clinic management systems',
+      'Automation of manual back-office processes',
+    ],
+    faqs: [
+      { q: 'Do you work with clients outside Tamil Nadu?', a: 'Yes. We deliver remotely for businesses across India, with direct access to the engineering team throughout the project.' },
+      { q: 'How is pricing structured?', a: 'Milestone-based and tied to a written scope, so you always know what a rupee buys. Detailed estimates come after a requirements conversation.' },
+      { q: 'Who owns the code?', a: 'You do, from day one — repositories, credentials and documentation are in your name.' },
+      { q: 'How do we start from anywhere in India?', a: 'WhatsApp (+91 81443 37544) or email. We begin with a requirements discussion and follow with a written scope.' },
     ],
   },
 };

@@ -17,6 +17,16 @@ const manifestPath = path.resolve(__dirname, '../seo/route-manifest.json');
 const templatePath = path.join(distDir, 'index.html');
 
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+// Custom-domain migration: set SITE_URL at build time and every canonical,
+// hreflang, sitemap URL and og:url moves with it — no hardcoded domain edits.
+const envSiteUrl = process.env.SITE_URL || process.env.INMY_SITE_URL;
+if (envSiteUrl) manifest.site.url = envSiteUrl.replace(/\/+$/, '');
+const blogData = JSON.parse(
+  fs.readFileSync(path.resolve(__dirname, '../seo/blog-posts.json'), 'utf8')
+);
+const portfolioData = JSON.parse(
+  fs.readFileSync(path.resolve(__dirname, '../seo/portfolio-categories.json'), 'utf8')
+);
 const template = fs.readFileSync(templatePath, 'utf8');
 const site = manifest.site;
 const base = site.url.replace(/\/+$/, '');
@@ -134,6 +144,52 @@ function buildRouteJsonLd(routePath, meta) {
   const graph = [orgNode(), breadcrumbNode(routePath)];
   const url = routePath === '/' ? `${base}/` : `${base}${routePath}`;
   switch (meta.schema) {
+    case 'article': {
+      graph.push(
+        {
+          '@type': 'Article',
+          '@id': `${url}#article`,
+          headline: meta.h1 || meta.title,
+          description: meta.description,
+          datePublished: meta.publishedAt,
+          author: { '@type': 'Person', name: blogData.author?.name || 'Sivasudhan E' },
+          publisher: { '@id': `${base}/#organization` },
+          mainEntityOfPage: url,
+          articleSection: meta.category,
+          inLanguage: 'en',
+        },
+        {
+          '@type': 'WebPage',
+          '@id': `${url}#page`,
+          url,
+          name: meta.h1 || meta.title,
+          description: meta.description,
+          isPartOf: { '@id': `${base}/#website` },
+        }
+      );
+      break;
+    }
+    case 'project': {
+      graph.push(
+        {
+          '@type': 'CreativeWork',
+          '@id': `${url}#work`,
+          name: meta.h1 || meta.title,
+          description: meta.description,
+          creator: { '@id': `${base}/#organization` },
+          url,
+        },
+        {
+          '@type': 'WebPage',
+          '@id': `${url}#page`,
+          url,
+          name: meta.h1 || meta.title,
+          description: meta.description,
+          isPartOf: { '@id': `${base}/#website` },
+        }
+      );
+      break;
+    }
     case 'service':
     case 'service-hub':
     case 'career-support':
@@ -227,8 +283,9 @@ function buildRouteJsonLd(routePath, meta) {
 const NAV = [
   ['/', 'Home'],
   ['/services', 'Services'],
+  ['/projects', 'Projects'],
+  ['/blog', 'Blog'],
   ['/innovation', 'Innovation'],
-  ['/our-work', 'Our Work'],
   ['/academy', 'Academy'],
   ['/about', 'About'],
   ['/contact', 'Contact'],
@@ -311,8 +368,63 @@ function writeRouteFile(routePath, html) {
   fs.writeFileSync(target, html);
 }
 
+// ── Content-driven routes: blog articles and project profiles ────────────────
+const wordCount = (post) =>
+  post.sections.reduce(
+    (sum, s) => sum + s.paragraphs.join(' ').split(/\s+/).filter(Boolean).length,
+    0
+  );
+const contentRoutes = [];
+for (const post of blogData.posts) {
+  const minutes = Math.max(2, Math.round(wordCount(post) / 200));
+  contentRoutes.push({
+    path: `/blog/${post.slug}`,
+    meta: {
+      title: `${post.title} | INMY Blog`,
+      description: post.description,
+      priority: '0.7',
+      changefreq: 'monthly',
+      schema: 'article',
+      publishedAt: post.publishedAt,
+      category: post.category,
+      h1: post.title,
+      lead: `${post.description} — by ${blogData.author?.name || 'Sivasudhan E'} (${blogData.author?.role || 'Founder, INMY'}), ${post.publishedAt}, ${minutes} min read.`,
+      bullets: post.sections.map((s) => s.heading),
+      links: [
+        { label: 'All articles', href: '/blog' },
+        { label: 'Our services', href: '/services' },
+        { label: 'Contact INMY', href: '/contact' },
+      ],
+    },
+  });
+}
+for (const category of portfolioData.categories) {
+  contentRoutes.push({
+    path: `/projects/${category.id}`,
+    meta: {
+      title: `${category.category} — Engineering Profile | INMY Solutions`,
+      description: category.description,
+      priority: '0.7',
+      changefreq: 'monthly',
+      schema: 'project',
+      h1: category.category,
+      lead: `${category.description} ${category.techCategory}.`,
+      bullets: category.highlights,
+      links: [
+        { label: 'All projects', href: '/projects' },
+        { label: 'Case studies', href: '/case-studies' },
+        { label: 'Our services', href: '/services' },
+        { label: 'Contact INMY', href: '/contact' },
+      ],
+    },
+  });
+}
+
 // ── Emit prerendered routes ──────────────────────────────────────────────────
-const routeEntries = Object.entries(manifest.routes);
+const routeEntries = [
+  ...Object.entries(manifest.routes),
+  ...contentRoutes.map((r) => [r.path, r.meta]),
+];
 let written = 0;
 for (const [routePath, meta] of routeEntries) {
   if (!meta.title || !meta.description) {
@@ -375,4 +487,4 @@ fs.writeFileSync(
   `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\n\nSitemap: ${base}/sitemap.xml\n`
 );
 
-console.log(`[prerender] wrote ${written} route HTML files, 404.html, sitemap.xml (${routeEntries.length} URLs), robots.txt — build date ${buildDate}`);
+console.log(`[prerender] wrote ${written} route HTML files (${routeEntries.length} routes incl. ${contentRoutes.length} content pages), 404.html, sitemap.xml (${routeEntries.length} URLs), robots.txt — build date ${buildDate}`);

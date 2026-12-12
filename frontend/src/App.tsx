@@ -24,6 +24,7 @@ import { Commitment } from './sections/Commitment';
 import { About } from './sections/About';
 import { Careers } from './sections/Careers';
 import { Faq } from './sections/Faq';
+import { BlogTeaser } from './sections/BlogTeaser';
 import { Contact } from './sections/Contact';
 const AboutPage = lazy(() => import('./pages/AboutPage').then((m) => ({ default: m.AboutPage })));
 const ServicesPage = lazy(() => import('./pages/ServicesPage').then((m) => ({ default: m.ServicesPage })));
@@ -52,6 +53,21 @@ const AcademySubPage = lazy(() =>
 // SEO: career support
 const CareerSupportPage = lazy(() =>
   import('./pages/CareerSupportPage').then((m) => ({ default: m.CareerSupportPage }))
+);
+// SEO: project detail pages
+const ProjectDetailPage = lazy(() =>
+  import('./pages/ProjectDetailPage').then((m) => ({ default: m.ProjectDetailPage }))
+);
+// SEO: case studies
+const CaseStudiesPage = lazy(() =>
+  import('./pages/CaseStudiesPage').then((m) => ({ default: m.CaseStudiesPage }))
+);
+// SEO: blog
+const BlogPage = lazy(() =>
+  import('./pages/BlogPage').then((m) => ({ default: m.BlogPage }))
+);
+const BlogPostPage = lazy(() =>
+  import('./pages/BlogPostPage').then((m) => ({ default: m.BlogPostPage }))
 );
 // 404
 const NotFoundPage = lazy(() =>
@@ -83,6 +99,7 @@ const HomePage: React.FC = () => {
       <About />
       <Careers />
       <Faq />
+      <BlogTeaser />
       <Contact />
     </main>
   );
@@ -127,7 +144,11 @@ export function App() {
                 <Route path="/locations/:city" element={<LocationPage />} />
                 <Route path="/industries" element={<IndustriesPage />} />
                 <Route path="/innovation" element={<InnovationPage />} />
-                <Route path="/our-work" element={<OurWorkPage />} />
+                <Route path="/projects" element={<OurWorkPage />} />
+                <Route path="/projects/:slug" element={<ProjectDetailPage />} />
+                <Route path="/case-studies" element={<CaseStudiesPage />} />
+                <Route path="/blog" element={<BlogPage />} />
+                <Route path="/blog/:slug" element={<BlogPostPage />} />
                 {/* Academy + sub-pages */}
                 <Route path="/academy" element={<AcademyPage />} />
                 <Route path="/academy/:track" element={<AcademySubPage />} />

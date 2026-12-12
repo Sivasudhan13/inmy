@@ -55,6 +55,7 @@ function ensureLocalDb(defaultSeo) {
           certificates: [],
           mous: [],
           enrollments: [],
+          leadEvents: [],
           analytics: {
             totalVisits: 0,
             dailyCounts: {},
@@ -80,6 +81,7 @@ function readLocal(defaultSeo) {
       certificates: Array.isArray(parsed.certificates) ? parsed.certificates : [],
       mous: Array.isArray(parsed.mous) ? parsed.mous : [],
       enrollments: Array.isArray(parsed.enrollments) ? parsed.enrollments : [],
+      leadEvents: Array.isArray(parsed.leadEvents) ? parsed.leadEvents : [],
       analytics: {
         totalVisits: parsed.analytics?.totalVisits || 0,
         dailyCounts: parsed.analytics?.dailyCounts || {},
@@ -94,6 +96,7 @@ function readLocal(defaultSeo) {
       certificates: [],
       mous: [],
       enrollments: [],
+      leadEvents: [],
       analytics: { totalVisits: 0, dailyCounts: {}, monthlyCounts: {}, pageCounts: {} },
       seo: defaultSeo,
     };

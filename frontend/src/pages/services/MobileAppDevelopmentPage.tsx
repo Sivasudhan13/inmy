@@ -273,7 +273,7 @@ export const MobileAppDevelopmentPage: React.FC = () => {
             <span className="text-[#D6D6DA]">·</span>
             <Link to="/services/web-development" className="text-[#9C2FF1] hover:underline">Web Development</Link>
             <span className="text-[#D6D6DA]">·</span>
-            <Link to="/our-work" className="text-[#9C2FF1] hover:underline">Our Portfolio</Link>
+            <Link to="/projects" className="text-[#9C2FF1] hover:underline">Our Portfolio</Link>
           </div>
         </div>
       </section>

@@ -4,7 +4,7 @@
     "url": "https://inmy-frontend-wcbw.vercel.app",
     "phone": "+91 81443 37544",
     "whatsapp": "https://wa.me/918144337544",
-    "email": "sivasudhanesakkidurai@gmail.com",
+    "email": "sivasudhanofficial@gmail.com",
     "address": "Sugavanam Garden, Vavipalayam, Kalipalayam, Tiruppur, Tamil Nadu 641666, India",
     "ogImage": "/founder-sivasuthan.jpg",
     "ogImageAlt": "Sivasudhan E — founder of INMY Solutions, Tiruppur, Tamil Nadu"
@@ -33,7 +33,7 @@
       ],
       "links": [
         { "label": "Our services", "href": "/services" },
-        { "label": "Our work", "href": "/our-work" },
+        { "label": "Our work", "href": "/projects" },
         { "label": "INMY Academy", "href": "/academy" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
@@ -57,8 +57,8 @@
       "links": [
         { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
         { "label": "Web Development", "href": "/services/web-development" },
-        { "label": "Custom Software Development", "href": "/services/software-development" },
-        { "label": "AI Solutions", "href": "/services/ai-solutions" },
+        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
+        { "label": "AI Solutions", "href": "/services/ai-development" },
         { "label": "React Native Development", "href": "/services/react-native-development" },
         { "label": "SaaS Development", "href": "/services/saas-development" },
         { "label": "API Integration", "href": "/services/api-integration" },
@@ -166,12 +166,12 @@
         "Deployment, hosting setup and ongoing maintenance."
       ],
       "links": [
-        { "label": "Custom Software Development", "href": "/services/software-development" },
+        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
         { "label": "E-commerce Development", "href": "/services/ecommerce-development" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
     },
-    "/services/software-development": {
+    "/services/custom-software-development": {
       "title": "Custom Software Development Company — Tamil Nadu, India | INMY Solutions",
       "description": "INMY Solutions delivers custom software for startups and businesses in Tamil Nadu. SaaS platforms, business management software, and enterprise solutions.",
       "priority": "0.9",
@@ -208,7 +208,7 @@
         "Iteration support as your product and user base evolve."
       ],
       "links": [
-        { "label": "Custom Software Development", "href": "/services/software-development" },
+        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
         { "label": "API Integration", "href": "/services/api-integration" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
@@ -234,7 +234,7 @@
         { "label": "Contact INMY", "href": "/contact" }
       ]
     },
-    "/services/ai-solutions": {
+    "/services/ai-development": {
       "title": "AI Development Company in Tamil Nadu | Artificial Intelligence Solutions — INMY",
       "description": "INMY Solutions builds AI-powered applications, intelligent chatbots, machine learning systems, and AI automation for businesses in Tamil Nadu and India.",
       "priority": "0.9",
@@ -271,8 +271,8 @@
         "Integration with the software and spreadsheets you already use."
       ],
       "links": [
-        { "label": "Custom Software Development", "href": "/services/software-development" },
-        { "label": "AI Solutions", "href": "/services/ai-solutions" },
+        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
+        { "label": "AI Solutions", "href": "/services/ai-development" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
     },
@@ -316,7 +316,7 @@
       "links": [
         { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
         { "label": "Business Automation", "href": "/services/business-automation" },
-        { "label": "Custom Software Development", "href": "/services/software-development" },
+        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
     },
@@ -442,7 +442,7 @@
     },
     "/contact": {
       "title": "Contact INMY Solutions | +91 81443 37544 — Tiruppur, Tamil Nadu, India",
-      "description": "Contact INMY Solutions for mobile app development, web development, AI R&D, or INMY Academy partnerships. Call +91 81443 37544 or email sivasudhanesakkidurai@gmail.com.",
+      "description": "Contact INMY Solutions for mobile app development, web development, AI R&D, or INMY Academy partnerships. Call +91 81443 37544 or email sivasudhanofficial@gmail.com.",
       "priority": "0.88",
       "changefreq": "monthly",
       "schema": "contact",
@@ -472,7 +472,7 @@
       ],
       "links": [
         { "label": "Our services", "href": "/services" },
-        { "label": "Our work", "href": "/our-work" },
+        { "label": "Our work", "href": "/projects" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
     },
@@ -491,12 +491,12 @@
         "Exploratory neuroscience and brain-computer interface concepts."
       ],
       "links": [
-        { "label": "AI Solutions services", "href": "/services/ai-solutions" },
+        { "label": "AI Solutions services", "href": "/services/ai-development" },
         { "label": "About INMY", "href": "/about" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
     },
-    "/our-work": {
+    "/projects": {
       "title": "INMY Portfolio | Mobile Apps, AI & Web Projects — Tamil Nadu",
       "description": "Explore INMY Solutions portfolio — mobile ecosystems, AI assistants, digital platforms, and custom software projects built for clients across Tamil Nadu and India.",
       "priority": "0.82",
@@ -512,6 +512,113 @@
       "links": [
         { "label": "Our services", "href": "/services" },
         { "label": "Industries we build for", "href": "/industries" },
+        { "label": "Contact INMY", "href": "/contact" }
+      ]
+    },
+    "/services/digital-transformation": {
+      "title": "Digital Transformation Services — Tamil Nadu & India | INMY Solutions",
+      "description": "INMY Solutions moves business operations online step by step — process mapping, structured data systems, staff-facing tools and reporting, without big-bang rewrites.",
+      "priority": "0.85",
+      "changefreq": "monthly",
+      "schema": "service",
+      "h1": "Digital Transformation Services",
+      "lead": "INMY helps businesses move from paper, spreadsheets and ad-hoc tools to organised digital operations — one workflow at a time, with staff actually using each system before the next one arrives.",
+      "bullets": [
+        "Current-state process mapping before anything is built.",
+        "Incremental digitisation of the highest-friction workflows first.",
+        "Spreadsheet data moved into structured, validated systems.",
+        "Staff-facing tools designed for real daily use.",
+        "Automated reporting that replaces manual compilation.",
+        "Pilot phases and training before every rollout."
+      ],
+      "links": [
+        { "label": "Business Automation", "href": "/services/business-automation" },
+        { "label": "Business App Development", "href": "/services/business-app-development" },
+        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
+        { "label": "Contact INMY", "href": "/contact" }
+      ]
+    },
+    "/services/startup-development": {
+      "title": "Startup Technology Development — MVPs & Product Iteration | INMY Solutions",
+      "description": "INMY Solutions is a startup engineering partner — MVP scoping, mobile and web builds, backend APIs and iteration support after launch. You own the code from day one.",
+      "priority": "0.85",
+      "changefreq": "monthly",
+      "schema": "service",
+      "h1": "Startup Technology Development",
+      "lead": "INMY works with founders as a single engineering partner — from the first working prototype to the product early customers use, and through the iterations that follow launch.",
+      "bullets": [
+        "MVP scoping around one core workflow.",
+        "Mobile, web and full-stack builds.",
+        "Auth, payments and notifications integrated early.",
+        "Analytics instrumented from day one.",
+        "Repositories and code owned by you from the start.",
+        "Iteration and maintenance support after launch."
+      ],
+      "links": [
+        { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
+        { "label": "SaaS Development", "href": "/services/saas-development" },
+        { "label": "React Native Development", "href": "/services/react-native-development" },
+        { "label": "Contact INMY", "href": "/contact" }
+      ]
+    },
+    "/projects": {
+      "title": "INMY Projects | Mobile Apps, AI, Web Platforms & Custom Software",
+      "description": "Engineering profiles of systems built by INMY Solutions — mobile application platforms, commerce and booking systems, AI applications, internal business tools and applied R&D.",
+      "priority": "0.82",
+      "changefreq": "monthly",
+      "schema": "page",
+      "h1": "Projects by INMY Solutions",
+      "lead": "Engineering profiles of the systems INMY builds — mobile application platforms, commerce and booking systems, hyperlocal service networks, AI-powered applications, internal business software and applied research. Client identities stay confidential unless a client agrees to be named.",
+      "bullets": [
+        "Mobile application platforms for Android and iOS.",
+        "E-commerce and multi-vendor marketplace systems.",
+        "Digital booking and scheduling platforms.",
+        "Hyperlocal service discovery and dispatch systems.",
+        "AI-powered applications and applied research."
+      ],
+      "links": [
+        { "label": "Case studies", "href": "/case-studies" },
+        { "label": "Our services", "href": "/services" },
+        { "label": "Contact INMY", "href": "/contact" }
+      ]
+    },
+    "/case-studies": {
+      "title": "INMY Case Studies | Engineering Profiles by Category",
+      "description": "How INMY engineers systems — category-level case studies covering mobile platforms, commerce, booking, hyperlocal services, AI applications and internal business software.",
+      "priority": "0.8",
+      "changefreq": "monthly",
+      "schema": "page",
+      "h1": "Case Studies — How INMY Engineers Systems",
+      "lead": "Category-level engineering profiles describing the problem shape, the approach and the capabilities delivered. No invented client metrics: where clients have not agreed to be named, we publish the engineering, not the identity.",
+      "bullets": [
+        "Each profile covers the work involved and the capability delivered.",
+        "Confidentiality notes state exactly what is and is not disclosed.",
+        "Related services are linked from every profile."
+      ],
+      "links": [
+        { "label": "All projects", "href": "/projects" },
+        { "label": "Our services", "href": "/services" },
+        { "label": "Contact INMY", "href": "/contact" }
+      ]
+    },
+    "/blog": {
+      "title": "INMY Blog | Applied AI, Mobile & Web Development, Business Automation",
+      "description": "Practical articles from the INMY engineering team on applied AI, mobile and web development, business automation and working with software companies.",
+      "priority": "0.85",
+      "changefreq": "weekly",
+      "schema": "page",
+      "h1": "INMY Blog — Engineering Notes for Growing Businesses",
+      "lead": "Practical writing from the team that builds the systems: applied AI, mobile and web development, business automation and how to work well with a software company.",
+      "bullets": [
+        "How AI is transforming small businesses — where it helps and where it does not.",
+        "How to build a mobile app for your startup.",
+        "React Native versus native app development.",
+        "How business automation saves time.",
+        "How to choose a software development company."
+      ],
+      "links": [
+        { "label": "Our services", "href": "/services" },
+        { "label": "Projects", "href": "/projects" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
     },
@@ -532,7 +639,7 @@
       ],
       "links": [
         { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Custom Software Development", "href": "/services/software-development" },
+        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
         { "label": "Business Automation", "href": "/services/business-automation" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
@@ -555,7 +662,7 @@
       "links": [
         { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
         { "label": "Web Development", "href": "/services/web-development" },
-        { "label": "AI Solutions", "href": "/services/ai-solutions" },
+        { "label": "AI Solutions", "href": "/services/ai-development" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
     },
@@ -576,7 +683,7 @@
       ],
       "links": [
         { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
-        { "label": "Custom Software Development", "href": "/services/software-development" },
+        { "label": "Custom Software Development", "href": "/services/custom-software-development" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
     },
@@ -598,7 +705,77 @@
       "links": [
         { "label": "Mobile App Development", "href": "/services/mobile-app-development" },
         { "label": "SaaS Development", "href": "/services/saas-development" },
-        { "label": "AI Solutions", "href": "/services/ai-solutions" },
+        { "label": "AI Solutions", "href": "/services/ai-development" },
+        { "label": "Contact INMY", "href": "/contact" }
+      ]
+    },
+    "/locations/tamil-nadu": {
+      "title": "Software & App Development Company Serving Tamil Nadu | INMY Solutions",
+      "description": "INMY Solutions is a Tamil Nadu technology company (UDYAM-TN-28-0239662) building mobile apps, web platforms, custom software and AI systems for businesses across the state.",
+      "priority": "0.8",
+      "changefreq": "monthly",
+      "schema": "location",
+      "city": "Tamil Nadu",
+      "h1": "Software & App Development Company Serving Tamil Nadu",
+      "lead": "INMY Solutions is a Tamil Nadu technology company (Udyam Registration UDYAM-TN-28-0239662) based in Tiruppur, building mobile apps, web platforms, custom software and AI systems for businesses across the state — textiles, manufacturing, retail, healthcare, education, logistics and startups alike.",
+      "bullets": [
+        "Registered Tamil Nadu MSME — Udyam UDYAM-TN-28-0239662.",
+        "Operational software for textile, manufacturing and trading businesses.",
+        "Customer-facing apps and websites for retail and services.",
+        "Platforms for educational institutions and clinics.",
+        "English and Tamil working communication.",
+        "In-person collaboration available in the western region; statewide delivery remote-first."
+      ],
+      "links": [
+        { "label": "Tiruppur", "href": "/locations/tiruppur" },
+        { "label": "Coimbatore", "href": "/locations/coimbatore" },
+        { "label": "Chennai", "href": "/locations/chennai" },
+        { "label": "All services", "href": "/services" }
+      ]
+    },
+    "/locations/bangalore": {
+      "title": "App & Software Development for Bangalore Startups | INMY Solutions",
+      "description": "INMY Solutions serves Bangalore startups and businesses with MVP development, SaaS builds, web platforms and AI integration — delivered remotely by a Tamil Nadu engineering team.",
+      "priority": "0.78",
+      "changefreq": "monthly",
+      "schema": "location",
+      "city": "Bangalore",
+      "h1": "App & Software Development Services for Bangalore Businesses",
+      "lead": "INMY serves Bangalore startups and businesses remotely — MVP development, SaaS products, web platforms and AI integration from a Tamil Nadu-based engineering team. We are explicit about this: no Bangalore office, direct engineer access, code you own from day one.",
+      "bullets": [
+        "Startup MVP builds scoped around one core workflow.",
+        "Multi-tenant SaaS products with subscription billing.",
+        "Backend APIs, payment gateways and integrations.",
+        "Applied AI features integrated into your product.",
+        "Remote delivery with shared repositories and weekly working builds."
+      ],
+      "links": [
+        { "label": "Startup Development", "href": "/services/startup-development" },
+        { "label": "SaaS Development", "href": "/services/saas-development" },
+        { "label": "Projects", "href": "/projects" },
+        { "label": "Contact INMY", "href": "/contact" }
+      ]
+    },
+    "/locations/india": {
+      "title": "App & Software Development Company for Businesses Across India | INMY Solutions",
+      "description": "INMY Solutions builds mobile apps, web platforms, custom software, SaaS products and AI systems for businesses across India — remote delivery, milestone pricing, code you own.",
+      "priority": "0.8",
+      "changefreq": "monthly",
+      "schema": "location",
+      "city": "India",
+      "h1": "App & Software Development Company for Businesses Across India",
+      "lead": "INMY Solutions is a registered MSME (Udyam Registration UDYAM-TN-28-0239662) based in Tiruppur, Tamil Nadu, delivering mobile apps, web platforms, custom software, SaaS products and AI systems to businesses across India — remotely, with direct engineer access and milestone-based pricing.",
+      "bullets": [
+        "Operational business apps for SMEs across sectors.",
+        "Startup MVPs with iteration support after launch.",
+        "E-commerce websites and shopping applications.",
+        "Custom software, SaaS platforms and API integrations.",
+        "Applied AI features and business workflow automation."
+      ],
+      "links": [
+        { "label": "All services", "href": "/services" },
+        { "label": "Projects", "href": "/projects" },
+        { "label": "INMY Blog", "href": "/blog" },
         { "label": "Contact INMY", "href": "/contact" }
       ]
     }

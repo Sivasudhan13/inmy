@@ -101,16 +101,29 @@ export const TECHNOLOGY_SERVICES: ServiceItem[] = [
     ],
   },
   {
-    id: 'technology-research-prototyping',
-    number: '08',
-    title: 'Technology Research & Prototyping',
-    summary: 'Exploring emerging technologies and building experimental solutions.',
+    id: 'digital-transformation-services',
+    number: '09',
+    title: 'Digital Transformation',
+    summary: 'Moving business operations online, one workflow at a time.',
     details:
-      'Rapid technical feasibility studies and functional prototypes to evaluate new architectures, computer vision concepts, and experimental product ideas before full-scale engineering.',
+      'We digitise operations incrementally — mapping the current process, moving spreadsheet data into structured systems, building staff-facing tools that survive daily use, and automating the reports people compile by hand.',
     deliverables: [
-      'Technical Feasibility Studies',
-      'Proof-of-Concept Prototypes',
-      'Emerging Tech Exploration',
+      'Process Mapping',
+      'Structured Data Systems',
+      'Incremental Rollouts',
+    ],
+  },
+  {
+    id: 'startup-development',
+    number: '10',
+    title: 'Startup Technology Development',
+    summary: 'MVP engineering and iteration support for startup founders.',
+    details:
+      'Scoped MVPs around one core workflow, mobile and web builds with backend APIs built to stay reusable, analytics from day one, and steady post-launch iteration — with code and repositories owned by the founder from the start.',
+    deliverables: [
+      'MVP Builds',
+      'Product Iteration',
+      'Founder-Owned Code',
     ],
   },
 ];

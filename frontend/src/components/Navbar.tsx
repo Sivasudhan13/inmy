@@ -20,7 +20,7 @@ export const Navbar: React.FC = () => {
   const isServicesPage = location.pathname === '/services';
   const isIndustriesPage = location.pathname === '/industries';
   const isInnovationPage = location.pathname === '/innovation';
-  const isOurWorkPage = location.pathname === '/our-work';
+  const isOurWorkPage = location.pathname === '/projects';
   const isAcademyPage = location.pathname === '/academy';
   const isCareersPage = location.pathname === '/careers';
   const isContactPage = location.pathname === '/contact';
@@ -77,7 +77,7 @@ export const Navbar: React.FC = () => {
     }
 
     if (id === 'our-work') {
-      navigate('/our-work');
+      navigate('/projects');
       return;
     }
 

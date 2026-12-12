@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
       return;
     }
     if (id === 'our-work') {
-      navigate('/our-work');
+      navigate('/projects');
       return;
     }
     if (id === 'careers') {
@@ -54,9 +54,14 @@ export const Footer: React.FC = () => {
   const serviceLinks = [
     { label: 'Mobile App Development', href: '/services/mobile-app-development' },
     { label: 'Web Development', href: '/services/web-development' },
-    { label: 'AI Solutions', href: '/services/ai-solutions' },
-    { label: 'Software Development', href: '/services/software-development' },
+    { label: 'AI Development', href: '/services/ai-development' },
+    { label: 'Custom Software Development', href: '/services/custom-software-development' },
     { label: 'Business Automation', href: '/services/business-automation' },
+    { label: 'Digital Transformation', href: '/services/digital-transformation' },
+    { label: 'Startup Development', href: '/services/startup-development' },
+    { label: 'Projects', href: '/projects' },
+    { label: 'Case Studies', href: '/case-studies' },
+    { label: 'Blog', href: '/blog' },
   ];
 
   const innovationLinks = [

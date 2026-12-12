@@ -2,6 +2,8 @@ import React, { useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 import { fetchSeoConfig, trackPageVisit } from '../utils/api';
 import routeManifest from '../../seo/route-manifest.json';
+import blogData from '../../seo/blog-posts.json';
+import portfolioData from '../../seo/portfolio-categories.json';
 // ─── Route metadata ────────────────────────────────────────────────────────────
 // Single source of truth: frontend/seo/route-manifest.json.
 // The same manifest drives the build-time prerender step (scripts/prerender.mjs),
@@ -15,9 +17,26 @@ interface RouteMeta {
   description: string;
 }
 const MANIFEST_ROUTES = routeManifest.routes as Record<string, RouteMeta>;
-const SITE_URL: string = routeManifest.site.url;
+const SITE_URL: string =
+  ((import.meta as unknown as { env: Record<string, string | undefined> }).env
+    ?.VITE_SITE_URL || routeManifest.site.url);
 const OG_IMAGE_PATH = '/founder-sivasuthan.jpg';
 const NOINDEX_PATHS = new Set(['/city']);
+const BLOG_POSTS = blogData.posts as {
+  slug: string;
+  title: string;
+  description: string;
+  category: string;
+  publishedAt: string;
+}[];
+const PORTFOLIO_CATEGORIES = portfolioData.categories as {
+  id: string;
+  category: string;
+  description: string;
+}[];
+const blogPostAt = (slug: string) => BLOG_POSTS.find((p) => p.slug === slug);
+const portfolioCategoryAt = (id: string) =>
+  PORTFOLIO_CATEGORIES.find((c) => c.id === id);
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.querySelector(`meta[${attr}="${key}"]`) as HTMLMetaElement | null;
@@ -60,13 +79,21 @@ const BREADCRUMB_LABELS: Record<string, string> = {
   '/services/ios-app-development': 'iOS App Development',
   '/services/react-native-development': 'React Native Development',
   '/services/web-development': 'Web Development',
-  '/services/software-development': 'Custom Software Development',
+  '/services/custom-software-development': 'Custom Software Development',
   '/services/saas-development': 'SaaS Development',
   '/services/api-integration': 'API Integration',
-  '/services/ai-solutions': 'AI Solutions',
+  '/services/ai-development': 'AI Solutions',
   '/services/business-automation': 'Business Automation',
   '/services/ecommerce-development': 'E-commerce Development',
   '/services/business-app-development': 'Business App Development',
+  '/services/digital-transformation': 'Digital Transformation',
+  '/services/startup-development': 'Startup Development',
+  '/projects': 'Projects',
+  '/case-studies': 'Case Studies',
+  '/blog': 'Blog',
+  '/locations/tamil-nadu': 'Tamil Nadu',
+  '/locations/bangalore': 'Bangalore',
+  '/locations/india': 'India',
   '/academy': 'INMY Academy',
   '/academy/mern-stack': 'MERN Stack Training',
   '/academy/full-stack': 'Full Stack Training',
@@ -74,7 +101,6 @@ const BREADCRUMB_LABELS: Record<string, string> = {
   '/career-support': 'Career Support',
   '/innovation': 'Innovation & R&D',
   '/industries': 'Industries',
-  '/our-work': 'Our Work',
   '/about': 'About INMY',
   '/careers': 'Careers',
   '/contact': 'Contact',
@@ -145,7 +171,7 @@ function buildRouteJsonLd(path: string, siteUrl: string) {
         description:
           'Modern responsive websites and web applications using React, Node.js, and MERN stack for businesses in Tamil Nadu.',
       },
-      '/services/software-development': {
+      '/services/custom-software-development': {
         name: 'Custom Software Development',
         description:
           'Custom software solutions, SaaS platforms, and business management systems for startups and enterprises in Tamil Nadu.',
@@ -160,7 +186,7 @@ function buildRouteJsonLd(path: string, siteUrl: string) {
         description:
           'REST and GraphQL API development plus third-party integrations — payment gateways, CRMs and delivery platforms — for businesses in India.',
       },
-      '/services/ai-solutions': {
+      '/services/ai-development': {
         name: 'AI & Machine Learning Solutions',
         description:
           'AI-powered applications, intelligent chatbots, machine learning integration, and AI automation for businesses across India.',
@@ -179,6 +205,16 @@ function buildRouteJsonLd(path: string, siteUrl: string) {
         name: 'Business App Development',
         description:
           'Operational business applications — billing, field tracking, inventory, approvals and customer portals — for businesses across Tamil Nadu and India.',
+      },
+      '/services/digital-transformation': {
+        name: 'Digital Transformation Services',
+        description:
+          'Incremental digitisation of business operations — process mapping, structured data systems, staff-facing tools and reporting — for businesses across Tamil Nadu and India.',
+      },
+      '/services/startup-development': {
+        name: 'Startup Technology Development',
+        description:
+          'MVP scoping, mobile and web builds, backend APIs and iteration support for startup founders across India.',
       },
     };
     const svc = serviceMap[path] || serviceMap['/services'];
@@ -308,9 +344,41 @@ function buildRouteJsonLd(path: string, siteUrl: string) {
       url: `${base}/contact`,
       name: 'Contact INMY Solutions',
       description:
-        'Contact INMY Solutions for mobile app development, web development, AI solutions, or INMY Academy partnerships. Phone: +91 81443 37544. Email: sivasudhanesakkidurai@gmail.com.',
+        'Contact INMY Solutions for mobile app development, web development, AI solutions, or INMY Academy partnerships. Phone: +91 81443 37544. Email: sivasudhanofficial@gmail.com.',
       mainEntity: { '@id': `${base}/#organization` },
     });
+  }
+  // ── Blog article pages ─────────────────────────────────────────────────
+  if (path.startsWith('/blog/')) {
+    const post = blogPostAt(path.split('/').pop() || '');
+    if (post) {
+      graph.push({
+        '@type': 'Article',
+        '@id': `${base}${path}#article`,
+        headline: post.title,
+        description: post.description,
+        datePublished: post.publishedAt,
+        author: { '@type': 'Person', name: blogData.author?.name || 'Sivasudhan E' },
+        publisher: { '@id': `${base}/#organization` },
+        mainEntityOfPage: `${base}${path}`,
+        articleSection: post.category,
+        inLanguage: 'en',
+      });
+    }
+  }
+  // ── Project detail pages ───────────────────────────────────────────────
+  if (path.startsWith('/projects/')) {
+    const category = portfolioCategoryAt(path.split('/').pop() || '');
+    if (category) {
+      graph.push({
+        '@type': 'CreativeWork',
+        '@id': `${base}${path}#work`,
+        name: category.category,
+        description: category.description,
+        creator: { '@id': `${base}/#organization` },
+        url: `${base}${path}`,
+      });
+    }
   }
   return { '@context': 'https://schema.org', '@graph': graph };
 }
@@ -336,7 +404,31 @@ export const SeoManager: React.FC = () => {
     const path = location.pathname.replace(/\/+$/, '') || '/';
     const remoteRoutes = remoteRoutesRef.current;
     const siteBase = (remoteSiteUrlRef.current || SITE_URL).replace(/\/+$/, '');
+    // Dynamic content routes resolve metadata from the content source itself,
+    // so blog articles and project pages never fall back to homepage metadata.
+    const dynamicMeta = (() => {
+      if (path.startsWith('/blog/')) {
+        const post = blogPostAt(path.split('/').pop() || '');
+        if (post) {
+          return { title: `${post.title} | INMY Blog`, description: post.description };
+        }
+      }
+      if (path.startsWith('/projects/')) {
+        const category = portfolioCategoryAt(path.split('/').pop() || '');
+        if (category) {
+          return {
+            title: `${category.category} — Engineering Profile | INMY Solutions`,
+            description: category.description,
+          };
+        }
+      }
+      if (path === '/blog' || path === '/projects' || path === '/case-studies') {
+        return MANIFEST_ROUTES[path];
+      }
+      return undefined;
+    })();
     const meta =
+      dynamicMeta ||
       (remoteRoutes && remoteRoutes[path]) ||
       MANIFEST_ROUTES[path] ||
       MANIFEST_ROUTES['/'];

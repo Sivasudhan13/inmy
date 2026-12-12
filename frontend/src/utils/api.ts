@@ -45,6 +45,31 @@ export interface SeoConfig {
 
 const TOKEN_KEY = 'inmy_admin_token';
 const API_BASE = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+const LEAD_EVENT_TYPES = [
+  'phone_cta',
+  'email_cta',
+  'whatsapp_cta',
+  'service_enquiry',
+  'contact_form_submitted',
+  'contact_form_failed',
+  'project_enquiry',
+  'blog_share',
+] as const;
+export type LeadEventType = (typeof LEAD_EVENT_TYPES)[number];
+export async function trackLeadEvent(type: string, detail = ''): Promise<void> {
+  if (!LEAD_EVENT_TYPES.includes(type as (typeof LEAD_EVENT_TYPES)[number])) {
+    return;
+  }
+  try {
+    await fetch(`${API_BASE}/api/analytics/lead`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ type, detail, page: window.location.pathname }),
+    });
+  } catch {
+    // Conversion logging is best-effort by design.
+  }
+}
 
 export function getAdminToken(): string | null {
   return localStorage.getItem(TOKEN_KEY);

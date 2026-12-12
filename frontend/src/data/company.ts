@@ -14,7 +14,7 @@ export interface NavItem {
 
 export const COMPANY_INFO = {
   name: 'INMY',
-  tagline: "Imagine Beyond. Build What's Next.",
+  tagline: 'Technology That Moves Ideas Forward.',
   founder: {
     name: 'Sivasudhan E',
     designation: 'Founder, INMY',

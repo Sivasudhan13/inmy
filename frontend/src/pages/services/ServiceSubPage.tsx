@@ -13,6 +13,7 @@ import {
   Globe,
   Mail,
   MessageSquare,
+  Rocket,
   ShoppingBag,
   Smartphone,
   Sparkles,
@@ -71,7 +72,7 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
       { label: 'Mobile App Development', to: '/services/mobile-app-development' },
       { label: 'iOS App Development', to: '/services/ios-app-development' },
       { label: 'Web Development', to: '/services/web-development' },
-      { label: 'Our Portfolio', to: '/our-work' },
+      { label: 'Our Portfolio', to: '/projects' },
     ],
   },
 
@@ -110,7 +111,7 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
       { label: 'Mobile App Development', to: '/services/mobile-app-development' },
       { label: 'Android App Development', to: '/services/android-app-development' },
       { label: 'Web Development', to: '/services/web-development' },
-      { label: 'Our Portfolio', to: '/our-work' },
+      { label: 'Our Portfolio', to: '/projects' },
     ],
   },
 
@@ -147,14 +148,14 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
     ],
     relatedLinks: [
       { label: 'Mobile App Development', to: '/services/mobile-app-development' },
-      { label: 'Software Development', to: '/services/software-development' },
+      { label: 'Software Development', to: '/services/custom-software-development' },
       { label: 'E-commerce Development', to: '/services/ecommerce-development' },
-      { label: 'Our Portfolio', to: '/our-work' },
+      { label: 'Our Portfolio', to: '/projects' },
     ],
   },
 
-  'software-development': {
-    slug: 'software-development',
+  'custom-software-development': {
+    slug: 'custom-software-development',
     icon: Code2,
     label: 'Software Development',
     h1: 'Custom Software Development Company',
@@ -186,14 +187,14 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
     ],
     relatedLinks: [
       { label: 'Web Development', to: '/services/web-development' },
-      { label: 'AI Solutions', to: '/services/ai-solutions' },
+      { label: 'AI Solutions', to: '/services/ai-development' },
       { label: 'Business Automation', to: '/services/business-automation' },
-      { label: 'Our Portfolio', to: '/our-work' },
+      { label: 'Our Portfolio', to: '/projects' },
     ],
   },
 
-  'ai-solutions': {
-    slug: 'ai-solutions',
+  'ai-development': {
+    slug: 'ai-development',
     icon: Sparkles,
     label: 'AI Solutions',
     h1: 'AI Development Company',
@@ -226,8 +227,8 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
     relatedLinks: [
       { label: 'Innovation & R&D', to: '/innovation' },
       { label: 'Business Automation', to: '/services/business-automation' },
-      { label: 'Software Development', to: '/services/software-development' },
-      { label: 'Our Portfolio', to: '/our-work' },
+      { label: 'Software Development', to: '/services/custom-software-development' },
+      { label: 'Our Portfolio', to: '/projects' },
     ],
   },
 
@@ -263,8 +264,8 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
       { q: 'Will automation require our staff to learn new tools?', a: 'We design automation tools with simplicity in mind. We also provide training and documentation to make adoption straightforward.' },
     ],
     relatedLinks: [
-      { label: 'AI Solutions', to: '/services/ai-solutions' },
-      { label: 'Software Development', to: '/services/software-development' },
+      { label: 'AI Solutions', to: '/services/ai-development' },
+      { label: 'Software Development', to: '/services/custom-software-development' },
       { label: 'Web Development', to: '/services/web-development' },
       { label: 'Contact Us', to: '/contact' },
     ],
@@ -304,8 +305,8 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
     relatedLinks: [
       { label: 'Web Development', to: '/services/web-development' },
       { label: 'Mobile App Development', to: '/services/mobile-app-development' },
-      { label: 'Software Development', to: '/services/software-development' },
-      { label: 'Our Portfolio', to: '/our-work' },
+      { label: 'Software Development', to: '/services/custom-software-development' },
+      { label: 'Our Portfolio', to: '/projects' },
     ],
   },
 
@@ -346,7 +347,7 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
       { label: 'Mobile App Development', to: '/services/mobile-app-development' },
       { label: 'Android App Development', to: '/services/android-app-development' },
       { label: 'iOS App Development', to: '/services/ios-app-development' },
-      { label: 'Our Portfolio', to: '/our-work' },
+      { label: 'Our Portfolio', to: '/projects' },
     ],
   },
 
@@ -384,10 +385,10 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
       { q: 'Can you add an API to my existing website or software?', a: 'Yes. We can build an API layer on top of your existing software to enable integration with other systems, mobile apps, or partner platforms.' },
     ],
     relatedLinks: [
-      { label: 'Software Development', to: '/services/software-development' },
+      { label: 'Software Development', to: '/services/custom-software-development' },
       { label: 'Web Development', to: '/services/web-development' },
       { label: 'Mobile App Development', to: '/services/mobile-app-development' },
-      { label: 'AI Solutions', to: '/services/ai-solutions' },
+      { label: 'AI Solutions', to: '/services/ai-development' },
     ],
   },
 
@@ -425,10 +426,10 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
       { q: 'Can you rebuild our existing software as a SaaS product?', a: 'Yes. We help businesses migrate existing desktop or server-based software to a cloud-based SaaS model accessible via a web browser.' },
     ],
     relatedLinks: [
-      { label: 'Software Development', to: '/services/software-development' },
+      { label: 'Software Development', to: '/services/custom-software-development' },
       { label: 'Web Development', to: '/services/web-development' },
       { label: 'API Integration', to: '/services/api-integration' },
-      { label: 'AI Solutions', to: '/services/ai-solutions' },
+      { label: 'AI Solutions', to: '/services/ai-development' },
     ],
   },
   'business-app-development': {
@@ -467,7 +468,83 @@ const SERVICE_CONFIGS: Record<string, ServiceConfig> = {
     relatedLinks: [
       { label: 'Mobile App Development', to: '/services/mobile-app-development' },
       { label: 'Business Automation', to: '/services/business-automation' },
-      { label: 'Custom Software Development', to: '/services/software-development' },
+      { label: 'Custom Software Development', to: '/services/custom-software-development' },
+      { label: 'Contact INMY', to: '/contact' },
+    ],
+  },
+  'digital-transformation': {
+    slug: 'digital-transformation',
+    icon: Globe,
+    label: 'Digital Transformation',
+    h1: 'Digital Transformation Services',
+    h1Sub: 'Tamil Nadu & India — Move Operations Online, Step by Step',
+    intro:
+      'INMY helps businesses move from paper, spreadsheets and ad-hoc tools to organised digital operations. We work incrementally: map the current process, digitise the highest-friction step first, keep staff using the new system, then extend. No rewrites of the whole business at once.',
+    features: [
+      'Process mapping before any build',
+      'Incremental digitisation, one workflow at a time',
+      'Data moved from spreadsheets into structured systems',
+      'Staff-facing tools that survive real daily use',
+      'Reporting that replaces manual compilation',
+      'Integration with tools you already use',
+      'Training and pilot-phase support',
+      'Rollout plans that do not stop the business',
+    ],
+    process: [
+      { step: '01', title: 'Current-state map', desc: 'Document how work happens today — every step, tool and handoff — before changing anything.' },
+      { step: '02', title: 'Priority workflow', desc: 'Choose the process with the highest friction or cost, and digitise that first.' },
+      { step: '03', title: 'Build & pilot', desc: 'Build the tool, run it with a small group of staff, and fix the friction they report.' },
+      { step: '04', title: 'Rollout', desc: 'Extend to the full team with training and a fallback path during transition.' },
+      { step: '05', title: 'Next workflow', desc: 'Repeat for the next process, using the data and habits already established.' },
+    ],
+    faqs: [
+      { q: 'Do we have to replace everything at once?', a: 'No. Big-bang replacements fail often. We digitise one workflow at a time so your operations keep running and staff adjust gradually.' },
+      { q: 'We keep everything in Excel. Is that a problem?', a: 'It is a common starting point. We move the data into a structured system with validation and reporting, and keep exports available so nothing feels locked in.' },
+      { q: 'Will our staff be able to use the new systems?', a: 'We design for daily use simplicity and run a pilot phase with a small group before full rollout, incorporating their feedback.' },
+      { q: 'How long does a transformation take?', a: 'It depends on the number of processes. A first workflow is typically weeks; a broader programme proceeds in the same increments, reviewed at every step.' },
+    ],
+    relatedLinks: [
+      { label: 'Business Automation', to: '/services/business-automation' },
+      { label: 'Business App Development', to: '/services/business-app-development' },
+      { label: 'Custom Software Development', to: '/services/custom-software-development' },
+      { label: 'Contact INMY', to: '/contact' },
+    ],
+  },
+  'startup-development': {
+    slug: 'startup-development',
+    icon: Rocket,
+    label: 'Startup Development',
+    h1: 'Startup Technology Development',
+    h1Sub: 'India — Build, Ship and Iterate with One Engineering Partner',
+    intro:
+      'INMY works with startup founders as a single engineering partner — from first working prototype to the product early customers actually use. We scope ruthlessly, ship the core workflow first, and keep the architecture boring enough to extend quickly as the product finds its market.',
+    features: [
+      'MVP scoping around one core workflow',
+      'Mobile, web or full-stack builds',
+      'Backend APIs designed to stay reusable',
+      'Auth, payments and notifications integrated early',
+      'Admin tools sized to the current team',
+      'Analytics instrumented from day one',
+      'Release cadence with visible progress',
+      'Iteration support after launch',
+    ],
+    process: [
+      { step: '01', title: 'Idea to scope', desc: 'Cut the idea to the one job the product does for its first users, and define what proves it works.' },
+      { step: '02', title: 'Prototype', desc: 'Build the smallest working version of the core workflow, end to end.' },
+      { step: '03', title: 'Launch', desc: 'Ship to real users with analytics, crash reporting and a feedback channel in place.' },
+      { step: '04', title: 'Measure', desc: 'Review activation, completion and retention — and only then decide what to build next.' },
+      { step: '05', title: 'Iterate', desc: 'Extend in small releases, keeping the codebase maintainable as features grow.' },
+    ],
+    faqs: [
+      { q: 'Can you build our MVP while we validate the idea?', a: 'Yes — that is the usual engagement. We define the smallest buildable core workflow together, ship it, and iterate based on real usage.' },
+      { q: 'Do you work with non-technical founders?', a: 'Yes. We explain decisions in plain language, keep you reviewing working software regularly, and document what you need to know to run the product.' },
+      { q: 'Who owns the code?', a: 'You do, from the start. Repositories and credentials are handed over in your name, with documentation.' },
+      { q: 'What happens after launch?', a: 'We offer iteration support — small steady releases, maintenance and monitoring — or a clean handover to your own team if you hire one.' },
+    ],
+    relatedLinks: [
+      { label: 'Mobile App Development', to: '/services/mobile-app-development' },
+      { label: 'SaaS Development', to: '/services/saas-development' },
+      { label: 'Business App Development', to: '/services/business-app-development' },
       { label: 'Contact INMY', to: '/contact' },
     ],
   },

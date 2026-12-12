@@ -68,7 +68,7 @@ export const NotFoundPage: React.FC = () => {
           <div className="flex flex-wrap justify-center gap-3 text-sm">
             {[
               { label: 'Services', to: '/services' },
-              { label: 'Our Work', to: '/our-work' },
+              { label: 'Our Work', to: '/projects' },
               { label: 'Innovation', to: '/innovation' },
               { label: 'Academy', to: '/academy' },
               { label: 'About INMY', to: '/about' },
