@@ -64,7 +64,7 @@ for (const route of routeFiles) {
   if (route === '/404') continue;
   const html = readRoute(route);
   const canonical = (html.match(/<link rel="canonical" href="([^"]*)"/) || [])[1];
-  const expected = route === '/' ? `${'https://inmy-frontend-wcbw.vercel.app'}/` : `https://inmy-frontend-wcbw.vercel.app${route}`;
+  const expected = route === '/' ? `${'https://inmy.dev'}/` : `https://inmy.dev${route}`;
   if (canonical !== expected) fail(`${route}: canonical ${canonical || 'MISSING'} != ${expected}`);
   if (!/hreflang="en"/.test(html) || !/hreflang="x-default"/.test(html)) {
     fail(`${route}: missing hreflang en/x-default pair`);
@@ -84,7 +84,7 @@ const sitemap = fs.readFileSync(path.join(distDir, 'sitemap.xml'), 'utf8');
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const expectedUrls = routeFiles
   .filter((r) => r !== '/404')
-  .map((r) => (r === '/' ? 'https://inmy-frontend-wcbw.vercel.app/' : 'https://inmy-frontend-wcbw.vercel.app' + r))
+  .map((r) => (r === '/' ? 'https://inmy.dev/' : 'https://inmy.dev' + r))
   .sort();
 const actualUrls = [...locs].sort();
 if (expectedUrls.join('|') !== actualUrls.join('|')) {
@@ -102,7 +102,7 @@ ok(`sitemap with ${locs.length} URLs checked`);
 const robots = fs.readFileSync(path.join(distDir, 'robots.txt'), 'utf8');
 if (!/User-agent: \*\s*\nAllow: \//.test(robots)) fail('robots.txt: public crawl not allowed');
 if (!/Disallow: \/admin\//.test(robots) || !/Disallow: \/api\//.test(robots)) fail('robots.txt: admin/api not disallowed');
-if (!/Sitemap: https:\/\/inmy-frontend-wcbw\.vercel\.app\/sitemap\.xml/.test(robots)) fail('robots.txt: sitemap reference missing');
+if (!/Sitemap: https:\/\/inmy\.dev\/sitemap\.xml/.test(robots)) fail('robots.txt: sitemap reference missing');
 for (const bot of ['GPTBot', 'ClaudeBot', 'PerplexityBot', 'OAI-SearchBot']) {
   if (!robots.includes(bot)) fail(`robots.txt: ${bot} not explicitly allowed`);
 }

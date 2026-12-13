@@ -719,7 +719,7 @@ export const IntentMeshPage: React.FC = () => {
                 <p className="text-xs text-[#6B6870] mb-3 leading-relaxed">{loc.note}</p>
                 <div className="text-xs font-semibold text-[#0B0B0D] mb-1">Services targeted:</div>
                 <div className="text-xs text-[#6B6870] mb-3">{loc.services}</div>
-                <a href={`https://inmy-frontend-wcbw.vercel.app${loc.page}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#9C2FF1] hover:underline">
+                <a href={`https://inmy.dev${loc.page}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#9C2FF1] hover:underline">
                   <Link2 className="w-3 h-3" />
                   <span>{loc.page}</span>
                 </a>

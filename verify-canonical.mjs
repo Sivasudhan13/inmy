@@ -47,16 +47,16 @@ function fetchAndAudit(url, label) {
 }
 
 const pages = [
-  ['https://inmy-frontend-wcbw.vercel.app/', '/'],
-  ['https://inmy-frontend-wcbw.vercel.app/services/mobile-app-development', '/services/mobile-app-development'],
-  ['https://inmy-frontend-wcbw.vercel.app/services/web-development', '/services/web-development'],
-  ['https://inmy-frontend-wcbw.vercel.app/locations/tiruppur', '/locations/tiruppur'],
-  ['https://inmy-frontend-wcbw.vercel.app/locations/india', '/locations/india'],
-  ['https://inmy-frontend-wcbw.vercel.app/blog/app-development-cost-in-india', '/blog/app-development-cost-in-india'],
-  ['https://inmy-frontend-wcbw.vercel.app/services/ai-development', '/services/ai-development'],
-  ['https://inmy-frontend-wcbw.vercel.app/about', '/about'],
-  ['https://inmy-frontend-wcbw.vercel.app/contact', '/contact'],
-  ['https://inmy-frontend-wcbw.vercel.app/projects', '/projects'],
+  ['https://inmy.dev/', '/'],
+  ['https://inmy.dev/services/mobile-app-development', '/services/mobile-app-development'],
+  ['https://inmy.dev/services/web-development', '/services/web-development'],
+  ['https://inmy.dev/locations/tiruppur', '/locations/tiruppur'],
+  ['https://inmy.dev/locations/india', '/locations/india'],
+  ['https://inmy.dev/blog/app-development-cost-in-india', '/blog/app-development-cost-in-india'],
+  ['https://inmy.dev/services/ai-development', '/services/ai-development'],
+  ['https://inmy.dev/about', '/about'],
+  ['https://inmy.dev/contact', '/contact'],
+  ['https://inmy.dev/projects', '/projects'],
 ];
 
 let passed = 0;

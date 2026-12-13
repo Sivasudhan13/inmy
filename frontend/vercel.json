@@ -1,6 +1,20 @@
 {
   "redirects": [
     {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.inmy.dev" }],
+      "destination": "https://inmy.dev/$1",
+      "permanent": true,
+      "statusCode": 308
+    },
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "inmy-frontend-wcbw.vercel.app" }],
+      "destination": "https://inmy.dev/$1",
+      "permanent": true,
+      "statusCode": 308
+    },
+    {
       "source": "/our-work",
       "destination": "/projects",
       "permanent": true

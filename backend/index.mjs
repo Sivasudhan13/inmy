@@ -29,7 +29,7 @@ const FRONTEND_DIST = path.join(__dirname, '..', 'frontend', 'dist');
 const PORT = Number(process.env.PORT || 4000);
 const ADMIN_USER = process.env.ADMIN_USER || 'admin';
 const ADMIN_PASS = process.env.ADMIN_PASS || 'inmy@2026';
-const SITE_URL = process.env.SITE_URL || 'https://inmy-frontend-wcbw.vercel.app';
+const SITE_URL = process.env.SITE_URL || 'https://inmy.dev';
 const CORS_ORIGINS = (process.env.CORS_ORIGINS || '')
   .split(',')
   .map((s) => s.trim())
@@ -1143,7 +1143,7 @@ const INTENTMESH_DEFAULTS = {
     generatedBy: 'system-seed',
     tasks: [
       { id:'t001', priority:'critical', module:'Technical SEO', action:'Submit sitemap.xml in Google Search Console and request indexing for homepage', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
-      { id:'t002', priority:'critical', module:'Technical SEO', action:'Update SITE_URL in Render backend environment to https://inmy-frontend-wcbw.vercel.app', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
+      { id:'t002', priority:'critical', module:'Technical SEO', action:'Update SITE_URL in Render backend environment to https://inmy.dev', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
       { id:'t003', priority:'high', module:'Local SEO', action:'Add website link to Instagram profile (instagram.com/inmy.solutions)', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
       { id:'t004', priority:'high', module:'Local SEO', action:'Add website link to LinkedIn profile', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
       { id:'t005', priority:'high', module:'Google Business Profile', action:'Verify Google Business Profile and add website URL, services, and business hours', status:'pending', dueDate: new Date().toISOString().slice(0, 10) },
@@ -1178,7 +1178,7 @@ const INTENTMESH_DEFAULTS = {
       { id:'th011', check:'og:image meta tag present', status:'warning', detail:'og-image.png needs to be created and placed in /public/', verified:false },
       { id:'th012', check:'No duplicate page titles', status:'pass', detail:'All 26 routes have unique titles', verified:true },
       { id:'th013', check:'Internal links crawlable', status:'pass', detail:'All service, location, academy links in static fallback HTML', verified:true },
-      { id:'th014', check:'Backend SITE_URL correct', status:'warning', detail:'Must update SITE_URL in Render dashboard to Vercel URL', verified:false },
+      { id:'th014', check:'Backend SITE_URL correct', status:'warning', detail:'Must update SITE_URL in Render dashboard to https://inmy.dev', verified:false },
       { id:'th015', check:'Google Analytics 4 integration', status:'action-required', detail:'Not yet set up — add GA4 measurement ID to frontend', verified:false },
       { id:'th016', check:'hreflang en + x-default annotations', status:'pass', detail:'Injected on every route via SeoManager — verified in code', verified:true },
       { id:'th017', check:'geo meta tags (geo.region, geo.position)', status:'pass', detail:'IN-TN, 11.1085;77.3411 set on all pages', verified:true },
