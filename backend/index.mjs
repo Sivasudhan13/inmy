@@ -103,7 +103,7 @@ const DEFAULT_SEO = {
     '/contact': {
       title: 'Contact INMY Solutions | +91 81443 37544 — Tiruppur, Tamil Nadu, India',
       description:
-        'Contact INMY Solutions for mobile app development, web development, AI R&D, or INMY Academy partnerships. Call +91 81443 37544 or email sivasudhanesakkidurai@gmail.com.',
+        'Contact INMY Solutions for mobile app development, web development, AI R&D, or INMY Academy partnerships. Call +91 81443 37544 or email sivasudhanofficial@gmail.com.',
       keywords:
         'contact INMY Solutions, INMY phone number, software company contact Tiruppur, app development inquiry Tamil Nadu',
     },

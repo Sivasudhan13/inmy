@@ -17,10 +17,10 @@ const manifestPath = path.resolve(__dirname, '../seo/route-manifest.json');
 const templatePath = path.join(distDir, 'index.html');
 
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-// Custom-domain migration: set SITE_URL at build time and every canonical,
-// hreflang, sitemap URL and og:url moves with it — no hardcoded domain edits.
-const envSiteUrl = process.env.SITE_URL || process.env.INMY_SITE_URL;
-if (envSiteUrl) manifest.site.url = envSiteUrl.replace(/\/+$/, '');
+// SITE_URL is locked to manifest.site.url (https://inmy.dev) — the committed
+// single source of truth. We no longer accept env-var overrides that could
+// produce a mismatched canonical if Render/Vercel has a stale SITE_URL value.
+// To migrate to a new domain, update frontend/seo/route-manifest.json directly.
 const blogData = JSON.parse(
   fs.readFileSync(path.resolve(__dirname, '../seo/blog-posts.json'), 'utf8')
 );

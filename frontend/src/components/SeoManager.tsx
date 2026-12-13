@@ -17,9 +17,11 @@ interface RouteMeta {
   description: string;
 }
 const MANIFEST_ROUTES = routeManifest.routes as Record<string, RouteMeta>;
-const SITE_URL: string =
-  ((import.meta as unknown as { env: Record<string, string | undefined> }).env
-    ?.VITE_SITE_URL || routeManifest.site.url);
+// SITE_URL is locked to the manifest's site.url (https://inmy.dev).
+// The manifest is the single authoritative source committed to the repository.
+// We do NOT read VITE_SITE_URL at runtime — a stale env var cannot override
+// the committed domain and cause canonical mismatches in GSC.
+const SITE_URL: string = routeManifest.site.url.replace(/\/+$/, '');
 const OG_IMAGE_PATH = '/founder-sivasuthan.jpg';
 const NOINDEX_PATHS = new Set(['/city']);
 const BLOG_POSTS = blogData.posts as {
