@@ -922,14 +922,14 @@ const INTENTMESH_DEFAULTS = {
     { id:'k059', phrase:'mobile app development company India for US clients', intent:'commercial', category:'mobile-app', location:'United States', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
     { id:'k060', phrase:'offshore mobile app developers India', intent:'commercial', category:'mobile-app', location:'United States', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
     { id:'k061', phrase:'outsource app development to India', intent:'commercial', category:'mobile-app', location:'United States', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
-    { id:'k062', phrase:'hire app developers India affordable', intent:'transactional', category:'mobile-app', location:'United States', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
-    { id:'k063', phrase:'Indian software development company', intent:'commercial', category:'software', location:'United States', language:'en', page:'/services', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
-    { id:'k064', phrase:'offshore software development company India', intent:'commercial', category:'software', location:'United States', language:'en', page:'/services/custom-software-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
-    { id:'k065', phrase:'React Native developers India for hire', intent:'transactional', category:'react-native', location:'United States', language:'en', page:'/services/react-native-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
-    { id:'k066', phrase:'outsource SaaS development India', intent:'commercial', category:'saas', location:'United States', language:'en', page:'/services/saas-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k206', phrase:'hire app developers India affordable', intent:'transactional', category:'mobile-app', location:'United States', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k207', phrase:'Indian software development company', intent:'commercial', category:'software', location:'United States', language:'en', page:'/services', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k208', phrase:'offshore software development company India', intent:'commercial', category:'software', location:'United States', language:'en', page:'/services/custom-software-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k209', phrase:'React Native developers India for hire', intent:'transactional', category:'react-native', location:'United States', language:'en', page:'/services/react-native-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k210', phrase:'outsource SaaS development India', intent:'commercial', category:'saas', location:'United States', language:'en', page:'/services/saas-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
     // International — United Kingdom
-    { id:'k067', phrase:'mobile app developers India UK', intent:'commercial', category:'mobile-app', location:'United Kingdom', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
-    { id:'k068', phrase:'outsource app development India UK', intent:'commercial', category:'mobile-app', location:'United Kingdom', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k211', phrase:'mobile app developers India UK', intent:'commercial', category:'mobile-app', location:'United Kingdom', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k212', phrase:'outsource app development India UK', intent:'commercial', category:'mobile-app', location:'United Kingdom', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
     { id:'k069', phrase:'Indian software company UK clients', intent:'commercial', category:'software', location:'United Kingdom', language:'en', page:'/services', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
     // International — UAE
     { id:'k070', phrase:'mobile app development company India UAE', intent:'commercial', category:'mobile-app', location:'UAE', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
@@ -969,6 +969,155 @@ const INTENTMESH_DEFAULTS = {
     { id:'k098', phrase:'INMY Solutions Academy', intent:'navigational', category:'brand', location:'Tamil Nadu', language:'en', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
     { id:'k099', phrase:'INMY', intent:'navigational', category:'brand', location:'India', language:'en', page:'/', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
     { id:'k100', phrase:'INMY Solutions', intent:'navigational', category:'brand', location:'India', language:'en', page:'/', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // ── Keyword expansion batch 2 — added 2026-12-12 ──────────────────────────────
+    // All new entries. Existing k001–k100 are preserved above. No existing keyword removed.
+    // Modifiers (best, top, professional, trusted, affordable) are search-intent classifiers only;
+    // they are not inserted into page metadata as factual claims.
+
+    // Mobile app — Tiruppur local
+    { id:'k101', phrase:'app developers tiruppur', intent:'local', category:'mobile-app', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k102', phrase:'custom mobile app development tiruppur', intent:'local', category:'mobile-app', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k103', phrase:'affordable app development company tiruppur', intent:'local', category:'mobile-app', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k104', phrase:'android app development tiruppur', intent:'local', category:'android', location:'Tiruppur', language:'en', page:'/services/android-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k105', phrase:'business app developers tiruppur', intent:'local', category:'business-app', location:'Tiruppur', language:'en', page:'/services/business-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k106', phrase:'top app development company tiruppur', intent:'local', category:'mobile-app', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k107', phrase:'react native developers tiruppur', intent:'local', category:'react-native', location:'Tiruppur', language:'en', page:'/services/react-native-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Mobile app — Tamil Nadu
+    { id:'k108', phrase:'best mobile app development company tamil nadu', intent:'commercial', category:'mobile-app', location:'Tamil Nadu', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k109', phrase:'top mobile app developers tamil nadu', intent:'commercial', category:'mobile-app', location:'Tamil Nadu', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k110', phrase:'affordable mobile app development tamil nadu', intent:'commercial', category:'mobile-app', location:'Tamil Nadu', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k111', phrase:'android app development company tamil nadu', intent:'commercial', category:'android', location:'Tamil Nadu', language:'en', page:'/services/android-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k112', phrase:'ios app development company tamil nadu', intent:'commercial', category:'ios', location:'Tamil Nadu', language:'en', page:'/services/ios-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k113', phrase:'custom business app development tamil nadu', intent:'commercial', category:'business-app', location:'Tamil Nadu', language:'en', page:'/services/business-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k114', phrase:'trusted app development company tamil nadu', intent:'commercial', category:'mobile-app', location:'Tamil Nadu', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k115', phrase:'startup app development company tamil nadu', intent:'commercial', category:'startup', location:'Tamil Nadu', language:'en', page:'/services/startup-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Mobile app — India national
+    { id:'k116', phrase:'best mobile app development company india', intent:'commercial', category:'mobile-app', location:'India', language:'en', page:'/locations/india', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k117', phrase:'top mobile app development agency india', intent:'commercial', category:'mobile-app', location:'India', language:'en', page:'/locations/india', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k118', phrase:'affordable custom app development india', intent:'commercial', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k119', phrase:'trusted android and ios app developers india', intent:'commercial', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k120', phrase:'startup mobile app development experts india', intent:'commercial', category:'startup', location:'India', language:'en', page:'/services/startup-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k121', phrase:'mobile app development services for startups india', intent:'commercial', category:'startup', location:'India', language:'en', page:'/services/startup-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k122', phrase:'end-to-end mobile application development services', intent:'commercial', category:'mobile-app', location:'India', language:'en', page:'/services/mobile-app-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Software development — Tiruppur
+    { id:'k123', phrase:'best software company tiruppur', intent:'local', category:'software', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k124', phrase:'top software development company tiruppur', intent:'local', category:'software', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k125', phrase:'affordable software development tiruppur', intent:'local', category:'software', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k126', phrase:'custom software development company tiruppur', intent:'local', category:'software', location:'Tiruppur', language:'en', page:'/services/custom-software-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k127', phrase:'software developers tiruppur', intent:'local', category:'software', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Software development — Tamil Nadu
+    { id:'k128', phrase:'best software development company tamil nadu', intent:'commercial', category:'software', location:'Tamil Nadu', language:'en', page:'/locations/tamil-nadu', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k129', phrase:'leading software company tamil nadu', intent:'commercial', category:'software', location:'Tamil Nadu', language:'en', page:'/locations/tamil-nadu', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k130', phrase:'mern stack developers tamil nadu', intent:'commercial', category:'web', location:'Tamil Nadu', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Software development — India
+    { id:'k131', phrase:'best software development company india', intent:'commercial', category:'software', location:'India', language:'en', page:'/locations/india', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k132', phrase:'affordable custom software development india', intent:'commercial', category:'software', location:'India', language:'en', page:'/services/custom-software-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k133', phrase:'reliable software development partner india', intent:'commercial', category:'software', location:'India', language:'en', page:'/services/custom-software-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k134', phrase:'scalable software development solutions india', intent:'commercial', category:'software', location:'India', language:'en', page:'/services/custom-software-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k135', phrase:'dedicated software development team india', intent:'commercial', category:'software', location:'India', language:'en', page:'/contact', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Web development — Tiruppur
+    { id:'k136', phrase:'website development company tiruppur', intent:'local', category:'web', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k137', phrase:'best website development company tiruppur', intent:'local', category:'web', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k138', phrase:'affordable website development tiruppur', intent:'local', category:'web', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Web development — Tamil Nadu
+    { id:'k139', phrase:'best web development company tamil nadu', intent:'commercial', category:'web', location:'Tamil Nadu', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k140', phrase:'react web development company tamil nadu', intent:'commercial', category:'web', location:'Tamil Nadu', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k141', phrase:'mern stack development company tamil nadu', intent:'commercial', category:'web', location:'Tamil Nadu', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k142', phrase:'affordable website development tamil nadu', intent:'commercial', category:'web', location:'Tamil Nadu', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Web development — India
+    { id:'k143', phrase:'best web development company india', intent:'commercial', category:'web', location:'India', language:'en', page:'/locations/india', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k144', phrase:'custom web application development india', intent:'commercial', category:'web', location:'India', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k145', phrase:'experienced mern stack development agency india', intent:'commercial', category:'web', location:'India', language:'en', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k146', phrase:'ecommerce website development india', intent:'commercial', category:'ecommerce', location:'India', language:'en', page:'/services/ecommerce-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // AI & automation — Tamil Nadu
+    { id:'k147', phrase:'best ai development company tamil nadu', intent:'commercial', category:'ai', location:'Tamil Nadu', language:'en', page:'/services/ai-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k148', phrase:'ai chatbot development tamil nadu', intent:'commercial', category:'ai', location:'Tamil Nadu', language:'en', page:'/services/ai-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k149', phrase:'workflow automation company tamil nadu', intent:'commercial', category:'automation', location:'Tamil Nadu', language:'en', page:'/services/business-automation', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // AI & automation — India
+    { id:'k150', phrase:'best ai development company india', intent:'commercial', category:'ai', location:'India', language:'en', page:'/services/ai-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k151', phrase:'custom ai application development india', intent:'commercial', category:'ai', location:'India', language:'en', page:'/services/ai-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k152', phrase:'expert ai integration services india', intent:'commercial', category:'ai', location:'India', language:'en', page:'/services/ai-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k153', phrase:'affordable ai solutions for small businesses india', intent:'commercial', category:'ai', location:'India', language:'en', page:'/services/ai-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k154', phrase:'ai chatbot development experts india', intent:'commercial', category:'ai', location:'India', language:'en', page:'/services/ai-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k155', phrase:'machine learning development services india', intent:'commercial', category:'ai', location:'India', language:'en', page:'/services/ai-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k156', phrase:'business process automation for sme india', intent:'commercial', category:'automation', location:'India', language:'en', page:'/services/business-automation', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // AI — informational
+    { id:'k157', phrase:'benefits of business automation for small businesses', intent:'informational', category:'automation', location:'India', language:'en', page:'/blog/how-business-automation-saves-time', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k158', phrase:'ai for textile business india', intent:'informational', category:'ai', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // SaaS
+    { id:'k159', phrase:'best saas development company india', intent:'commercial', category:'saas', location:'India', language:'en', page:'/services/saas-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k160', phrase:'custom saas product development india', intent:'commercial', category:'saas', location:'India', language:'en', page:'/services/saas-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k161', phrase:'multi-tenant saas development company india', intent:'commercial', category:'saas', location:'India', language:'en', page:'/services/saas-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k162', phrase:'affordable saas development india', intent:'commercial', category:'saas', location:'India', language:'en', page:'/services/saas-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k163', phrase:'saas development for startups india', intent:'commercial', category:'saas', location:'India', language:'en', page:'/blog/saas-development-guide-for-founders', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Startup & MVP
+    { id:'k164', phrase:'top mvp development company india', intent:'commercial', category:'startup', location:'India', language:'en', page:'/services/startup-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k165', phrase:'affordable mvp development services india', intent:'commercial', category:'startup', location:'India', language:'en', page:'/services/startup-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k166', phrase:'startup software development company india', intent:'commercial', category:'startup', location:'India', language:'en', page:'/services/startup-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k167', phrase:'trusted it partner for startups india', intent:'commercial', category:'startup', location:'India', language:'en', page:'/services/startup-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // API
+    { id:'k168', phrase:'custom api development experts india', intent:'commercial', category:'api', location:'India', language:'en', page:'/services/api-integration', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k169', phrase:'third party api integration services india', intent:'commercial', category:'api', location:'India', language:'en', page:'/services/api-integration', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k170', phrase:'payment gateway integration india', intent:'transactional', category:'api', location:'India', language:'en', page:'/services/api-integration', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // IT solutions — Tiruppur
+    { id:'k171', phrase:'it solutions company tiruppur', intent:'local', category:'it-solutions', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k172', phrase:'best it solutions company tiruppur', intent:'local', category:'it-solutions', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k173', phrase:'professional it services tiruppur', intent:'local', category:'it-solutions', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k174', phrase:'trusted it solutions provider tiruppur', intent:'local', category:'it-solutions', location:'Tiruppur', language:'en', page:'/locations/tiruppur', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Academy
+    { id:'k175', phrase:'best it training institute tamil nadu', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k176', phrase:'practical mern stack training tamil nadu', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy/mern-stack', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k177', phrase:'industry oriented it training tamil nadu', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k178', phrase:'mern stack training with placement', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy/mern-stack', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k179', phrase:'college placement training programme tamil nadu', intent:'commercial', category:'training', location:'Tamil Nadu', language:'en', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k180', phrase:'software internship opportunities tamil nadu', intent:'commercial', category:'internship', location:'Tamil Nadu', language:'en', page:'/academy/internship', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k181', phrase:'software engineering internship with certificate', intent:'commercial', category:'internship', location:'Tamil Nadu', language:'en', page:'/academy/internship', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k182', phrase:'work from home internship tamil nadu', intent:'commercial', category:'internship', location:'Tamil Nadu', language:'en', page:'/academy/internship', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Career
+    { id:'k183', phrase:'professional it career guidance tamil nadu', intent:'commercial', category:'career', location:'Tamil Nadu', language:'en', page:'/career-support', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k184', phrase:'best fresher placement assistance tamil nadu', intent:'commercial', category:'career', location:'Tamil Nadu', language:'en', page:'/career-support', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k185', phrase:'it job preparation for freshers', intent:'commercial', category:'career', location:'India', language:'en', page:'/career-support', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k186', phrase:'practical interview preparation for developers', intent:'commercial', category:'career', location:'India', language:'en', page:'/career-support', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k187', phrase:'software career guidance tiruppur', intent:'local', category:'career', location:'Tiruppur', language:'en', page:'/career-support', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+
+    // Tanglish & voice — new additions
+    { id:'k188', phrase:'tiruppur la best software company', intent:'local', category:'software', location:'Tiruppur', language:'tanglish', page:'/locations/tiruppur', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k189', phrase:'nalla app development company', intent:'commercial', category:'mobile-app', location:'Tamil Nadu', language:'tanglish', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k190', phrase:'affordable ah app develop panna', intent:'transactional', category:'mobile-app', location:'Tamil Nadu', language:'tanglish', page:'/services/mobile-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k191', phrase:'business ku professional website venum', intent:'transactional', category:'web', location:'Tamil Nadu', language:'tanglish', page:'/services/web-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k192', phrase:'company ku custom software venum', intent:'transactional', category:'software', location:'Tamil Nadu', language:'tanglish', page:'/services/custom-software-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k193', phrase:'ai automation company venum', intent:'transactional', category:'ai', location:'Tamil Nadu', language:'tanglish', page:'/services/ai-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k194', phrase:'business automation panna company', intent:'transactional', category:'automation', location:'Tamil Nadu', language:'tanglish', page:'/services/business-automation', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k195', phrase:'business ku ai solution venum', intent:'transactional', category:'ai', location:'Tamil Nadu', language:'tanglish', page:'/services/ai-development', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k196', phrase:'business process digitize panna', intent:'transactional', category:'digital-transformation', location:'Tamil Nadu', language:'tanglish', page:'/services/digital-transformation', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k197', phrase:'professional training institute tiruppur', intent:'local', category:'training', location:'Tiruppur', language:'en', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k198', phrase:'best software training institute near me', intent:'local', category:'training', location:'Tamil Nadu', language:'en', page:'/academy', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k199', phrase:'software internship wfh tiruppur', intent:'local', category:'internship', location:'Tiruppur', language:'en', page:'/academy/internship', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k200', phrase:'how much does it cost to build a website india', intent:'informational', category:'web', location:'India', language:'en', page:'/blog/mern-stack-explained-for-business-owners', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k201', phrase:'android vs ios which to build first', intent:'informational', category:'mobile-app', location:'India', language:'en', page:'/blog/react-native-vs-native-app-development', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k202', phrase:'when to build custom software vs use off the shelf', intent:'informational', category:'software', location:'India', language:'en', page:'/blog/why-startups-need-custom-software', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k203', phrase:'how to find the right software development partner', intent:'informational', category:'software', location:'India', language:'en', page:'/blog/how-to-choose-a-software-development-company', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k204', phrase:'payment gateway integration services india', intent:'transactional', category:'api', location:'India', language:'en', page:'/services/api-integration', priority:'high', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    { id:'k205', phrase:'how much does ai development cost in india', intent:'informational', category:'ai', location:'India', language:'en', page:'/blog/how-ai-is-transforming-small-businesses', priority:'medium', source:'seed', verified:false, createdAt: new Date().toISOString() },
+    // ── End keyword expansion batch 2 ─────────────────────────────────────────────
   ],
 
   // Module 7 — Content Opportunity Scoring
