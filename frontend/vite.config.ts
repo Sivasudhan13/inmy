@@ -1,3 +1,4 @@
+// Build marker: 2026-12-13T17:41:54.765Z — domain=https://inmy.dev
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, loadEnv } from 'vite';
